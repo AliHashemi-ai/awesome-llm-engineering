@@ -1,9 +1,8 @@
 <div align="center">
 
-# 📚 AI Knowledge Hub
+# 📚 Awesome LLM Engineering
 
-**Clear, well-organised notes on LLM training, data, AI evals and more —
-distilled from the best talks and lectures, with slides you can reuse.**
+**A curated reading list and notes on LLM training, data, evaluation, inference and systems, distilled from talks and lectures.**
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](LICENSE)
 [![Website](https://img.shields.io/badge/Website-alihashemi--ai.github.io-blue)](https://alihashemi-ai.github.io)
