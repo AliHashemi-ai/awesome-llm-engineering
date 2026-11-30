@@ -4,13 +4,13 @@ date: 2026-11-25
 topic: 04-ai-evals
 level: intermediate
 tags: [llm-as-a-judge, position-bias, evaluation]
-source: "Stanford CME295 Transformers & LLMs | Autumn 2025 | Lecture 8 - LLM Evaluation — Afshine Amidi and Shervine Amidi (Stanford Online), https://www.youtube.com/watch?v=8fNP4N46RRo&t=2328s"
+source: "Stanford CME295 Transformers & LLMs | Autumn 2025 | Lecture 8 - LLM Evaluation, Afshine Amidi and Shervine Amidi (Stanford Online), https://www.youtube.com/watch?v=8fNP4N46RRo"
 slides: ""
 ---
 
 # Position bias in LLM-as-a-judge
 
-*TL;DR — Ask an LLM judge which of two answers is better, then swap the order and ask again. If the winner changes, the lecture says the judgment may not be reliable, so you should do something else.*
+*TL;DR, Ask an LLM judge which of two answers is better, then swap the order and ask again. If the winner changes, the lecture says the judgment may not be reliable, so you should do something else.*
 
 ## Context
 
@@ -33,14 +33,14 @@ Verbosity bias and self-enhancement bias are separate problems with separate fix
 
 I made a one minute animation of the swap. The A and B outcomes in it are constructed to show the idea. They are not a measured result from a model.
 
-Lecture (position bias starts at 38:48): https://www.youtube.com/watch?v=8fNP4N46RRo&t=2328s
+Lecture (position bias starts at 38:48): https://www.youtube.com/watch?v=8fNP4N46RRo
 
 How do you check that your judge measures what you care about?
 
 ## Key insights
 
 ### 1. The lecture's swap check
-Ask "A or B?", then "B or A?", and take the majority or average. If the pick changes, the judgment may not be reliable, so the lecture says to do something else. Timestamp: [38:48](https://www.youtube.com/watch?v=8fNP4N46RRo&t=2328s).
+Ask "A or B?", then "B or A?", and take the majority or average. If the pick changes, the judgment may not be reliable, so the lecture says to do something else. Timestamp: [38:48](https://www.youtube.com/watch?v=8fNP4N46RRo).
 
 ### 2. Three judge biases, three tests
 Position bias, verbosity bias and self-enhancement bias are separate problems with separate fixes. Swapping the order tests only position bias.
@@ -59,18 +59,18 @@ I would track which answer won, not which slot won. With only two runs there is 
 - The animation that accompanies the post is constructed. It is not a measured result from a model.
 
 ## Source
-Based on "Stanford CME295 Transformers & LLMs | Autumn 2025 | Lecture 8 - LLM Evaluation" by Afshine Amidi and Shervine Amidi, Stanford Online ([link, position bias at 38:48](https://www.youtube.com/watch?v=8fNP4N46RRo&t=2328s)). Also useful: the [2025 syllabus](https://cme295.stanford.edu/syllabus/2025/) and the [Lecture 8 slides](https://cme295.stanford.edu/slides/fall25-cme295-lecture8.pdf).
+Based on "Stanford CME295 Transformers & LLMs | Autumn 2025 | Lecture 8 - LLM Evaluation" by Afshine Amidi and Shervine Amidi, Stanford Online ([link, position bias at 38:48](https://www.youtube.com/watch?v=8fNP4N46RRo)). Also useful: the [2025 syllabus](https://cme295.stanford.edu/syllabus/2025/) and the [Lecture 8 slides](https://cme295.stanford.edu/slides/fall25-cme295-lecture8.pdf).
 All summaries and opinions are my own.
 
 ## References
 
-- [Stanford CME295 Transformers & LLMs | Autumn 2025 | Lecture 8 - LLM Evaluation](https://www.youtube.com/watch?v=8fNP4N46RRo&t=2328s), Afshine Amidi and Shervine Amidi (Stanford Online)
+- [Stanford CME295 Transformers & LLMs | Autumn 2025 | Lecture 8 - LLM Evaluation](https://www.youtube.com/watch?v=8fNP4N46RRo), Afshine Amidi and Shervine Amidi (Stanford Online)
 - [Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena](https://arxiv.org/abs/2306.05685), Lianmin Zheng, Wei-Lin Chiang, Ying Sheng, Siyuan Zhuang, Zhanghao Wu, Yonghao Zhuang, Zi Lin, Zhuohan Li, Dacheng Li, Eric P. Xing, Hao Zhang, Joseph E. Gonzalez, Ion Stoica
 - [Building strong safety evaluations](https://www.anthropic.com/research/building-strong-safety-evaluations), Anthropic
 - [Scaling FineWeb to 1000+ languages: Step 1: finding signal in 100s of evaluation tasks](https://huggingface.co/spaces/HuggingFaceFW/blogpost-fine-tasks), Hynek Kydlíček, Guilherme Penedo, Clémentine Fourier, Nathan Habib, Thomas Wolf (Hugging Face)
 - [Department of Evals (About)](https://departmentofevals.substack.com/about), Department of Evals, the Evals team at Braintrust
-- [Give Me 45 Minutes, I'll Make LLM Evaluation Click Forever](https://www.youtube.com/watch?v=5NCmJA8VoAE&t=303s), Zachary Huang
+- [Give Me 45 Minutes, I'll Make LLM Evaluation Click Forever](https://www.youtube.com/watch?v=5NCmJA8VoAE), Zachary Huang
 - [Evaluation | Build Your Own LLM Workshop #20](https://www.youtube.com/watch?v=S6uLzsqOOUc), Justin Angel
-- [From Vibes to Production: Evaluating and Shipping AI Agents That Work 101 — Laurie Voss, Arize AI](https://www.youtube.com/watch?v=qZj7sqmidqA), AI Engineer (talk by Laurie Voss, Arize AI)
+- [From Vibes to Production: Evaluating and Shipping AI Agents That Work 101, Laurie Voss, Arize AI](https://www.youtube.com/watch?v=qZj7sqmidqA), AI Engineer (talk by Laurie Voss, Arize AI)
 
 A longer list of talks, papers, courses and tools, including training, data, MoE and systems, is in the [LLM reading list](../../resources/llm-reading-list.md).
