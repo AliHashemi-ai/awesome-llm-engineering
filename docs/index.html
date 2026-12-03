@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reading list explorer · Awesome LLM Engineering</title>
+<meta name="description" content="An interactive explorer for the Awesome LLM Engineering reading list: talks, papers, courses, books, documentation and tools for engineering LLMs, searchable and filterable by topic and type.">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#f4efe4" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#16150f" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23b3402a'/%3E%3Cpath d='M9 8h4v16H9zM15 8h4v16h-4zM21.5 8.6l3.8-1 4 15.5-3.8 1z' fill='%23f4efe4'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="styles.css">
+<script>
+  (function () {
+    try {
+      var t = localStorage.getItem("rl-theme");
+      if (t === "light" || t === "dark") document.documentElement.setAttribute("data-theme", t);
+    } catch (e) {}
+  })();
+</script>
+</head>
+<body>
+<a class="skip" href="#results">Skip to results</a>
+
+<header class="masthead">
+  <div class="wrap masthead-inner">
+    <div class="masthead-top">
+      <p class="eyebrow"><a href="https://github.com/AliHashemi-ai/awesome-llm-engineering">Awesome LLM Engineering</a> <span aria-hidden="true">/</span> Reading list</p>
+      <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Colour theme: match system">
+        <svg class="i i-auto" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M12 4a8 8 0 0 1 0 16z" class="fill"/></svg>
+        <svg class="i i-light" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+        <svg class="i i-dark" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>
+        <span class="theme-label" id="theme-label">Auto</span>
+      </button>
+    </div>
+    <div class="masthead-grid">
+      <div>
+        <h1>The reading list,<br><em>made explorable.</em></h1>
+        <p class="lede" id="lede">Selected talks, papers, courses, books, documentation and tools for engineering LLMs, grouped by topic.</p>
+      </div>
+      <dl class="stats" id="stats" aria-label="Reading list at a glance"></dl>
+    </div>
+  </div>
+</header>
+
+<nav class="topics wrap" aria-labelledby="topics-heading">
+  <h2 id="topics-heading" class="section-label">Topics</h2>
+  <ol class="topic-grid" id="topic-grid"></ol>
+</nav>
+
+<div class="toolbar" id="toolbar">
+  <form class="wrap toolbar-inner" role="search" id="filters" onsubmit="return false">
+    <div class="search">
+      <label for="q" class="visually-hidden">Search the reading list</label>
+      <svg class="i search-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg>
+      <input type="search" id="q" name="q" placeholder="Search titles, authors, descriptions, links" autocomplete="off" spellcheck="false">
+      <kbd class="kbd" aria-hidden="true">/</kbd>
+    </div>
+
+    <div class="filter-row">
+      <fieldset class="chips" id="type-chips">
+        <legend class="visually-hidden">Type</legend>
+      </fieldset>
+    </div>
+
+    <div class="filter-row filter-row-2">
+      <fieldset class="segmented" id="price">
+        <legend class="visually-hidden">Price</legend>
+        <button type="button" data-price="all" aria-pressed="true">All</button>
+        <button type="button" data-price="free" aria-pressed="false">Free</button>
+        <button type="button" data-price="paid" aria-pressed="false">Paid</button>
+      </fieldset>
+      <fieldset class="segmented" id="view">
+        <legend class="visually-hidden">Layout</legend>
+        <button type="button" data-view="cards" aria-pressed="true">
+          <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="7" height="7" rx="1"/><rect x="13" y="4" width="7" height="7" rx="1"/><rect x="4" y="13" width="7" height="7" rx="1"/><rect x="13" y="13" width="7" height="7" rx="1"/></svg>
+          Cards
+        </button>
+        <button type="button" data-view="list" aria-pressed="false">
+          <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+          List
+        </button>
+      </fieldset>
+      <p class="count" id="count" role="status" aria-live="polite"></p>
+      <button type="button" class="reset" id="reset" hidden>Reset filters</button>
+    </div>
+
+    <div class="subtopics" id="subtopics" hidden>
+      <span class="subtopics-label" id="subtopics-label"></span>
+      <div class="chips chips-sub" id="sub-chips" role="group" aria-labelledby="subtopics-label"></div>
+    </div>
+  </form>
+</div>
+
+<main id="results" class="wrap results" tabindex="-1">
+  <noscript>
+    <p class="empty">This explorer needs JavaScript. The full list is in the <a href="https://github.com/AliHashemi-ai/awesome-llm-engineering#reading-list">README on GitHub</a>.</p>
+  </noscript>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <p class="footer-title">Awesome LLM Engineering</p>
+      <p>Curated by <strong>Ali Hashemi</strong>, AI/ML researcher. See <a href="https://alihashemi-ai.github.io/">alihashemi-ai.github.io</a>.</p>
+      <p>Found an error or a useful resource? <a href="https://github.com/AliHashemi-ai/awesome-llm-engineering/issues">Open an issue</a> with the link and a short explanation.</p>
+    </div>
+    <div>
+      <p class="footer-title">License and credit</p>
+      <p>Original notes and annotations are licensed under <a href="https://github.com/AliHashemi-ai/awesome-llm-engineering/blob/main/LICENSE">CC BY 4.0</a>. Linked resources remain subject to their respective licenses, and all credit belongs to their original authors.</p>
+      <p class="fine">This page is generated from the <a href="https://github.com/AliHashemi-ai/awesome-llm-engineering#reading-list">README</a> by <code>scripts/build-reading-list-site.py</code>. Video thumbnails load from YouTube.</p>
+    </div>
+  </div>
+</footer>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
