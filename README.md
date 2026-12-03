@@ -29,7 +29,7 @@ Selected talks, papers, courses, books, documentation and tools, grouped by topi
   - [Architecture and scaling laws](#architecture-and-scaling-laws)
 - [Data and Synthetic Data](#data-and-synthetic-data)
 - [Evaluation and Benchmarking](#evaluation-and-benchmarking)
-  - [LLM-as-judge and evaluation methodology](#llm-as-judge-and-evaluation-methodology)
+  - [Evaluation methodology and LLM-as-judge](#evaluation-methodology-and-llm-as-judge)
   - [Guides and courses](#guides-and-courses)
   - [Agent evaluation](#agent-evaluation)
   - [Benchmarks and leaderboards](#benchmarks-and-leaderboards)
@@ -67,14 +67,15 @@ Selected talks, papers, courses, books, documentation and tools, grouped by topi
 #### LLM foundations
 
 - [Stanford CS336: Language Modeling from Scratch](https://cs336.stanford.edu/): Tatsunori Hashimoto and Percy Liang (Stanford). Course page, schedule and materials for the Spring 2026 offering.
+- [Stanford CS336: Language Modeling from Scratch (Spring 2026 lecture playlist)](https://www.youtube.com/playlist?list=PLoROMvodv4rMqXOcazWaTUHhq-yembLCV): Percy Liang and Tatsunori Hashimoto (Stanford). Official Spring 2026 lecture series. The list already has the course page, Lecture 1 and Lecture 15; this is the full playlist.
 - [Stanford CS336, Lecture 1: Overview and Tokenization](https://www.youtube.com/watch?v=JuoVZkPBiKk): Percy Liang and Tatsunori Hashimoto (Stanford). Opening lecture with the course plan and a first look at tokenization.
 - [Stanford CME295 Transformers & LLMs, Lecture 1: Transformers](https://www.youtube.com/watch?v=114i2Kz-LZA): Afshine Amidi and Shervine Amidi (Stanford Online). The Autumn 2026 opening lecture on the Transformer.
 - [Stanford CS229: Building Large Language Models](https://www.youtube.com/watch?v=9vM4p9NN0Ts): Stanford Online. Lecture on building ChatGPT-style models, covering pretraining, SFT and RLHF.
 - [Let's build GPT: from scratch, in code, spelled out](https://www.youtube.com/watch?v=kCc8FmEb1nY): Andrej Karpathy. Codes a decoder-only Transformer step by step.
 - [LLM Course](https://github.com/mlabonne/llm-course): Maxime Labonne. Roadmaps and Colab notebooks for LLM fundamentals, fine-tuning and applications (Apache-2.0).
-- [Pretraining LLMs](https://www.deeplearning.ai/courses/pretraining-llms): DeepLearning.AI. Short course on how pretraining works.
+- [Pretraining LLMs](https://www.deeplearning.ai/courses/pretraining-llms): Sung Kim and Lucy Park (Upstage), course on DeepLearning.AI. Data preparation, model configuration (including depth upscaling) and evaluation of a pretrained base model.
+- [How Transformer LLMs Work](https://www.deeplearning.ai/courses/how-transformer-llms-work): Jay Alammar and Maarten Grootendorst, course on DeepLearning.AI. Short free course (about 1 hour 44 minutes) on the transformer architecture behind LLMs.
 - [CS25: Transformers United V6](https://web.stanford.edu/class/cs25/): Steven Feng, Karan Singh, Michael C. Frank and Christopher Manning (Stanford). Stanford's seminar on Transformer research with a guest speaker most weeks. Also: [recordings](https://web.stanford.edu/class/cs25/recordings/), [playlist](https://www.youtube.com/playlist?list=PLoROMvodv4rNiJRchCzutFw5ItR_Z27CM).
-- [CS25 V6: From Representation Learning to World Modeling](https://www.youtube.com/watch?v=GBd7iuJkW08): Hazel Nam (Brown University) and Lucas Maes (Mila). Seminar on world models moving from reconstruction to prediction in latent space, with two JEPA-based approaches.
 
 #### Post-training and RL
 
@@ -83,7 +84,7 @@ Selected talks, papers, courses, books, documentation and tools, grouped by topi
 - [LLMs from Scratch: Practical Engineering from Base Model to PPO RLHF](https://www.youtube.com/watch?v=p3sij8QzONQ): freeCodeCamp.org. Long video that builds a language model and takes it through PPO-based RLHF.
 - [Post-training of LLMs](https://www.deeplearning.ai/courses/post-training-of-llms): Banghua Zhu (Nexusflow) on DeepLearning.AI. Short course on SFT, DPO and online RL (PPO and GRPO), with labs.
 - [Fine-tuning & RL for LLMs: Intro to Post-training](https://www.deeplearning.ai/courses/fine-tuning-and-reinforcement-learning-for-llms-intro-to-post-training): Sharon Zhou (AMD) on DeepLearning.AI. Five modules on SFT, RLHF, reward modeling, PPO, GRPO and LoRA, then evaluation, data and production pipelines.
-- [Reinforcement Fine-Tuning LLMs With GRPO](https://www.deeplearning.ai/courses/reinforcement-fine-tuning-llms-grpo): DeepLearning.AI. Hands-on course on GRPO.
+- [Reinforcement Fine-Tuning LLMs With GRPO](https://www.deeplearning.ai/courses/reinforcement-fine-tuning-llms-grpo): Travis Addair and Arnav Garg (Predibase), course on DeepLearning.AI. Reward functions, LLM-as-a-judge for subjective tasks, reward hacking and the GRPO loss.
 - [Stanford CS329H: Machine Learning from Human Preferences](https://web.stanford.edu/class/cs329h/): Sanmi Koyejo (Stanford). Graduate course on learning from human preferences, including RLHF. Also: [Autumn 2024 lecture playlist](https://www.youtube.com/playlist?list=PLoROMvodv4rNm525zyAObP4al43WAifZz).
 - [Reinforcement Learning for LLMs](https://www.youtube.com/playlist?list=PLs8w1Cdi-zvbUan-KlgwKN2CycndyKXXS): Luis Serrano (Luis Serrano Academy). Free playlist on RLHF, PPO, DPO, GRPO and KL divergence.
 - [Build A Reasoning Model (From Scratch)](https://www.youtube.com/playlist?list=PLfrHAQCRxtUs): Sebastian Raschka. Eight-video coding course on evaluation, verifiers, inference-time scaling, GRPO and distillation.
@@ -94,7 +95,9 @@ Selected talks, papers, courses, books, documentation and tools, grouped by topi
 - [MS&E 319: Efficient Generative Language Models](https://web.stanford.edu/class/msande319/): Amin Karbasi, Anay Mehrotra, Amin Saberi and Grigoris Velegkas (Stanford). Autumn 2026 course on efficient pretraining, architectures, quantization, speculative decoding and post-training.
 - [AI Training and Inference](https://www.youtube.com/playlist?list=PLXrQ2OzD3YKA): Jia-Bin Huang. Short playlist on ZeRO and FSDP, parallelism, LoRA, speculative decoding, on-policy distillation, GRPO and serving.
 - [Fast & Efficient LLM Inference with vLLM](https://www.deeplearning.ai/courses/fast-and-efficient-llm-inference-with-vllm): Cedric Clyburn (Red Hat) on DeepLearning.AI. Short course on quantization, vLLM serving and benchmarking.
-- [CS2680: Modern AI Systems, Agents and System Optimizations](https://cs2680.seas.harvard.edu): Juncheng Yang (Harvard). Follows one agent from the agent loop down to serving: batching, KV cache, routing, quantization and speculative decoding.
+- [CS2680 Modern AI Systems: Agents and System Optimizations](https://cs2680.seas.harvard.edu): Juncheng Yang (Harvard). Follows one agent from the agent loop down to serving: batching, KV cache, routing, quantization and speculative decoding.
+- [Model Parallelism: Building and Deploying Large Neural Networks (paid)](https://learn.nvidia.com/courses/course-detail?course_id=course-v1:DLI+C-FX-07+V1): NVIDIA Deep Learning Institute. Eight-hour workshop on data, tensor and pipeline parallelism, DeepSpeed, and deploying large models with TensorRT-LLM.
+- [Adding New Knowledge to LLMs (paid)](https://learn.nvidia.com/courses/course-detail?course_id=course-v1:DLI+C-FX-26+V1): NVIDIA Deep Learning Institute. One-day course on curating data with NeMo Curator, evaluation (including LLM-as-a-judge), continued pretraining, SFT, DPO and compression for deployment.
 
 #### Agent courses
 
@@ -109,8 +112,8 @@ Selected talks, papers, courses, books, documentation and tools, grouped by topi
 
 #### Training recipes and pipelines
 
-- [The Smol Training Playbook](https://huggingface.co/spaces/HuggingFaceTB/smol-training-playbook): Hugging Face (HuggingFaceTB). Public playbook for training small LLMs end to end.
-- [Everything I Learned Training Frontier Small Models](https://www.youtube.com/watch?v=fLUtUkqYHnQ): Maxime Labonne (Liquid AI), talk at AI Engineer. Practical talk on data and post-training choices for small models.
+- [The Smol Training Playbook](https://huggingface.co/spaces/HuggingFaceTB/smol-training-playbook): Hugging Face (HuggingFaceTB). Playbook for training small LLMs end to end.
+- [Everything I Learned Training Frontier Small Models](https://www.youtube.com/watch?v=fLUtUkqYHnQ): Maxime Labonne (Liquid AI), talk at AI Engineer. Data and post-training choices for training small frontier models.
 - [Give Me 35 Minutes, I'll Make LLM Pre-training Click Forever](https://www.youtube.com/watch?v=qLEBXkHb_w4): Zachary Huang. Short, focused pretraining overview.
 - [Mastering LLM Techniques: Training](https://developer.nvidia.com/blog/mastering-llm-techniques-training/): Anjali Shah, Tiffany Yeung and Annamalai Chockalingam (NVIDIA). Building blocks of transformer training: tokenization, self-attention and faster attention variants such as FlashAttention and grouped-query attention.
 - [Techniques for Efficient and Reproducible Foundation Model Pre-Training](https://www.youtube.com/watch?v=vHCVNr0uX_k): Dan Su (NVIDIA), talk on NVIDIA Developer. The Nemotron pretraining workflow: data curation, mixture and ordering, and architecture iteration.
@@ -118,10 +121,11 @@ Selected talks, papers, courses, books, documentation and tools, grouped by topi
 
 #### Architecture and scaling laws
 
-- [Give Me 2 Hours, I'll Make LLM Architectures Click Forever](https://www.youtube.com/watch?v=CRHeytFA65g): Zachary Huang. In-depth tour of LLM architecture.
+- [Give Me 2 Hours, I'll Make LLM Architectures Click Forever](https://www.youtube.com/watch?v=CRHeytFA65g): Zachary Huang. How decoder-only Transformers are put together, including attention variants, embeddings and the blocks that show up in modern LLMs.
 - [Training Compute-Optimal Large Language Models (Chinchilla)](https://arxiv.org/abs/2203.15556): Jordan Hoffmann, Sebastian Borgeaud, Arthur Mensch et al. (DeepMind). Classic scaling-laws paper on compute-optimal pretraining.
-- [How to Loop Your Transformer: Loop Scaling, Specialization, and Parallel Inference](https://arxiv.org/abs/2610.40325): Chanakya Ekbote, Artidoro Pagnoni, Devendra Singh Sachan, Shruti Bhosale et al.. Study of looping Transformer layers: when it helps, loop-specific adapters and parallel decoding.
+- [How to Loop Your Transformer: Loop Scaling, Specialization, and Parallel Inference](https://arxiv.org/abs/2610.40325): Chanakya Ekbote, Artidoro Pagnoni, Devendra Singh Sachan, Shruti Bhosale et al. Study of looping Transformer layers: when it helps, loop-specific adapters and parallel decoding.
 - [NVIDIA NeMo Accelerates LLM Innovation with Hybrid State Space Model Support](https://developer.nvidia.com/blog/nvidia-nemo-accelerates-llm-innovation-with-hybrid-state-space-model-support/): Ashraf Eassa (NVIDIA). How NeMo and Megatron-Core support pretraining and fine-tuning hybrid state space models.
+- [CS25 V6: From Representation Learning to World Modeling](https://www.youtube.com/watch?v=GBd7iuJkW08): Hazel Nam (Brown University) and Lucas Maes (Mila). Seminar on world models moving from reconstruction to prediction in latent space, with two JEPA-based approaches.
 
 ### Data and Synthetic Data
 
@@ -135,10 +139,10 @@ Selected talks, papers, courses, books, documentation and tools, grouped by topi
 
 ### Evaluation and Benchmarking
 
-#### LLM-as-judge and evaluation methodology
+#### Evaluation methodology and LLM-as-judge
 
 - [Stanford CME295 Transformers & LLMs, Lecture 8: LLM Evaluation](https://www.youtube.com/watch?v=8fNP4N46RRo): Afshine Amidi and Shervine Amidi (Stanford Online). Evaluating LLM output, from human ratings and BLEU or ROUGE to LLM-as-a-judge, factuality, agent evaluation and benchmarks. Also: [syllabus](https://cme295.stanford.edu/syllabus/2025/), [slides](https://cme295.stanford.edu/slides/fall25-cme295-lecture8.pdf).
-- [Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena](https://arxiv.org/abs/2306.05685): Lianmin Zheng, Wei-Lin Chiang, Ying Sheng et al.. Shows strong LLM judges can agree closely with humans, and measures position, verbosity and self-enhancement bias.
+- [Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena](https://arxiv.org/abs/2306.05685): Lianmin Zheng, Wei-Lin Chiang, Ying Sheng et al. Shows strong LLM judges can agree closely with humans, and measures position, verbosity and self-enhancement bias.
 - [LLM Evaluation Needs a Real Science](https://www.youtube.com/watch?v=Fk7ro8YtUNA): Alex Shaw and Sanmi Koyejo, Snorkel AI. Talk on making LLM evaluation more rigorous than leaderboards.
 - [How to Benchmark Frontier LLM?](https://www.youtube.com/watch?v=CGjuKIppZSs): Florian Brand (Prime Intellect), on Deep Learning with Yacine. Practitioner discussion of how to benchmark frontier models.
 - [Why benchmarking is hard](https://epoch.ai/gradient-updates/why-benchmarking-is-hard): Florian Brand and Jean-Stanislas Denain (Epoch AI). Why two scores on the same benchmark are hard to compare: benchmark setup versus model access.
@@ -147,12 +151,17 @@ Selected talks, papers, courses, books, documentation and tools, grouped by topi
 - [Building strong safety evaluations](https://www.anthropic.com/research/building-strong-safety-evaluations): Ruth Appel, Evan Frondorf, Jeremy Hadfield et al. (Anthropic). How Anthropic designs, runs and reports safety evaluations.
 - [Scaling FineWeb to 1000+ languages, Step 1: finding signal in 100s of evaluation tasks](https://huggingface.co/spaces/HuggingFaceFW/blogpost-fine-tasks): Hynek Kydlíček, Guilherme Penedo, Clémentine Fourier, Nathan Habib and Thomas Wolf (Hugging Face). Screens hundreds of multilingual tasks to find evals that give reliable signal in small ablations.
 - [Detecting Data Contamination in LLMs via In-Context Learning (CoDeC)](https://arxiv.org/abs/2510.27055): Michał Zawalski, Meriem Boubdir, Klaudia Bałazy, Besmira Nushi and Pablo Ribalta (NVIDIA). Flags training-data contamination by measuring how in-context examples change model confidence.
+- [Building Closed-Loop Evals for a Multimodal Agent at Scale](https://www.youtube.com/watch?v=31GUkCBD-Uc): Soumya Gupta and Jai Chopra (Uber), talk at AI Engineer. How Uber builds closed-loop evaluations for a multimodal agent in production.
+- [Complete Beginner's Course on AI Evaluations in 50 Minutes](https://www.youtube.com/watch?v=TL527yTpxlk): Aman Khan, on Peter Yang's channel. Introductory walkthrough of AI evals practice, in about 50 minutes.
+- [Evaluating LLM-based Applications](https://www.youtube.com/watch?v=2CIIQ5KZWUM): Databricks. Talk on evaluating applications built on LLMs, not only the models themselves.
+- [The essentials of evaluating LLM systems](https://www.youtube.com/watch?v=pu4Yc1BQu6o): Snorkel AI. Talk on how to evaluate LLM systems in practice.
+- [Mitigating LLM Hallucinations with a Metrics-First Evaluation Framework](https://www.youtube.com/watch?v=u1pNrsR1txA): DeepLearning.AI. A metrics-first framework for spotting hallucination and related failures.
 
 #### Guides and courses
 
 - [AI Evals: Everything You Need to Know](https://hamel.dev/blog/posts/evals-faq/): Hamel Husain. Practical FAQ on designing and running AI evals.
 - [Evaluation Guidebook](https://huggingface.co/spaces/OpenEvals/evaluation-guidebook): OpenEvals (Hugging Face). Structured guidebook for LLM evaluation practice.
-- [AI Evals For Engineers & PMs (paid)](https://maven.com/parlance-labs/evals): Hamel Husain and Shreya Shankar, on Maven. Widely cited cohort course on evals.
+- [AI Evals For Engineers & PMs (paid)](https://maven.com/parlance-labs/evals): Hamel Husain and Shreya Shankar, on Maven. Cohort course on designing and running AI evals.
 
 #### Agent evaluation
 
@@ -163,12 +172,15 @@ Selected talks, papers, courses, books, documentation and tools, grouped by topi
 - [Terminal-Bench: Evaluating AI Agents (Stanford CS329Z Guest Lecture)](https://www.youtube.com/watch?v=7GW-9ug2nvw): Alex Shaw and Ryan Marten (Laude Institute), Stanford Online. How Terminal-Bench is built, from writing tasks and verifiers to preventing reward hacking.
 - [Benchtalks #1: Alex Shaw (Terminal-Bench, Harbor): Building the benchmark factory](https://www.youtube.com/watch?v=UCn5gG0haCI): Alex Shaw, Snorkel AI. How Terminal-Bench and Harbor were built.
 - [The Art & Science of Benchmarking Agents](https://www.youtube.com/watch?v=iNkFlCiij0U): Vincent Chen (Snorkel AI), talk at AI Engineer. How to design agent benchmarks.
+- [Agentic Evaluations Workshop](https://www.youtube.com/watch?v=UxMZfbWI3LY): Hugging Face. Workshop on evaluating agents.
 
 #### Benchmarks and leaderboards
 
 - [Humanity's First Exam: Measuring the Reliability Floor of LLMs](https://storage.googleapis.com/deepmind-media/papers/hfe_tech_paper.pdf): Oran Kelly, Anastasios Kementsietsidis, Chrysovalantis Anastasiou, Alex Yakubovich et al. (Google DeepMind). Benchmark of simple prompts that measures consistent success on easy variants, not only pass@1. Also: [leaderboard](https://www.kaggle.com/benchmarks/deepmind/hfe/tasks).
 - [Learnings from Auditing Public Evaluations](https://www.primeintellect.ai/blog/auditing-public-evaluations): Prime Intellect. Broken graders, reward hacking and saturated public evals, with open fixes.
-- [Intelligence Benchmarking (methodology)](https://artificialanalysis.ai/methodology/intelligence-benchmarking): Artificial Analysis. Public methodology behind a widely cited independent model leaderboard.
+- [Intelligence Benchmarking (methodology)](https://artificialanalysis.ai/methodology/intelligence-benchmarking): Artificial Analysis. Methodology behind an independent model leaderboard.
+- [Berkeley Function Calling Leaderboard (BFCL) V4](https://gorilla.cs.berkeley.edu/leaderboard.html): Shishir Patil et al. (UC Berkeley). Leaderboard and harness for tool and function calling. Also: [Gorilla repository](https://github.com/ShishirPatil/gorilla).
+- [Terminal-Bench 2](https://github.com/harbor-framework/terminal-bench-2): Harbor / Laude Institute. Second major version of Terminal-Bench. The list already has Terminal-Bench 1.
 
 ### Distributed Training and Systems
 
@@ -178,21 +190,26 @@ Selected talks, papers, courses, books, documentation and tools, grouped by topi
 - [Distributed LLM Training Explained: Data, Tensor and Pipeline Parallelism](https://www.youtube.com/watch?v=dHAEc9dmsF4): Codemia. Walks through training a 70B model on 512 GPUs, including ZeRO, FSDP and what goes wrong on long runs.
 - [Give Me 1 Hour, I'll Make LLM Training Engines Click Forever](https://www.youtube.com/watch?v=lrEL8y8oy7c): Zachary Huang. How large-scale training stacks are put together.
 - [Efficient Large-Scale Language Model Training on GPU Clusters Using Megatron-LM](https://www.youtube.com/watch?v=gHaNUcS1_O4): Jared Casper, talk at @Scale. Author talk on the Megatron-LM cluster-training paper.
-- [Efficient Large-Scale Language Model Training on GPU Clusters Using Megatron-LM](https://arxiv.org/abs/2104.04473): Deepak Narayanan, Mohammad Shoeybi, Jared Casper et al.. The standard paper on data, tensor and pipeline parallelism for LLM pretraining.
+- [Efficient Large-Scale Language Model Training on GPU Clusters Using Megatron-LM](https://arxiv.org/abs/2104.04473): Deepak Narayanan, Mohammad Shoeybi, Jared Casper et al. The standard paper on data, tensor and pipeline parallelism for LLM pretraining.
+- [Megatron-LM: Training Multi-Billion Parameter Language Models Using Model Parallelism](https://arxiv.org/abs/1909.08053): Mohammad Shoeybi, Mostofa Patwary, Raul Puri, Patrick LeGresley, Jared Casper and Bryan Catanzaro (NVIDIA). The 2019 paper that introduced Megatron-style intra-layer model parallelism. The list already has the later 2021 cluster-training paper and the Megatron-LM repository.
+- [PipeDream: Fast and Efficient Pipeline Parallel DNN Training](https://arxiv.org/abs/1806.03377): Aaron Harlap, Deepak Narayanan, Amar Phanishayee, Vivek Seshadri, Nikhil Devanur, Greg Ganger and Phil Gibbons. Pipeline-parallel training paper, including the 1F1B schedule later used in large LLM training.
+- [Sequence Parallelism: Long Sequence Training from System Perspective](https://aclanthology.org/2023.acl-long.134/): Shenggui Li, Fuzhao Xue, Chaitanya Baranwal, Yongbin Li and Yang You. ACL 2023 paper on sequence (ring) parallelism for long-context training.
 - [Efficiently Scale LLM Training Across a Large GPU Cluster with Alpa and Ray](https://developer.nvidia.com/blog/efficiently-scale-llm-training-across-a-large-gpu-cluster-with-alpa-and-ray/): Jiao Dong, Hao Zheng, Lianmin Zheng, Phi Nguyen et al. (NVIDIA). How Alpa searches for a parallelism plan and Ray runs it across a cluster.
 - [How Do You Train One Model on 16,000 GPUs?](https://wrightfunctions.com/articles/training-on-16000-gpus/): Konrad Wright. Practitioner account of large-scale training failures and coordination.
-- [Training Foundation Models on a Full-Stack AMD Platform: Compute, Networking, and System Design](https://arxiv.org/abs/2511.17127): Quentin Anthony, Beren Millidge et al. (Zyphra, IBM, AMD). Public case study of large MoE pretraining on AMD MI300X, covering collectives, sizing and operations.
+- [Training Foundation Models on a Full-Stack AMD Platform: Compute, Networking, and System Design](https://arxiv.org/abs/2511.17127): Quentin Anthony, Yury Tokpanov, Skyler Szot et al. (Zyphra, IBM, AMD). Case study of large MoE pretraining on AMD MI300X, covering collectives, sizing and operations.
+- [The Engineering Behind Training a 2 Trillion Parameter LLM](https://www.youtube.com/watch?v=yn4GGAtZ7QE): PY. The engineering of very large-scale LLM training, from the same series as the inference talks already on the list.
+- [DeepSpeed: All the tricks to scale to gigantic models](https://www.youtube.com/watch?v=pDGI668pNg0): Mark Saroufim. DeepSpeed's methods for scaling training, including ZeRO and related techniques.
 
 #### Mixture of Experts
 
 - [Mixture of Experts Explained](https://huggingface.co/blog/moe): Omar Sanseviero, Lewis Tunstall, Philipp Schmid, Sourab Mangrulkar et al. (Hugging Face). Sparse expert routing, load balancing and Switch Transformers. Read before the handbook below.
 - [The Ultimate MoE Training Handbook](https://huggingface.co/spaces/huggingface/moe-blogpost): Nouamane Tazi, Leandro von Werra and Thomas Wolf (Hugging Face). Practical guide to training MoE models with Megatron-LM: routing, expert parallelism and communication. Also: [section 3.2, who selects](https://huggingface.co/spaces/huggingface/moe-blogpost#s-3-2-who-selects).
+- [Scaling Large MoE Models with Wide Expert Parallelism on NVL72 Rack Scale Systems](https://developer.nvidia.com/blog/scaling-large-moe-models-with-wide-expert-parallelism-on-nvl72-rack-scale-systems/): Eduardo Alvarez, Chen Xiaoming, Jun Yang, Kaiyu Xie and Dongxu Yang (NVIDIA). How wide expert parallelism is used to serve and scale large MoE models on NVL72 racks.
 
 #### GPUs and hardware
 
 - [How To Scale Your Model](https://jax-ml.github.io/scaling-book/): Jacob Austin, Sholto Douglas, Roy Frostig, Anselm Levskaya et al. (Google DeepMind). Systems book on LLM training and inference: accelerators, roofline analysis, communication and parallelism.
 - [How to Think About GPUs](https://jax-ml.github.io/scaling-book/gpus/): Jacob Austin, Swapnil Patil, Adam Paszke et al. (Google DeepMind). The GPU chapter of How To Scale Your Model: architecture, networking and collectives.
-- [NVFP4 Trains with Precision of 16-Bit and Speed and Efficiency of 4-Bit](https://developer.nvidia.com/blog/nvfp4-trains-with-precision-of-16-bit-and-speed-and-efficiency-of-4-bit): NVIDIA Technical Blog. Native 4-bit training with NVFP4.
 
 ### Post-training (SFT, RLHF, RL)
 
@@ -202,18 +219,19 @@ Selected talks, papers, courses, books, documentation and tools, grouped by topi
 - [Introduction to LLM Post Training](https://www.youtube.com/watch?v=1pmyTnGOevU): Maxime Labonne. Compact post-training survey.
 - [Today's Most Impactful Post-Training Research Directions](https://www.youtube.com/watch?v=Ud4sQz-5TOk): Nathan Lambert, talk at Cornell University. Open problems in post-training, from character training to agentic RL and open RL environments.
 - [Stanford CS336, Lecture 15: Mid/Post-Training](https://www.youtube.com/watch?v=2oH6PWPrYFo): Tatsunori Hashimoto (Stanford). Mid-training, SFT and RLHF.
-- [Post-Training Is Where Models Are Made Now](https://www.the-information-bottleneck.com/p/post-training-is-where-models-are-a6d484e3): Ravid Shwartz Ziv, with Maxime Labonne. Discussion of SFT, RL and distillation and why post-training shapes most useful behavior.
-- [LLM Post-Training: A Deep Dive into Reasoning Large Language Models](https://arxiv.org/abs/2502.21321): Komal Kumar, Tajamul Ashraf, Omkar Thawakar, Rao Muhammad Anwer et al.. Survey of post-training methods for reasoning models.
+- [Post-Training Is Where Models Are Made Now](https://www.the-information-bottleneck.com/p/post-training-is-where-models-are-a6d484e3): Ravid Shwartz Ziv, podcast with Maxime Labonne. Conversation on SFT, RL and distillation, and why post-training now shapes most of a model's useful behavior.
+- [LLM Post-Training: A Deep Dive into Reasoning Large Language Models](https://arxiv.org/abs/2502.21321): Komal Kumar, Tajamul Ashraf, Omkar Thawakar, Rao Muhammad Anwer et al. Survey of post-training methods for reasoning models.
 - [Reinforcement Learning, Kernels, Reasoning, Quantization & Agents (Full Workshop)](https://www.youtube.com/watch?v=OkEGJ5G3foU): Daniel Han, workshop at AI Engineer. RL for LLMs including reward design, plus kernels and very low-bit quantization of models such as DeepSeek-R1.
 
 #### RLHF and preference learning
 
 - [Reinforcement Learning with Human Feedback (RLHF), Clearly Explained!!!](https://www.youtube.com/watch?v=qPN_XZcJf_s): Josh Starmer (StatQuest). First-principles explainer of RLHF.
 - [Reinforcement Learning: Mathematics and algorithms from MDPs to RLHF, InstructGPT, and DeepSeek-R1, with Python](https://zenodo.org/records/23996511): Dipesh Gautam. Free open textbook from MDPs to RLHF and reasoning-model RL. Also: [code](https://github.com/dipeshgautam2012/rl-book-project).
+- [Give Me 12 Minutes, and DPO Will Click Forever](https://www.youtube.com/watch?v=y2aBgSgbsIk): Zachary Huang. Direct Preference Optimization, in the same series as several talks already on the list.
 
 #### Reasoning, RL and fine-tuning
 
-- [DeepSeek's GRPO (Group Relative Policy Optimization)](https://www.youtube.com/watch?v=xT4jxQUl0X8): Julia Turc. Clear explainer of GRPO.
+- [DeepSeek's GRPO (Group Relative Policy Optimization)](https://www.youtube.com/watch?v=xT4jxQUl0X8): Julia Turc. How Group Relative Policy Optimization works, the method behind much recent reasoning-model post-training.
 - [Stanford CS25 V5: Large Language Model Reasoning](https://www.youtube.com/watch?v=ebnX5Ur1hBk): Denny Zhou (Google DeepMind), on Stanford Online. Reasoning, decoding-time compute, and when RL with verifiers helps more than prompting or SFT.
 - [LoRA Without Regret](https://thinkingmachines.ai/blog/lora/): John Schulman and Thinking Machines Lab. Shows carefully configured LoRA can match full fine-tuning on post-training workloads. Also: [TRL reproduction guide](https://huggingface.co/docs/trl/main/en/lora_without_regret).
 
@@ -226,31 +244,41 @@ Selected talks, papers, courses, books, documentation and tools, grouped by topi
 - [The Engineering Behind LLM Inference: Speculative Decoding and Long Context](https://www.youtube.com/watch?v=jLDyJqAOrmQ): PY. Follow-up on speculative decoding and long context.
 - [Inference Engines explained in 10min..](https://www.youtube.com/watch?v=_xM8scs4_x4): Caleb Writes Code. Short tour of llama.cpp, vLLM, SGLang, TensorRT-LLM and TGI.
 - [Give Me 1 Hour, I'll Make LLM Inference Engines Click Forever](https://www.youtube.com/watch?v=I2QhfZ0aVmk): Zachary Huang. How an inference engine runs, from the KV cache and continuous batching to PagedAttention, speculative decoding and parallelism.
-- [LLM Inference Handbook](https://handbook.modular.com/): Modular. Public handbook on the main ideas in LLM inference and serving.
+- [LLM Inference Handbook](https://handbook.modular.com/): Modular. Handbook on the main ideas in LLM inference and serving.
 - [An Open Field Guide to Inference Engineering](https://docs.modelplane.ai/guides/inference-guide/): Modelplane. Practical guide to designing and operating LLM inference systems.
+- [LLM Inference Benchmarking: Fundamental Concepts](https://developer.nvidia.com/blog/llm-benchmarking-fundamental-concepts/): Vinh Nguyen, Wenwen Gao, Emily Apsey, Ganesh Kudleppanavar, Neelay Shah and Elias Bermudez (NVIDIA). First post in a three-part series on latency and throughput metrics for LLM inference. Also: [GenAI-Perf and NIM](https://developer.nvidia.com/blog/llm-performance-benchmarking-measuring-nvidia-nim-performance-with-genai-perf/), [Performance Tuning with TensorRT-LLM](https://developer.nvidia.com/blog/llm-inference-benchmarking-performance-tuning-with-tensorrt-llm/).
+- [The KV Cache: Memory Usage in Transformers](https://www.youtube.com/watch?v=80bIUggRJf4): Efficient NLP. How the KV cache uses memory in transformers.
+- [Mastering LLM Inference Optimization From Theory to Cost Effective Deployment](https://www.youtube.com/watch?v=9tvJ_GYJA-o): Mark Moyou, talk at AI Engineer. Inference optimization from theory through cost-aware deployment. Complements his pipeline talk already on the list.
+- [Optimizing LLM Training and Inference Performance on GPUs (Workshop)](https://www.youtube.com/watch?v=uV_aY2JDyc0): Faradawn Yang, at the Optimized AI Conference. Workshop on GPU performance for both training and inference.
 
 #### vLLM and serving systems
 
-- [Inside vLLM: Anatomy of a High-Throughput LLM Inference System](https://www.aleksagordic.com/blog/vllm): Aleksa Gordić. Detailed walkthrough of vLLM from scheduling and PagedAttention to the serving path.
+- [vLLM documentation](https://docs.vllm.ai/en/latest/): vLLM project. Official documentation for the vLLM serving engine. Also: [Tool Calling](https://docs.vllm.ai/en/latest/features/tool_calling/), [Data Parallel Deployment](https://docs.vllm.ai/en/latest/serving/data_parallel_deployment/).
+- [Inside vLLM: Anatomy of a High-Throughput LLM Inference System](https://www.aleksagordic.com/blog/vllm): Aleksa Gordić. How vLLM is built, from scheduling and PagedAttention to the serving path.
 - [Continuous batching from first principles](https://huggingface.co/blog/continuous_batching): Rémi Ouazan Reboul and Luc Georges (Hugging Face). Derives continuous batching from attention and the KV cache.
 - [vLLM Deep Dive: PagedAttention, Scheduling and Tuning](https://blog.shubhamtatvamasi.com/vllm-deep-dive-how-pagedattention-continuous-batching-and-the-v1-engine-serve-llms-in-production): Shubham Tatvamasi. Production-oriented look at PagedAttention, continuous batching and the V1 engine.
 - [How NVIDIA Dynamo Speeds Up LLM Inference with Disaggregated Serving](https://www.youtube.com/watch?v=7_h-024X7l8): Nathan Sudhakar. Disaggregated prefill and decode with NVIDIA Dynamo.
 - [How to Reduce KV Cache Bottlenecks with NVIDIA Dynamo](https://developer.nvidia.com/blog/how-to-reduce-kv-cache-bottlenecks-with-nvidia-dynamo): NVIDIA Technical Blog. KV-cache bottlenecks and how Dynamo addresses them.
 - [Disaggregated Inference at Scale with PyTorch & vLLM](https://pytorch.org/blog/disaggregated-inference-at-scale-with-pytorch-vllm/): Hongyi Jia, Jinghui Zhang, Lu Fang, Stephen Chen et al. (PyTorch). Disaggregated prefill and decode serving with PyTorch and vLLM.
-- [Interactive Tutorials on AI: Flow Matching, Diffusion, and Speculative Decoding](https://www.fast.ai/posts/2026-11-30-tutorials/): Tommy C, Erik Gaasedelen and Rachel Thomas (fast.ai). Interactive tutorials; the speculative decoding material is the relevant part here.
+- [Interactive Tutorials on AI: Flow Matching, Diffusion, and Speculative Decoding](https://www.fast.ai/posts/2026-11-30-tutorials/): Tommy C, Erik Gaasedelen, Rachel Thomas and Lisa Dlima (fast.ai). Interactive tutorials; the speculative decoding material is the relevant part here.
 
 ### Compression, Quantization and Distillation
 
 #### Pruning and compression
 
-- [Compact Language Models via Pruning and Knowledge Distillation](https://arxiv.org/abs/2407.14679): Saurav Muralidharan, Sharath Turuvekere Sreenivas, Raviraj Joshi et al.. Pruning followed by distillation, deriving 8B and 4B Minitron models from Nemotron-4 15B with far fewer tokens.
+- [Compact Language Models via Pruning and Knowledge Distillation](https://arxiv.org/abs/2407.14679): Saurav Muralidharan, Sharath Turuvekere Sreenivas, Raviraj Joshi et al. Pruning followed by distillation, deriving 8B and 4B Minitron models from Nemotron-4 15B with far fewer tokens.
 - [LLM Model Pruning and Knowledge Distillation with NVIDIA NeMo Framework](https://developer.nvidia.com/blog/llm-model-pruning-and-knowledge-distillation-with-nvidia-nemo-framework/): Gomathy Venkata Krishnan, Vinh Nguyen, Shashank Verma, Asha Anoosheh et al. (NVIDIA). Worked tutorial that prunes a Llama 3.1 8B teacher to 4B and distills it.
 - [Choose Your Model Size: Any Compression of Large Language Models Without Re-Computation](https://arxiv.org/abs/2502.01717): Martin Genzel, Patrick Putzky, Pengfei Zhao et al. (TMLR). ACIP: prune once, then cut a model to any size without re-running compression.
-- [Float8@2bits: Entropy Coding Enables Data-Free Model Compression](https://arxiv.org/abs/2601.22787): Patrick Putzky, Martin Genzel, Mattes Mollenhauer, Sebastian Schulze et al.. Data-free compression using Float8 and entropy coding.
+- [Float8@2bits: Entropy Coding Enables Data-Free Model Compression](https://arxiv.org/abs/2601.22787): Patrick Putzky, Martin Genzel, Mattes Mollenhauer, Sebastian Schulze et al. Data-free compression using Float8 and entropy coding.
+- [WMT26 Shared Task: Model Compression](https://www2.statmt.org/wmt26/model-compression.html): WMT26 (EMNLP 2026). Shared task on compressing models for machine translation, a current public compression evaluation setting.
 
 #### Quantization
 
 - [How LLMs survive in low precision: Quantization Fundamentals](https://www.youtube.com/watch?v=qoQJq5UwV1c): Julia Turc. Integer and floating-point formats, PTQ versus QAT, scale, zero point and clipping.
+- [Model Quantization: Concepts, Methods, and Why It Matters](https://developer.nvidia.com/blog/model-quantization-concepts-methods-and-why-it-matters/): Ruixiang Wang and Luca Spindler (NVIDIA). First post in a quantization series covering formats, PTQ versus QAT, and why quantization works. Also: [Post-Training Quantization Using NVIDIA Model Optimizer](https://developer.nvidia.com/blog/model-quantization-post-training-quantization-using-nvidia-model-optimizer/).
+- [Optimizing LLMs for Performance and Accuracy with Post-Training Quantization](https://developer.nvidia.com/blog/optimizing-llms-for-performance-and-accuracy-with-post-training-quantization/): Eduardo Alvarez, Huizi Mao, Wei-Ming Chen and Omri Almog (NVIDIA). Post-training quantization for inference performance with limited accuracy loss.
+- [NVFP4 Trains with Precision of 16-Bit and Speed and Efficiency of 4-Bit](https://developer.nvidia.com/blog/nvfp4-trains-with-precision-of-16-bit-and-speed-and-efficiency-of-4-bit): NVIDIA Technical Blog. Native 4-bit training with NVFP4.
+- [Introducing NVFP4 for Efficient and Accurate Low-Precision Inference](https://developer.nvidia.com/blog/introducing-nvfp4-for-efficient-and-accurate-low-precision-inference/): Eduardo Alvarez, Omri Almog, Eric Chung, Simon Layton, Dusan Stosic, Ronny Krashinsky and Kyle Aubrey (NVIDIA). NVFP4 for inference. Complements the related post on NVFP4 for training.
 - [any4: Learned 4-bit Numeric Representation for LLMs](https://arxiv.org/abs/2507.04610): Mostafa Elhoushi and Jeff Johnson. Learned 4-bit weight format for LLM quantization. Also: [code](https://github.com/facebookresearch/any4).
 - [Beyond Outliers: A Study of Optimizers Under Quantization](https://arxiv.org/abs/2509.23500): Georgios Vlassis, Saleh Ashkboos, Alexandra Volkova, Torsten Hoefler and Dan Alistarh. How optimizer choice interacts with quantization.
 
@@ -259,11 +287,12 @@ Selected talks, papers, courses, books, documentation and tools, grouped by topi
 - [Everything You Need to Know about Knowledge Distillation](https://huggingface.co/blog/Kseniase/kd): Alyona Vert, edited by Ksenia Se. Teacher-student distillation, main variants, scaling laws and limits.
 - [EfficientML.ai Lecture 9: Knowledge Distillation (MIT 6.5940, Fall 2026)](https://www.youtube.com/watch?v=JIPaWplqj_A): MIT HAN Lab. The distillation lecture of the 2026 course.
 - [Build A Reasoning Model From Scratch 8: Distillation](https://www.youtube.com/watch?v=msp69FR5NZs): Sebastian Raschka. Distillation episode of the reasoning-model series.
-- [Distillation Scaling Laws](https://arxiv.org/abs/2502.08606): Dan Busbridge, Amitis Shidani, Floris Weers et al.. How student quality scales with size, tokens and teacher loss, and when distillation beats training from scratch.
+- [Distillation Scaling Laws](https://arxiv.org/abs/2502.08606): Dan Busbridge, Amitis Shidani, Floris Weers et al. How student quality scales with size, tokens and teacher loss, and when distillation beats training from scratch.
 - [Don't Ignore the Tail: Decoupling top-K Probabilities for Efficient Language Model Distillation](https://arxiv.org/abs/2602.20816): Sayantan Dasgupta, Trevor Cohn and Timothy Baldwin. Tail-aware distillation loss that avoids domination by the teacher's top modes.
 - [A Study on Hidden Layer Distillation for Large Language Model Pre-Training](https://arxiv.org/abs/2605.11513): Maxime Guigon, Lucas Dixon and Michaël E. Sander. Hidden-state distillation during pretraining, beyond logit matching.
 - [Improving Language Model Distillation through Hidden State Matching](https://openreview.net/forum?id=IcVSKhVpKu): Sayantan Dasgupta and Trevor Cohn (ICLR 2025). Earlier hidden-state matching work for distillation.
 - [MOPD: how frontier labs merge RL experts into one model and how to do it using TRL](https://huggingface.co/blog/sergiopaniego/mopd-trl): Sergio Paniego. Multi-teacher on-policy distillation, with a TRL walkthrough.
+- [A Comprehensive Survey on Knowledge Distillation](https://arxiv.org/abs/2503.12067): Amir M. Mansourian, Rozhan Ahmadi et al. 2025 survey of knowledge distillation, including LLM settings. Complements the Hugging Face distillation blog already on the list.
 
 ### Agents
 
@@ -275,17 +304,20 @@ Selected talks, papers, courses, books, documentation and tools, grouped by topi
 - [Small Language Models are the Future of Agentic AI](https://arxiv.org/abs/2506.02153): Peter Belcak, Greg Heinrich, Shizhe Diao et al. (NVIDIA). Position paper arguing smaller specialized models often suit agent systems better.
 - [Loop Engineering explained in 8min..](https://www.youtube.com/watch?v=4biXYSNkn9Y): Caleb Writes Code. Putting loops around the agent and its environment to handle wider scope.
 - [Weight-Space Programming explained in 10min..](https://www.youtube.com/watch?v=77hHgDkbtLI): Caleb Writes Code. An LLM inspecting and editing another model's weights.
+- [Ontologies as Guardrails for Agents](https://www.youtube.com/watch?v=438fSpJ-FjE): Frank Coyle (UC Berkeley), talk at AI Engineer. Using ontologies as guardrails for agent behavior.
+- [From 46% to 90%: Fine-Tuning Tiny LLMs for On-Device Agents](https://www.youtube.com/watch?v=-TiET_K-E_g): Cormac Brick (Google), talk at AI Engineer. Fine-tuning small models so they can act as on-device agents.
 
 #### Tool use and frameworks
 
 - [How AI Agents Use Tools: Function Calling & MCP (Stanford CS329Z Lecture 4)](https://www.youtube.com/watch?v=s0S38lz6O7M): Diyi Yang (Stanford Online). Function calling and the Model Context Protocol.
-- [DSPy vs. LangGraph: AI Agent Frameworks Explained (Stanford CS329Z Lecture 5)](https://www.youtube.com/watch?v=q0Q-Hy8TTps): Michael Ryan (Stanford Online). Compares two widely used agent frameworks.
+- [DSPy vs. LangGraph: AI Agent Frameworks Explained (Stanford CS329Z Lecture 5)](https://www.youtube.com/watch?v=q0Q-Hy8TTps): Michael Ryan (Stanford Online). Compares DSPy and LangGraph as agent frameworks.
 - [Multi-Agent Systems: When More Agents Help or Hurt (Stanford CS329Z Lecture 8)](https://www.youtube.com/watch?v=TlX_ft_PQIM): Michael Ryan (Stanford Online). When multi-agent setups help and when they hurt.
 - [Optimizing AI Agents: Prompts vs. Weights, GEPA and GRPO (Stanford CS329Z Lecture 9)](https://www.youtube.com/watch?v=e_m99aR7_3Q): Michael Ryan (Stanford Online). Optimizing agents through prompts or weights.
+- [ToolBench](https://github.com/OpenBMB/ToolBench): OpenBMB. ICLR 2024 platform and benchmark for training, serving and evaluating tool-using LLMs.
 
 #### Harnesses
 
-- [Harness²: Recursive Agent Harnessing for an Open World](https://arxiv.org/abs/2610.14224): Ruiyao Xu, Yanfei Chen, Zhongying CuiZhu, Bhavana Dalvi Mishra et al. (Google Research). Improves an agent's prompts, tools, memory and skills with model weights fixed. Also: [code](https://github.com/google-research/harness2), [site](https://harness2.github.io).
+- [Harness²: Recursive Agent Harnessing for an Open World](https://arxiv.org/abs/2610.14224): Ruiyao Xu, Yanfei Chen, Zhongying CuiZhu, Bhavana Dalvi Mishra et al. (Google Cloud AI Research and Northwestern University). Improves an agent's prompts, tools, memory and skills with model weights fixed. Also: [code](https://github.com/google-research/harness2), [site](https://harness2.github.io).
 - [Harness Engineering Full Course: Claude Code From First Principles](https://www.youtube.com/watch?v=dHJxhvKIMlU): Decoding AI. Free two-hour course on building a coding-agent harness.
 - [Don't Train the Model, Evolve the Harness (ADK + Gemma 4, Part 3)](https://www.youtube.com/watch?v=ajzjtJR9-uY): Anusha Sabbineni. Improving the agent harness instead of the model weights.
 
@@ -298,17 +330,17 @@ Selected talks, papers, courses, books, documentation and tools, grouped by topi
 
 #### Free books and online texts
 
-- [Inference Engineering](https://www.baseten.co/inference-engineering): Baseten. Public book on LLM inference engineering.
-- [Inference Engineering (Manning)](https://www.manning.com/books/inference-engineering): Guglielmo Iozzia, Pere Martra, Vivek Kalyanarangan and Harshwardhan Fartale. Short free ebook on speeding up and serving LLMs. Also: [free ebook post](https://blog.manning.com/free-ebook-inference-engineering).
+- [Inference Engineering](https://www.baseten.co/inference-engineering): Baseten. Book on LLM inference engineering.
 - [Build a Large Language Model (From Scratch)](https://github.com/rasbt/LLMs-from-scratch): Sebastian Raschka. Free code repository behind the book. Also: [book](https://www.manning.com/books/build-a-large-language-model-from-scratch) (paid).
 - [Foundations of Large Language Models](https://arxiv.org/abs/2501.09223): Tong Xiao and Jingbo Zhu. Free book-length introduction to LLM foundations and pretraining.
 - [Agentic Design Patterns](https://docs.google.com/document/d/1rsaK53T3Lg5KoGwvf8ukOUvbELRtH-V0LnOIFDxBryE/preview): Antonio Gulli. Freely shared book-length collection of agent design patterns.
 
 #### Published books (paid)
 
+- [Inference Engineering (Manning)](https://www.manning.com/books/inference-engineering): Guglielmo Iozzia, Pere Martra, Vivek Kalyanarangan and Harshwardhan Fartale. A Manning book (ISBN 9781638358879) that collects five chapters from other Manning books on speeding up and serving LLMs. The eBook is offered free via the [Manning blog](https://blog.manning.com/free-ebook-inference-engineering); otherwise paid.
 - [Hands-On LLM Serving and Optimization (paid)](https://www.oreilly.com/library/view/hands-on-llm-serving/9798341621480/): Chi Wang and Peiheng Hu (O'Reilly). Batching, KV cache, quantization, distributed serving and cost.
 - [LLM Engineer's Handbook (paid)](https://www.oreilly.com/library/view/llm-engineers-handbook/9781836200079/): Paul Iusztin and Maxime Labonne (Packt). Building, fine-tuning, aligning and deploying LLM systems. Also: [code](https://github.com/PacktPublishing/LLM-Engineers-Handbook).
-- [Designing Large Language Model Applications (paid)](https://www.oreilly.com/library/view/designing-large-language/9781098150495/): Suhas Pai (O'Reilly). Datasets, Transformer variants, fine-tuning, RAG and agents for LLM applications.
+- [Designing Large Language Model Applications (paid)](https://www.oreilly.com/library/view/designing-large-language/9781098150495/): Suhas Pai (O'Reilly). Datasets, Transformer variants, fine-tuning, RAG and agents for LLM applications. Also: [companion repo](https://github.com/piesauce/llm-playbooks).
 - [An Illustrated Guide to AI Agents (paid)](https://ai-agents-book.com/): Maarten Grootendorst and Jay Alammar (O'Reilly). Illustrated guide to agent architecture, reasoning, memory, tools and evaluation. Also: [O'Reilly page](https://www.oreilly.com/library/view/an-illustrated-guide/9798341662681/).
 - [Hands-On Large Language Models (paid)](https://www.llm-book.com/): Jay Alammar and Maarten Grootendorst (O'Reilly). Illustrated book covering representations, RAG, multimodal models and fine-tuning. Also: [O'Reilly page](https://www.oreilly.com/library/view/hands-on-large-language/9781098150952/).
 - [Generative AI Design Patterns (paid)](https://www.oreilly.com/library/view/generative-ai-design/9798341622654/): Valliappa Lakshmanan and Hannes Hapke (O'Reilly). Patterns for designing generative AI and LLM applications.
@@ -323,6 +355,9 @@ Selected talks, papers, courses, books, documentation and tools, grouped by topi
 - [NVIDIA NeMo Skills](https://github.com/NVIDIA-NeMo/Skills): NVIDIA. Toolkit for LLM skill training and evaluation, including tool-calling evals. Also: [evaluation docs](https://nvidia-nemo.github.io/Skills/evaluation).
 - [NeMo Evaluator](https://github.com/NVIDIA-NeMo/Evaluator): NVIDIA. Open library for scalable, reproducible model and benchmark evaluation.
 - [AutoFA: Towards Targeted AI Improvement](https://github.com/NVIDIA/AutoFA): NVIDIA. Automated failure analysis of eval runs. Also: [blog](https://huggingface.co/blog/nvidia/autofa).
+- [EvalScope](https://github.com/modelscope/evalscope): ModelScope. Open framework for evaluating LLMs, VLMs and related models, including performance benchmarks. Also: [extended benchmarks docs](https://evalscope.readthedocs.io/en/latest/third_party/index.html).
+- [DeepEval](https://github.com/confident-ai/deepeval): Confident AI. Open LLM evaluation framework, often described as pytest for LLMs.
+- [eval-author](https://github.com/NVIDIA-NeMo/eval-author): NVIDIA. Research-preview skills that help a coding assistant write evals for custom agents, review existing suites and find coverage gaps. Works with NeMo Gym and Harbor.
 
 #### Training and post-training
 
@@ -333,6 +368,9 @@ Selected talks, papers, courses, books, documentation and tools, grouped by topi
 - [Model-Optimizer examples/gpt-oss](https://github.com/NVIDIA/Model-Optimizer/tree/main/examples/gpt-oss): NVIDIA. Quantization-aware training recipes for gpt-oss in MXFP4, plus conversion for TensorRT-LLM, vLLM and SGLang.
 - [Accelerate documentation](https://huggingface.co/docs/accelerate/en/index): Hugging Face. Official docs for PyTorch training across devices with mixed precision, FSDP and DeepSpeed.
 - [PyTorch Distributed Overview](https://docs.pytorch.org/tutorials/beginner/dist_overview.html): PyTorch. Map of PyTorch's distributed APIs (DDP, FSDP, tensor parallel, RPC).
+- [Megatron-Bridge](https://github.com/NVIDIA-NeMo/Megatron-Bridge): NVIDIA. Training library for Megatron-based models with bidirectional conversion to and from Hugging Face.
+- [Automodel](https://github.com/NVIDIA-NeMo/Automodel): NVIDIA. PyTorch-distributed training library for LLMs and VLMs with first-class Hugging Face support.
+- [Profiling in PyTorch (Part 1): A Beginner's Guide to torch.profiler](https://huggingface.co/blog/torch-profiler): Aritra Roy Gosthipaty, Sayak Paul, Sergio Paniego, Remi Ouazan Reboul and Pedro Cuenca (Hugging Face). Introduction to torch.profiler for finding training and inference bottlenecks.
 
 #### Data and templates
 
