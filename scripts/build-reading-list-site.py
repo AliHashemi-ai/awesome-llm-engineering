@@ -3,9 +3,10 @@
 
 The README is the only source of truth. This script reads the
 "## Reading list" section (up to "## My notes"), parses every primary entry
-of the form
+in either the original bullet form or the bold card form
 
     - [Title](url): Author. Description. Also: [label](url), [label](url).
+    **[Title](url)**: Author. Description. Also: [label](url), [label](url).
 
 and writes:
 
@@ -164,7 +165,8 @@ def parse_readme(text):
 
     block = lines[start:end]
     first_h3 = next(i for i, l in enumerate(block) if l.startswith("### "))
-    intro = " ".join(l for l in block[1:first_h3] if l and not l.lstrip().startswith("- ["))
+    intro = " ".join(l for l in block[1:first_h3]
+                     if l and not l.startswith(("<", "[", "**", "- ")))
 
     sections, entries, raw_lines = [], [], []
     section = subsection = None
@@ -177,6 +179,17 @@ def parse_readme(text):
         if line.startswith("#### "):
             subsection = {"name": line[5:].strip(), "slug": slugify(line[5:])}
             section["subsections"].append(subsection)
+            continue
+        # GitHub resource cards keep one exact markdown entry inside each cell.
+        # Presentation markup is excluded from the resource data.
+        if line.startswith("**["):
+            card = re.fullmatch(r"\*\*(\[[^\]]+\]\([^)\s]+\))\*\*: (.+)", line)
+            if not card:
+                sys.exit(f"error: malformed card entry: {line!r}")
+            line = f"- {card.group(1)}: {card.group(2)}"
+        if re.fullmatch(r"</?(?:table|tr)>|<td(?: [^>]*)?>|</td>", line):
+            continue
+        if re.fullmatch(r'<a href="[^"]+"><img [^>]+></a>(?:<br>)?', line):
             continue
         if not line.startswith("- ["):
             if line.strip():

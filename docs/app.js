@@ -201,9 +201,9 @@
     var t = titleHtml(e);
     var media = "";
     if (e.youtubeId) {
-      media = '<div class="thumb"><img src="https://i.ytimg.com/vi/' + encodeURIComponent(e.youtubeId) +
+      media = '<a class="thumb" href="' + esc(safeUrl(e.url)) + '" target="_blank" rel="noopener noreferrer" aria-label="Watch ' + esc(e.title) + '"><img src="https://i.ytimg.com/vi/' + encodeURIComponent(e.youtubeId) +
         '/hqdefault.jpg" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" width="480" height="360">' +
-        '<span class="play">' + PLAY + "Video</span></div>";
+        '<span class="play">' + PLAY + "Video</span></a>";
     } else {
       media = '<div class="tile" aria-hidden="true">' + ICONS[e.type] +
         '<span class="tile-type">' + esc(TYPES[e.type]) + '</span><span class="tile-label">' + esc(e.host) + "</span></div>";
@@ -277,7 +277,7 @@
 
   /* Static chrome */
 
-  var totalFree = ENTRIES.filter(function (e) { return !e.paid; }).length;
+  var totalUnmarked = ENTRIES.filter(function (e) { return !e.paid; }).length;
   var totalVideo = ENTRIES.filter(function (e) { return e.type === "video" || e.type === "playlist"; }).length;
 
   function renderStats() {
@@ -285,7 +285,7 @@
       { n: ENTRIES.length, label: "Resources", act: "reset" },
       { n: SECTIONS.length, label: "Topics", act: "topics" },
       { n: totalVideo, label: "Videos and playlists", act: "videos" },
-      { n: totalFree, label: "Free to read or watch", act: "free" }
+      { n: totalUnmarked, label: "Entries without (paid)", act: "free" }
     ];
     document.getElementById("stats").innerHTML = items.map(function (it) {
       return "<div><dt>" + it.label + '</dt><dd><button type="button" data-stat="' + it.act + '" aria-label="' +

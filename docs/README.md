@@ -1,6 +1,6 @@
 # Reading list explorer
 
-A static, interactive view of the [Reading list](../README.md#reading-list): search, topic and type filters, free or paid, and links you can share.
+A static, interactive view of the [Reading list](../README.md#reading-list) with search, topic and type filters, paid-label filters, and links you can share.
 
 - `index.html`, `styles.css`, `app.js`: the page (plain HTML, CSS and JavaScript, no framework, no build step to view it)
 - `data.json`, `data.js`: the list itself, **generated** from `README.md`. Do not edit them by hand.
@@ -12,7 +12,9 @@ python3 scripts/build-reading-list-site.py          # writes docs/data.json and 
 python3 scripts/build-reading-list-site.py check    # verify only
 ```
 
-The script rebuilds every entry back into a markdown line and stops with an error if anything differs from the README, so the page cannot drift from the list.
+The script accepts the original `- [Title](url): ...` entries and the visual card form `**[Title](url)**: ...`. It ignores the surrounding presentation table and normalizes each card to the original line before checking the exact title, URL, author, description and Also links.
+
+The price control follows the literal `(paid)` labels in the README. Unmarked entries have no such label. Availability and pricing are set by each source.
 
 ## Preview locally
 
