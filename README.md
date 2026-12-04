@@ -962,7 +962,7 @@ Selected talks, papers, courses, books, documentation and tools, grouped by topi
 </td>
 <td valign="middle">
 
-**[The Ultra-Scale Playbook: Training LLMs on GPU Clusters](https://huggingface.co/spaces/nanotron/ultrascale-playbook)**: Nouamane Tazi, Ferdinand Mom, Haojun Zhao, Phuc Nguyen et al. (Hugging Face). Guide built on 4,000+ scaling experiments covering data, tensor, pipeline, context and expert parallelism, ZeRO and kernels. Also: [walkthrough](https://www.youtube.com/watch?v=og8Y6z2xC0I), [talk](https://www.youtube.com/watch?v=_Ig6_gAgFaQ), [GPU MODE lecture](https://www.youtube.com/watch?v=1E8GDR8QXKw).
+**[The Ultra-Scale Playbook: Training LLMs on GPU Clusters](https://huggingface.co/spaces/nanotron/ultrascale-playbook)**: Nouamane Tazi, Ferdinand Mom, Haojun Zhao, Phuc Nguyen et al. (Hugging Face). Guide built on 4,000+ scaling experiments covering data, tensor, pipeline, context and expert parallelism, ZeRO and kernels. Also: [walkthrough](https://www.youtube.com/watch?v=og8Y6z2xC0I), [talk](https://www.youtube.com/watch?v=_Ig6_gAgFaQ), [PyTorch Foundation talk](https://www.youtube.com/watch?v=8XXfOj-IUdY), [GPU MODE lecture](https://www.youtube.com/watch?v=1E8GDR8QXKw), [Stanford CS25 talk, adds MoE](https://www.youtube.com/watch?v=I5BKi32IEa8).
 
 </td>
 </tr>

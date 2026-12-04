@@ -1458,8 +1458,18 @@ window.READING_LIST = {
      "paid": false
     },
     {
+     "label": "PyTorch Foundation talk",
+     "url": "https://www.youtube.com/watch?v=8XXfOj-IUdY",
+     "paid": false
+    },
+    {
      "label": "GPU MODE lecture",
      "url": "https://www.youtube.com/watch?v=1E8GDR8QXKw",
+     "paid": false
+    },
+    {
+     "label": "Stanford CS25 talk, adds MoE",
+     "url": "https://www.youtube.com/watch?v=I5BKi32IEa8",
      "paid": false
     }
    ],
