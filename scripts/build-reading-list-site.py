@@ -85,6 +85,7 @@ SOURCE_LOGOS = [
     ("oreilly", "O'Reilly", lambda h, p: h == "oreilly.com"),
     ("manning", "Manning", lambda h, p: h == "manning.com"),
     ("springer", "Springer", lambda h, p: h == "link.springer.com"),
+    ("packt", "Packt", lambda h, p: h == "packtpub.com"),
     ("substack", "Substack", lambda h, p: h.endswith(".substack.com")),
     ("zenodo", "Zenodo", lambda h, p: h == "zenodo.org"),
 ]
@@ -100,7 +101,7 @@ TYPE_GROUPS = [
     ("Course", "Playlist"),
     ("Video", "Podcast", "Channel"),
     ("Paper",),
-    ("Blog", "Guide", "Tutorial", "Leaderboard", "Shared task", "Project", "Newsletter"),
+    ("Blog", "Research", "Guide", "Tutorial", "Leaderboard", "Shared task", "Project", "Newsletter"),
     ("Docs",),
     ("Repo",),
     ("Book",),
@@ -136,7 +137,10 @@ def youtube_info(url):
     return {"kind": "other", "id": None}
 
 
-def infer_type(url, title, section):
+LAB_SUBSECTION = "AI labs"
+
+
+def infer_type(url, title, section, subsection=None):
     """Explorer type from the URL, the title and the README section only.
 
     Anything that cannot be supported from those is 'other'.
@@ -147,7 +151,7 @@ def infer_type(url, title, section):
     yt = youtube_info(url)
     if yt:
         return yt["kind"]
-    if section == "Channels and Newsletters":
+    if section == "Channels and Newsletters" and subsection != LAB_SUBSECTION:
         return "channel"
     if host == "github.com":
         return "repository"
@@ -192,9 +196,11 @@ def source_logo(url, entry_type):
     return "icons", slug, name
 
 
-def type_label(url, title, section, entry_type, note):
+def type_label(url, title, section, entry_type, note, subsection=None):
     """Short word for the Type column, from the URL, title, section and note."""
     host, path = host_path(url)
+    if subsection == LAB_SUBSECTION:
+        return "Blog" if "blog" in title.lower() else "Research"
     if entry_type == "channel":
         return "Channel" if "youtube.com" in host else "Newsletter"
     if entry_type == "paper" and section == "Books":
@@ -286,7 +292,8 @@ def parse_readme(text):
             {"label": a.group("label"), "url": a.group("url"), "paid": bool(a.group("paid"))}
             for a in ALSO_ITEM_RE.finditer(m.group("also") or "")
         ]
-        etype = infer_type(url, title, section["name"])
+        sub_name = subsection["name"] if subsection else None
+        etype = infer_type(url, title, section["name"], sub_name)
         yt = youtube_info(url)
         entry = {
             "id": len(entries) + 1,
@@ -299,7 +306,7 @@ def parse_readme(text):
             "section": section["slug"],
             "subsection": subsection["slug"] if subsection else None,
             "type": etype,
-            "label": type_label(url, title, section["name"], etype, note),
+            "label": type_label(url, title, section["name"], etype, note, sub_name),
             "youtubeId": yt["id"] if yt and yt["kind"] == "video" else None,
             "host": urlparse(url).netloc.lower().removeprefix("www."),
             "_pos": len(entries),

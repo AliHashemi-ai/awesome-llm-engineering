@@ -17,7 +17,7 @@
 
 ## Reading list
 
-**190 resources · 12 topics · 50 videos · 13 playlists**
+**207 resources · 12 topics · 50 videos · 13 playlists**
 
 [Interactive explorer in docs/index.html](https://github.com/AliHashemi-ai/awesome-llm-engineering/blob/main/docs/index.html) provides search, topic filters and card or list views. Prepared for local preview; GitHub Pages publication is pending.
 
@@ -40,9 +40,9 @@ Selected talks, papers, courses, books, documentation and tools, grouped by topi
 <td width="33%"><a href="#agents"><strong>Agents</strong></a><br><sub>13 resources</sub></td>
 </tr>
 <tr>
-<td width="33%"><a href="#books"><strong>Books</strong></a><br><sub>11 resources</sub></td>
+<td width="33%"><a href="#books"><strong>Books</strong></a><br><sub>23 resources</sub></td>
 <td width="33%"><a href="#tools-and-libraries"><strong>Tools and Libraries</strong></a><br><sub>21 resources</sub></td>
-<td width="33%"><a href="#channels-and-newsletters"><strong>Channels and Newsletters</strong></a><br><sub>3 resources</sub></td>
+<td width="33%"><a href="#channels-and-newsletters"><strong>Channels and Newsletters</strong></a><br><sub>8 resources</sub></td>
 </tr>
 </table>
 
@@ -369,6 +369,18 @@ Selected talks, papers, courses, books, documentation and tools, grouped by topi
 | <a href="https://ai-agents-book.com/"><img src="assets/reading-list/icons/book.svg" alt="Book" title="Book" width="20" height="20"></a> | **[An Illustrated Guide to AI Agents (paid)](https://ai-agents-book.com/)**<br>Also: [O'Reilly page](https://www.oreilly.com/library/view/an-illustrated-guide/9798341662681/). | Book | Illustrated guide to agent architecture, reasoning, memory, tools and evaluation. |
 | <a href="https://www.llm-book.com/"><img src="assets/reading-list/icons/book.svg" alt="Book" title="Book" width="20" height="20"></a> | **[Hands-On Large Language Models (paid)](https://www.llm-book.com/)**<br>Also: [O'Reilly page](https://www.oreilly.com/library/view/hands-on-large-language/9781098150952/). | Book | Illustrated book on representations, RAG, multimodal models and fine-tuning. |
 | <a href="https://www.oreilly.com/library/view/generative-ai-design/9798341622654/"><img src="assets/reading-list/logos/oreilly.svg" alt="O'Reilly" title="O'Reilly" width="20" height="20"></a> | **[Generative AI Design Patterns (paid)](https://www.oreilly.com/library/view/generative-ai-design/9798341622654/)** | Book | Patterns for designing generative AI and LLM applications. |
+| <a href="https://www.oreilly.com/library/view/evals-for-ai/9798341660717/"><img src="assets/reading-list/logos/oreilly.svg" alt="O'Reilly" title="O'Reilly" width="20" height="20"></a> | **[Evals for AI Engineers (paid)](https://www.oreilly.com/library/view/evals-for-ai/9798341660717/)** | Book | Tools and processes for systematically testing and evaluating AI applications. |
+| <a href="https://www.oreilly.com/library/view/ai-engineering/9781098166298/"><img src="assets/reading-list/logos/oreilly.svg" alt="O'Reilly" title="O'Reilly" width="20" height="20"></a> | **[AI Engineering (paid)](https://www.oreilly.com/library/view/ai-engineering/9781098166298/)** | Book | Building applications on ready-made AI models, even without prior AI experience. |
+| <a href="https://www.oreilly.com/library/view/ai-systems-performance/9798341627772/"><img src="assets/reading-list/logos/oreilly.svg" alt="O'Reilly" title="O'Reilly" width="20" height="20"></a> | **[AI Systems Performance Engineering (paid)](https://www.oreilly.com/library/view/ai-systems-performance/9798341627772/)** | Book | Guide to peak efficiency across every layer of AI infrastructure. |
+| <a href="https://www.oreilly.com/library/view/vision-language-models/9798341624030/"><img src="assets/reading-list/logos/oreilly.svg" alt="O'Reilly" title="O'Reilly" width="20" height="20"></a> | **[Vision Language Models (paid)](https://www.oreilly.com/library/view/vision-language-models/9798341624030/)** | Book | How vision language models combine vision and language to interpret and generate multimodal content. |
+| <a href="https://www.oreilly.com/library/view/large-language-models/9798341622517/"><img src="assets/reading-list/logos/oreilly.svg" alt="O'Reilly" title="O'Reilly" width="20" height="20"></a> | **[Large Language Models: The Hard Parts (paid)](https://www.oreilly.com/library/view/large-language-models/9798341622517/)** | Book | The technical challenges of deploying large language models in real applications. |
+| <a href="https://www.oreilly.com/library/view/hands-on-small-language/0642572259877/"><img src="assets/reading-list/logos/oreilly.svg" alt="O'Reilly" title="O'Reilly" width="20" height="20"></a> | **[Hands-On Small Language Models (paid)](https://www.oreilly.com/library/view/hands-on-small-language/0642572259877/)** | Book | Using small language models where LLM size, cost and complexity get in the way. |
+| <a href="https://www.oreilly.com/library/view/designing-machine-learning/9781098107956/"><img src="assets/reading-list/logos/oreilly.svg" alt="O'Reilly" title="O'Reilly" width="20" height="20"></a> | **[Designing Machine Learning Systems (paid)](https://www.oreilly.com/library/view/designing-machine-learning/9781098107956/)** | Book | Intentional design of production ML systems so they hold up as tooling changes. |
+| <a href="https://www.manning.com/books/domain-specific-small-language-models"><img src="assets/reading-list/logos/manning.svg" alt="Manning" title="Manning" width="20" height="20"></a> | **[Domain-Specific Small Language Models (paid)](https://www.manning.com/books/domain-specific-small-language-models)**<br>Also: [code](https://github.com/virtualramblas/Domain-Specific-Small-Language-Models). | Book | Adapting open small language models to a domain with fine-tuning, quantization and edge deployment. |
+| <a href="https://www.manning.com/books/llms-in-production"><img src="assets/reading-list/logos/manning.svg" alt="Manning" title="Manning" width="20" height="20"></a> | **[LLMs in Production (paid)](https://www.manning.com/books/llms-in-production)**<br>Also: [code](https://github.com/IMJONEZZ/LLMs-in-Production). | Book | Taking LLM applications from design to delivery: datasets, training, evaluation and deployment. |
+| <a href="https://www.manning.com/books/build-an-ai-agent-from-scratch"><img src="assets/reading-list/logos/manning.svg" alt="Manning" title="Manning" width="20" height="20"></a> | **[Build an AI Agent (From Scratch) (paid)](https://www.manning.com/books/build-an-ai-agent-from-scratch)**<br>Also: [code](https://github.com/shangrilar/ai-agent-from-scratch). | Book | Building LLM-directed agent loops with structured outputs, tool calling and context engineering. |
+| <a href="https://www.manning.com/books/build-a-reasoning-model-from-scratch"><img src="assets/reading-list/logos/manning.svg" alt="Manning" title="Manning" width="20" height="20"></a> | **[Build a Reasoning Model (From Scratch) (paid)](https://www.manning.com/books/build-a-reasoning-model-from-scratch)**<br>Also: [code](https://github.com/rasbt/reasoning-from-scratch). | Book | Builds reasoning methods step by step: evaluation, inference-time scaling, reinforcement learning and distillation. |
+| <a href="https://www.packtpub.com/en-us/product/building-agentic-ai-systems-9781801079273"><img src="assets/reading-list/logos/packt.svg" alt="Packt" title="Packt" width="20" height="20"></a> | **[Building Agentic AI Systems (paid)](https://www.packtpub.com/en-us/product/building-agentic-ai-systems-9781801079273)**<br>Also: [code](https://github.com/PacktPublishing/Building-Agentic-AI-Systems). | Book | Designing autonomous AI agents with reflection, tool use, planning, collaboration, trust and safety. |
 
 ### Tools and Libraries
 
@@ -397,7 +409,7 @@ Selected talks, papers, courses, books, documentation and tools, grouped by topi
 | <a href="https://github.com/NVIDIA/TransformerEngine"><img src="assets/reading-list/logos/github.svg" alt="GitHub" title="GitHub" width="20" height="20"></a> | **[TransformerEngine](https://github.com/NVIDIA/TransformerEngine)** | Repo | Faster Transformer layers with FP8, MXFP8 and NVFP4 for PyTorch and JAX. |
 | <a href="https://github.com/deepseek-ai/DeepEP"><img src="assets/reading-list/logos/github.svg" alt="GitHub" title="GitHub" width="20" height="20"></a> | **[DeepEP](https://github.com/deepseek-ai/DeepEP)** | Repo | Expert-parallel communication library for large MoE training and inference. |
 | <a href="https://github.com/verl-project/verl"><img src="assets/reading-list/logos/github.svg" alt="GitHub" title="GitHub" width="20" height="20"></a> | **[verl](https://github.com/verl-project/verl)** | Repo | Open RL post-training framework (HybridFlow) for LLMs. |
-| <a href="https://github.com/NVIDIA/Model-Optimizer/tree/main/examples/gpt-oss"><img src="assets/reading-list/logos/github.svg" alt="GitHub" title="GitHub" width="20" height="20"></a> | **[Model-Optimizer examples/gpt-oss](https://github.com/NVIDIA/Model-Optimizer/tree/main/examples/gpt-oss)** | Repo | Quantization-aware training recipes for gpt-oss in MXFP4, plus conversion for serving. |
+| <a href="https://github.com/NVIDIA/Model-Optimizer"><img src="assets/reading-list/logos/github.svg" alt="GitHub" title="GitHub" width="20" height="20"></a> | **[NVIDIA Model Optimizer](https://github.com/NVIDIA/Model-Optimizer)**<br>Also: [gpt-oss QAT example](https://github.com/NVIDIA/Model-Optimizer/tree/main/examples/gpt-oss). | Repo | Quantization, pruning, distillation and speculative decoding, with checkpoints exported for TensorRT-LLM, vLLM and SGLang. |
 | <a href="https://github.com/NVIDIA-NeMo/Megatron-Bridge"><img src="assets/reading-list/logos/github.svg" alt="GitHub" title="GitHub" width="20" height="20"></a> | **[Megatron-Bridge](https://github.com/NVIDIA-NeMo/Megatron-Bridge)** | Repo | Megatron-based training with two-way checkpoint conversion; scheduled for archive on 21 December 2026. |
 | <a href="https://github.com/NVIDIA-NeMo/Automodel"><img src="assets/reading-list/logos/github.svg" alt="GitHub" title="GitHub" width="20" height="20"></a> | **[Automodel](https://github.com/NVIDIA-NeMo/Automodel)** | Repo | PyTorch-distributed training library for LLMs and VLMs. |
 
@@ -415,6 +427,16 @@ Selected talks, papers, courses, books, documentation and tools, grouped by topi
 | <a href="https://www.youtube.com/@mesanu1/videos"><img src="assets/reading-list/logos/youtube.svg" alt="YouTube" title="YouTube" width="20" height="20"></a> | **[mesanu](https://www.youtube.com/@mesanu1/videos)** | Channel | YouTube channel with careful step-by-step visual explanations. |
 | <a href="https://www.youtube.com/@hu-po/streams"><img src="assets/reading-list/logos/youtube.svg" alt="YouTube" title="YouTube" width="20" height="20"></a> | **[hu-po](https://www.youtube.com/@hu-po/streams)** | Channel | Livestreams on ML papers, coding and research. |
 | <a href="https://departmentofevals.substack.com/about"><img src="assets/reading-list/logos/substack.svg" alt="Substack" title="Substack" width="20" height="20"></a> | **[Department of Evals](https://departmentofevals.substack.com/about)** | Newsletter | Newsletter on whether AI systems are good for their users, including failed experiments. |
+
+#### AI labs
+
+| Source | Resource | Type | Note |
+|:-:|:---|:---|:---|
+| <a href="https://thinkingmachines.ai/blog/"><img src="assets/reading-list/icons/article.svg" alt="Article" title="Article" width="20" height="20"></a> | **[Thinking Machines Lab research blog (Connectionism)](https://thinkingmachines.ai/blog/)** | Blog | Research blog with posts on 4-bit training, on-policy distillation, LoRA and modular manifolds. |
+| <a href="https://aleph-alpha.com/blog/"><img src="assets/reading-list/icons/article.svg" alt="Article" title="Article" width="20" height="20"></a> | **[Aleph Alpha blog](https://aleph-alpha.com/blog/)** | Blog | Research and engineering posts on sparse attention, adaptive reasoning, RL environments and tokenizers. |
+| <a href="https://pub.sakana.ai/"><img src="assets/reading-list/icons/article.svg" alt="Article" title="Article" width="20" height="20"></a> | **[Sakana AI research publications](https://pub.sakana.ai/)** | Research | Interactive research publications, including LLM-guided algorithm discovery and the Continuous Thought Machine. |
+| <a href="https://bfl.ai/research"><img src="assets/reading-list/icons/article.svg" alt="Article" title="Article" width="20" height="20"></a> | **[Black Forest Labs research](https://bfl.ai/research)** | Research | Research papers and technical reports on FLUX models, flow matching and latent space analysis. |
+| <a href="https://poolside.ai/research"><img src="assets/reading-list/icons/article.svg" alt="Article" title="Article" width="20" height="20"></a> | **[Poolside research](https://poolside.ai/research)** | Research | The Model Factory platform for training, evaluation, RL from code execution and data mixing. |
 
 ## My notes
 

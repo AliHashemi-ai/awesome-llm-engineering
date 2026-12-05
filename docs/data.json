@@ -212,10 +212,10 @@
     {
      "name": "Published books (paid)",
      "slug": "published-books-paid",
-     "count": 7
+     "count": 19
     }
    ],
-   "count": 11
+   "count": 23
   },
   {
    "name": "Tools and Libraries",
@@ -242,8 +242,14 @@
   {
    "name": "Channels and Newsletters",
    "slug": "channels-and-newsletters",
-   "subsections": [],
-   "count": 3
+   "subsections": [
+    {
+     "name": "AI labs",
+     "slug": "ai-labs",
+     "count": 5
+    }
+   ],
+   "count": 8
   }
  ],
  "entries": [
@@ -3283,6 +3289,240 @@
   },
   {
    "id": 167,
+   "title": "Evals for AI Engineers (paid)",
+   "url": "https://www.oreilly.com/library/view/evals-for-ai/9798341660717/",
+   "author": "",
+   "description": "Tools and processes for systematically testing and evaluating AI applications.",
+   "also": [],
+   "paid": true,
+   "section": "books",
+   "subsection": "published-books-paid",
+   "type": "book",
+   "label": "Book",
+   "youtubeId": null,
+   "host": "oreilly.com",
+   "logo": "assets/reading-list/logos/oreilly.svg",
+   "source": "O'Reilly"
+  },
+  {
+   "id": 168,
+   "title": "AI Engineering (paid)",
+   "url": "https://www.oreilly.com/library/view/ai-engineering/9781098166298/",
+   "author": "",
+   "description": "Building applications on ready-made AI models, even without prior AI experience.",
+   "also": [],
+   "paid": true,
+   "section": "books",
+   "subsection": "published-books-paid",
+   "type": "book",
+   "label": "Book",
+   "youtubeId": null,
+   "host": "oreilly.com",
+   "logo": "assets/reading-list/logos/oreilly.svg",
+   "source": "O'Reilly"
+  },
+  {
+   "id": 169,
+   "title": "AI Systems Performance Engineering (paid)",
+   "url": "https://www.oreilly.com/library/view/ai-systems-performance/9798341627772/",
+   "author": "",
+   "description": "Guide to peak efficiency across every layer of AI infrastructure.",
+   "also": [],
+   "paid": true,
+   "section": "books",
+   "subsection": "published-books-paid",
+   "type": "book",
+   "label": "Book",
+   "youtubeId": null,
+   "host": "oreilly.com",
+   "logo": "assets/reading-list/logos/oreilly.svg",
+   "source": "O'Reilly"
+  },
+  {
+   "id": 170,
+   "title": "Vision Language Models (paid)",
+   "url": "https://www.oreilly.com/library/view/vision-language-models/9798341624030/",
+   "author": "",
+   "description": "How vision language models combine vision and language to interpret and generate multimodal content.",
+   "also": [],
+   "paid": true,
+   "section": "books",
+   "subsection": "published-books-paid",
+   "type": "book",
+   "label": "Book",
+   "youtubeId": null,
+   "host": "oreilly.com",
+   "logo": "assets/reading-list/logos/oreilly.svg",
+   "source": "O'Reilly"
+  },
+  {
+   "id": 171,
+   "title": "Large Language Models: The Hard Parts (paid)",
+   "url": "https://www.oreilly.com/library/view/large-language-models/9798341622517/",
+   "author": "",
+   "description": "The technical challenges of deploying large language models in real applications.",
+   "also": [],
+   "paid": true,
+   "section": "books",
+   "subsection": "published-books-paid",
+   "type": "book",
+   "label": "Book",
+   "youtubeId": null,
+   "host": "oreilly.com",
+   "logo": "assets/reading-list/logos/oreilly.svg",
+   "source": "O'Reilly"
+  },
+  {
+   "id": 172,
+   "title": "Hands-On Small Language Models (paid)",
+   "url": "https://www.oreilly.com/library/view/hands-on-small-language/0642572259877/",
+   "author": "",
+   "description": "Using small language models where LLM size, cost and complexity get in the way.",
+   "also": [],
+   "paid": true,
+   "section": "books",
+   "subsection": "published-books-paid",
+   "type": "book",
+   "label": "Book",
+   "youtubeId": null,
+   "host": "oreilly.com",
+   "logo": "assets/reading-list/logos/oreilly.svg",
+   "source": "O'Reilly"
+  },
+  {
+   "id": 173,
+   "title": "Designing Machine Learning Systems (paid)",
+   "url": "https://www.oreilly.com/library/view/designing-machine-learning/9781098107956/",
+   "author": "",
+   "description": "Intentional design of production ML systems so they hold up as tooling changes.",
+   "also": [],
+   "paid": true,
+   "section": "books",
+   "subsection": "published-books-paid",
+   "type": "book",
+   "label": "Book",
+   "youtubeId": null,
+   "host": "oreilly.com",
+   "logo": "assets/reading-list/logos/oreilly.svg",
+   "source": "O'Reilly"
+  },
+  {
+   "id": 174,
+   "title": "Domain-Specific Small Language Models (paid)",
+   "url": "https://www.manning.com/books/domain-specific-small-language-models",
+   "author": "",
+   "description": "Adapting open small language models to a domain with fine-tuning, quantization and edge deployment.",
+   "also": [
+    {
+     "label": "code",
+     "url": "https://github.com/virtualramblas/Domain-Specific-Small-Language-Models",
+     "paid": false
+    }
+   ],
+   "paid": true,
+   "section": "books",
+   "subsection": "published-books-paid",
+   "type": "book",
+   "label": "Book",
+   "youtubeId": null,
+   "host": "manning.com",
+   "logo": "assets/reading-list/logos/manning.svg",
+   "source": "Manning"
+  },
+  {
+   "id": 175,
+   "title": "LLMs in Production (paid)",
+   "url": "https://www.manning.com/books/llms-in-production",
+   "author": "",
+   "description": "Taking LLM applications from design to delivery: datasets, training, evaluation and deployment.",
+   "also": [
+    {
+     "label": "code",
+     "url": "https://github.com/IMJONEZZ/LLMs-in-Production",
+     "paid": false
+    }
+   ],
+   "paid": true,
+   "section": "books",
+   "subsection": "published-books-paid",
+   "type": "book",
+   "label": "Book",
+   "youtubeId": null,
+   "host": "manning.com",
+   "logo": "assets/reading-list/logos/manning.svg",
+   "source": "Manning"
+  },
+  {
+   "id": 176,
+   "title": "Build an AI Agent (From Scratch) (paid)",
+   "url": "https://www.manning.com/books/build-an-ai-agent-from-scratch",
+   "author": "",
+   "description": "Building LLM-directed agent loops with structured outputs, tool calling and context engineering.",
+   "also": [
+    {
+     "label": "code",
+     "url": "https://github.com/shangrilar/ai-agent-from-scratch",
+     "paid": false
+    }
+   ],
+   "paid": true,
+   "section": "books",
+   "subsection": "published-books-paid",
+   "type": "book",
+   "label": "Book",
+   "youtubeId": null,
+   "host": "manning.com",
+   "logo": "assets/reading-list/logos/manning.svg",
+   "source": "Manning"
+  },
+  {
+   "id": 177,
+   "title": "Build a Reasoning Model (From Scratch) (paid)",
+   "url": "https://www.manning.com/books/build-a-reasoning-model-from-scratch",
+   "author": "",
+   "description": "Builds reasoning methods step by step: evaluation, inference-time scaling, reinforcement learning and distillation.",
+   "also": [
+    {
+     "label": "code",
+     "url": "https://github.com/rasbt/reasoning-from-scratch",
+     "paid": false
+    }
+   ],
+   "paid": true,
+   "section": "books",
+   "subsection": "published-books-paid",
+   "type": "book",
+   "label": "Book",
+   "youtubeId": null,
+   "host": "manning.com",
+   "logo": "assets/reading-list/logos/manning.svg",
+   "source": "Manning"
+  },
+  {
+   "id": 178,
+   "title": "Building Agentic AI Systems (paid)",
+   "url": "https://www.packtpub.com/en-us/product/building-agentic-ai-systems-9781801079273",
+   "author": "",
+   "description": "Designing autonomous AI agents with reflection, tool use, planning, collaboration, trust and safety.",
+   "also": [
+    {
+     "label": "code",
+     "url": "https://github.com/PacktPublishing/Building-Agentic-AI-Systems",
+     "paid": false
+    }
+   ],
+   "paid": true,
+   "section": "books",
+   "subsection": "published-books-paid",
+   "type": "book",
+   "label": "Book",
+   "youtubeId": null,
+   "host": "packtpub.com",
+   "logo": "assets/reading-list/logos/packt.svg",
+   "source": "Packt"
+  },
+  {
+   "id": 179,
    "title": "lm-evaluation-harness",
    "url": "https://github.com/EleutherAI/lm-evaluation-harness",
    "author": "",
@@ -3299,7 +3539,7 @@
    "source": "GitHub"
   },
   {
-   "id": 168,
+   "id": 180,
    "title": "Harbor",
    "url": "https://github.com/harbor-framework/harbor",
    "author": "",
@@ -3322,7 +3562,7 @@
    "source": "GitHub"
   },
   {
-   "id": 169,
+   "id": 181,
    "title": "Terminal-Bench 1",
    "url": "https://github.com/harbor-framework/terminal-bench-1",
    "author": "",
@@ -3345,7 +3585,7 @@
    "source": "GitHub"
   },
   {
-   "id": 170,
+   "id": 182,
    "title": "NVIDIA NeMo Skills",
    "url": "https://github.com/NVIDIA-NeMo/Skills",
    "author": "",
@@ -3368,7 +3608,7 @@
    "source": "GitHub"
   },
   {
-   "id": 171,
+   "id": 183,
    "title": "NeMo Evaluator",
    "url": "https://github.com/NVIDIA-NeMo/Evaluator",
    "author": "",
@@ -3385,7 +3625,7 @@
    "source": "GitHub"
   },
   {
-   "id": 172,
+   "id": 184,
    "title": "AutoFA: Towards Targeted AI Improvement",
    "url": "https://github.com/NVIDIA/AutoFA",
    "author": "",
@@ -3408,7 +3648,7 @@
    "source": "GitHub"
   },
   {
-   "id": 173,
+   "id": 185,
    "title": "EvalScope",
    "url": "https://github.com/modelscope/evalscope",
    "author": "",
@@ -3431,7 +3671,7 @@
    "source": "GitHub"
   },
   {
-   "id": 174,
+   "id": 186,
    "title": "DeepEval",
    "url": "https://github.com/confident-ai/deepeval",
    "author": "",
@@ -3448,7 +3688,7 @@
    "source": "GitHub"
   },
   {
-   "id": 175,
+   "id": 187,
    "title": "eval-author",
    "url": "https://github.com/NVIDIA-NeMo/eval-author",
    "author": "",
@@ -3465,7 +3705,7 @@
    "source": "GitHub"
   },
   {
-   "id": 176,
+   "id": 188,
    "title": "Profiling in PyTorch (Part 1): A Beginner's Guide to torch.profiler",
    "url": "https://huggingface.co/blog/torch-profiler",
    "author": "",
@@ -3482,7 +3722,7 @@
    "source": "Hugging Face"
   },
   {
-   "id": 177,
+   "id": 189,
    "title": "Accelerate documentation",
    "url": "https://huggingface.co/docs/accelerate/en/index",
    "author": "",
@@ -3499,7 +3739,7 @@
    "source": "Hugging Face"
   },
   {
-   "id": 178,
+   "id": 190,
    "title": "PyTorch Distributed Overview",
    "url": "https://docs.pytorch.org/tutorials/beginner/dist_overview.html",
    "author": "",
@@ -3516,7 +3756,7 @@
    "source": "PyTorch"
   },
   {
-   "id": 179,
+   "id": 191,
    "title": "Megatron-LM",
    "url": "https://github.com/NVIDIA/Megatron-LM",
    "author": "",
@@ -3539,7 +3779,7 @@
    "source": "GitHub"
   },
   {
-   "id": 180,
+   "id": 192,
    "title": "TransformerEngine",
    "url": "https://github.com/NVIDIA/TransformerEngine",
    "author": "",
@@ -3556,7 +3796,7 @@
    "source": "GitHub"
   },
   {
-   "id": 181,
+   "id": 193,
    "title": "DeepEP",
    "url": "https://github.com/deepseek-ai/DeepEP",
    "author": "",
@@ -3573,7 +3813,7 @@
    "source": "GitHub"
   },
   {
-   "id": 182,
+   "id": 194,
    "title": "verl",
    "url": "https://github.com/verl-project/verl",
    "author": "",
@@ -3590,12 +3830,18 @@
    "source": "GitHub"
   },
   {
-   "id": 183,
-   "title": "Model-Optimizer examples/gpt-oss",
-   "url": "https://github.com/NVIDIA/Model-Optimizer/tree/main/examples/gpt-oss",
+   "id": 195,
+   "title": "NVIDIA Model Optimizer",
+   "url": "https://github.com/NVIDIA/Model-Optimizer",
    "author": "",
-   "description": "Quantization-aware training recipes for gpt-oss in MXFP4, plus conversion for serving.",
-   "also": [],
+   "description": "Quantization, pruning, distillation and speculative decoding, with checkpoints exported for TensorRT-LLM, vLLM and SGLang.",
+   "also": [
+    {
+     "label": "gpt-oss QAT example",
+     "url": "https://github.com/NVIDIA/Model-Optimizer/tree/main/examples/gpt-oss",
+     "paid": false
+    }
+   ],
    "paid": false,
    "section": "tools-and-libraries",
    "subsection": "training-and-post-training",
@@ -3607,7 +3853,7 @@
    "source": "GitHub"
   },
   {
-   "id": 184,
+   "id": 196,
    "title": "Megatron-Bridge",
    "url": "https://github.com/NVIDIA-NeMo/Megatron-Bridge",
    "author": "",
@@ -3624,7 +3870,7 @@
    "source": "GitHub"
   },
   {
-   "id": 185,
+   "id": 197,
    "title": "Automodel",
    "url": "https://github.com/NVIDIA-NeMo/Automodel",
    "author": "",
@@ -3641,7 +3887,7 @@
    "source": "GitHub"
   },
   {
-   "id": 186,
+   "id": 198,
    "title": "Datasets documentation",
    "url": "https://huggingface.co/docs/datasets/en/index",
    "author": "",
@@ -3658,7 +3904,7 @@
    "source": "Hugging Face"
   },
   {
-   "id": 187,
+   "id": 199,
    "title": "Chat templates",
    "url": "https://huggingface.co/docs/transformers/en/chat_templating",
    "author": "",
@@ -3675,7 +3921,7 @@
    "source": "Hugging Face"
   },
   {
-   "id": 188,
+   "id": 200,
    "title": "mesanu",
    "url": "https://www.youtube.com/@mesanu1/videos",
    "author": "",
@@ -3692,7 +3938,7 @@
    "source": "YouTube"
   },
   {
-   "id": 189,
+   "id": 201,
    "title": "hu-po",
    "url": "https://www.youtube.com/@hu-po/streams",
    "author": "",
@@ -3709,7 +3955,7 @@
    "source": "YouTube"
   },
   {
-   "id": 190,
+   "id": 202,
    "title": "Department of Evals",
    "url": "https://departmentofevals.substack.com/about",
    "author": "",
@@ -3724,6 +3970,91 @@
    "host": "departmentofevals.substack.com",
    "logo": "assets/reading-list/logos/substack.svg",
    "source": "Substack"
+  },
+  {
+   "id": 203,
+   "title": "Thinking Machines Lab research blog (Connectionism)",
+   "url": "https://thinkingmachines.ai/blog/",
+   "author": "",
+   "description": "Research blog with posts on 4-bit training, on-policy distillation, LoRA and modular manifolds.",
+   "also": [],
+   "paid": false,
+   "section": "channels-and-newsletters",
+   "subsection": "ai-labs",
+   "type": "other",
+   "label": "Blog",
+   "youtubeId": null,
+   "host": "thinkingmachines.ai",
+   "logo": "assets/reading-list/icons/article.svg",
+   "source": null
+  },
+  {
+   "id": 204,
+   "title": "Aleph Alpha blog",
+   "url": "https://aleph-alpha.com/blog/",
+   "author": "",
+   "description": "Research and engineering posts on sparse attention, adaptive reasoning, RL environments and tokenizers.",
+   "also": [],
+   "paid": false,
+   "section": "channels-and-newsletters",
+   "subsection": "ai-labs",
+   "type": "other",
+   "label": "Blog",
+   "youtubeId": null,
+   "host": "aleph-alpha.com",
+   "logo": "assets/reading-list/icons/article.svg",
+   "source": null
+  },
+  {
+   "id": 205,
+   "title": "Sakana AI research publications",
+   "url": "https://pub.sakana.ai/",
+   "author": "",
+   "description": "Interactive research publications, including LLM-guided algorithm discovery and the Continuous Thought Machine.",
+   "also": [],
+   "paid": false,
+   "section": "channels-and-newsletters",
+   "subsection": "ai-labs",
+   "type": "other",
+   "label": "Research",
+   "youtubeId": null,
+   "host": "pub.sakana.ai",
+   "logo": "assets/reading-list/icons/article.svg",
+   "source": null
+  },
+  {
+   "id": 206,
+   "title": "Black Forest Labs research",
+   "url": "https://bfl.ai/research",
+   "author": "",
+   "description": "Research papers and technical reports on FLUX models, flow matching and latent space analysis.",
+   "also": [],
+   "paid": false,
+   "section": "channels-and-newsletters",
+   "subsection": "ai-labs",
+   "type": "other",
+   "label": "Research",
+   "youtubeId": null,
+   "host": "bfl.ai",
+   "logo": "assets/reading-list/icons/article.svg",
+   "source": null
+  },
+  {
+   "id": 207,
+   "title": "Poolside research",
+   "url": "https://poolside.ai/research",
+   "author": "",
+   "description": "The Model Factory platform for training, evaluation, RL from code execution and data mixing.",
+   "also": [],
+   "paid": false,
+   "section": "channels-and-newsletters",
+   "subsection": "ai-labs",
+   "type": "other",
+   "label": "Research",
+   "youtubeId": null,
+   "host": "poolside.ai",
+   "logo": "assets/reading-list/icons/article.svg",
+   "source": null
   }
  ]
 }
