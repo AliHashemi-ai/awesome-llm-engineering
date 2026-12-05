@@ -1,6 +1,6 @@
 {
  "source": "README.md, section 'Reading list'",
- "intro": "Selected talks, papers, courses, books, documentation and tools, grouped by topic. Within each subsection, free resources come first and paid ones are marked (paid). Titles and authors follow the source pages; some titles are shortened for readability. All credit belongs to the original authors.",
+ "intro": "Selected talks, papers, courses, books, documentation and tools, grouped by topic. Each entry shows one icon for its type, the title and a short note. Full lecture series link to their YouTube playlist. Within each subsection, free resources come first and paid ones are marked (paid). Titles follow the source pages; some are shortened for readability. All credit belongs to the original authors.",
  "types": {
   "video": "Video",
   "playlist": "Playlist",
@@ -20,7 +20,7 @@
     {
      "name": "LLM foundations",
      "slug": "llm-foundations",
-     "count": 10
+     "count": 9
     },
     {
      "name": "Post-training and RL",
@@ -35,10 +35,10 @@
     {
      "name": "Agent courses",
      "slug": "agent-courses",
-     "count": 6
+     "count": 5
     }
    ],
-   "count": 32
+   "count": 30
   },
   {
    "name": "Foundations and Pretraining",
@@ -52,10 +52,10 @@
     {
      "name": "Architecture and scaling laws",
      "slug": "architecture-and-scaling-laws",
-     "count": 5
+     "count": 4
     }
    ],
-   "count": 11
+   "count": 10
   },
   {
    "name": "Data and Synthetic Data",
@@ -80,7 +80,7 @@
     {
      "name": "Agent evaluation",
      "slug": "agent-evaluation",
-     "count": 8
+     "count": 5
     },
     {
      "name": "Benchmarks and leaderboards",
@@ -88,7 +88,7 @@
      "count": 5
     }
    ],
-   "count": 31
+   "count": 28
   },
   {
    "name": "Distributed Training and Systems",
@@ -119,7 +119,7 @@
     {
      "name": "Overviews and talks",
      "slug": "overviews-and-talks",
-     "count": 7
+     "count": 6
     },
     {
      "name": "RLHF and preference learning",
@@ -129,10 +129,10 @@
     {
      "name": "Reasoning, RL and fine-tuning",
      "slug": "reasoning-rl-and-fine-tuning",
-     "count": 3
+     "count": 2
     }
    ],
-   "count": 13
+   "count": 11
   },
   {
    "name": "Inference and Serving",
@@ -168,10 +168,10 @@
     {
      "name": "Distillation",
      "slug": "distillation",
-     "count": 9
+     "count": 7
     }
    ],
-   "count": 21
+   "count": 19
   },
   {
    "name": "Agents",
@@ -180,12 +180,12 @@
     {
      "name": "Concepts and design",
      "slug": "concepts-and-design",
-     "count": 8
+     "count": 7
     },
     {
      "name": "Tool use and frameworks",
      "slug": "tool-use-and-frameworks",
-     "count": 5
+     "count": 1
     },
     {
      "name": "Harnesses",
@@ -198,7 +198,7 @@
      "count": 2
     }
    ],
-   "count": 18
+   "count": 13
   },
   {
    "name": "Books",
@@ -251,134 +251,128 @@
    "id": 1,
    "title": "Stanford CS336: Language Modeling from Scratch",
    "url": "https://cs336.stanford.edu/",
-   "author": "Tatsunori Hashimoto and Percy Liang (Stanford)",
-   "description": "Course page, schedule and materials for the Spring 2026 offering.",
+   "author": "",
+   "description": "Course site with the schedule and materials for the Spring 2026 offering.",
    "also": [],
    "paid": false,
    "section": "courses-and-lectures",
    "subsection": "llm-foundations",
    "type": "course",
    "youtubeId": null,
-   "host": "cs336.stanford.edu"
+   "host": "cs336.stanford.edu",
+   "icon": "course"
   },
   {
    "id": 2,
    "title": "Stanford CS336: Language Modeling from Scratch (Spring 2026 lecture playlist)",
    "url": "https://www.youtube.com/playlist?list=PLoROMvodv4rMqXOcazWaTUHhq-yembLCV",
-   "author": "Percy Liang and Tatsunori Hashimoto (Stanford)",
-   "description": "Official lecture series for the Spring 2026 offering.",
+   "author": "",
+   "description": "Full Spring 2026 lecture series, from tokenization to mid-training and post-training.",
    "also": [],
    "paid": false,
    "section": "courses-and-lectures",
    "subsection": "llm-foundations",
    "type": "playlist",
    "youtubeId": null,
-   "host": "youtube.com"
+   "host": "youtube.com",
+   "icon": "youtube"
   },
   {
    "id": 3,
-   "title": "Stanford CS336, Lecture 1: Overview and Tokenization",
-   "url": "https://www.youtube.com/watch?v=JuoVZkPBiKk",
-   "author": "Percy Liang and Tatsunori Hashimoto (Stanford)",
-   "description": "Opening lecture with the course plan and a first look at tokenization.",
+   "title": "Stanford CME295: Transformers and Large Language Models (Autumn 2026 lecture playlist)",
+   "url": "https://www.youtube.com/playlist?list=PLakGfbKCei80",
+   "author": "",
+   "description": "Full Autumn 2026 lecture series, from the Transformer to AI agents.",
    "also": [],
    "paid": false,
    "section": "courses-and-lectures",
    "subsection": "llm-foundations",
-   "type": "video",
-   "youtubeId": "JuoVZkPBiKk",
-   "host": "youtube.com"
+   "type": "playlist",
+   "youtubeId": null,
+   "host": "youtube.com",
+   "icon": "youtube"
   },
   {
    "id": 4,
-   "title": "Stanford CME295 Transformers & LLMs, Lecture 1: Transformers",
-   "url": "https://www.youtube.com/watch?v=114i2Kz-LZA",
-   "author": "Afshine Amidi and Shervine Amidi (Stanford Online)",
-   "description": "The Autumn 2026 opening lecture on the Transformer.",
-   "also": [],
-   "paid": false,
-   "section": "courses-and-lectures",
-   "subsection": "llm-foundations",
-   "type": "video",
-   "youtubeId": "114i2Kz-LZA",
-   "host": "youtube.com"
-  },
-  {
-   "id": 5,
    "title": "Stanford CS229: Building Large Language Models",
    "url": "https://www.youtube.com/watch?v=9vM4p9NN0Ts",
-   "author": "Stanford Online",
-   "description": "Lecture on building ChatGPT-style models, covering pretraining, SFT and RLHF.",
+   "author": "",
+   "description": "Lecture on building ChatGPT-style models: pretraining, SFT and RLHF.",
    "also": [],
    "paid": false,
    "section": "courses-and-lectures",
    "subsection": "llm-foundations",
    "type": "video",
    "youtubeId": "9vM4p9NN0Ts",
-   "host": "youtube.com"
+   "host": "youtube.com",
+   "icon": "youtube"
   },
   {
-   "id": 6,
-   "title": "Let's build GPT: from scratch, in code, spelled out",
-   "url": "https://www.youtube.com/watch?v=kCc8FmEb1nY",
-   "author": "Andrej Karpathy",
-   "description": "Codes a decoder-only Transformer step by step.",
+   "id": 5,
+   "title": "Neural Networks: Zero to Hero",
+   "url": "https://www.youtube.com/playlist?list=PLAqhIrjkxbuWI23v9cThsA9GvCAUhRvKZ",
+   "author": "",
+   "description": "Lecture series coding neural networks from scratch, including a decoder-only GPT step by step.",
    "also": [],
    "paid": false,
    "section": "courses-and-lectures",
    "subsection": "llm-foundations",
-   "type": "video",
-   "youtubeId": "kCc8FmEb1nY",
-   "host": "youtube.com"
+   "type": "playlist",
+   "youtubeId": null,
+   "host": "youtube.com",
+   "icon": "youtube"
   },
   {
-   "id": 7,
+   "id": 6,
    "title": "LLM Course",
    "url": "https://github.com/mlabonne/llm-course",
-   "author": "Maxime Labonne",
-   "description": "Roadmaps and Colab notebooks for LLM fundamentals, fine-tuning and applications (Apache-2.0).",
+   "author": "",
+   "description": "Roadmaps and Colab notebooks for LLM fundamentals, fine-tuning and applications.",
    "also": [],
    "paid": false,
    "section": "courses-and-lectures",
    "subsection": "llm-foundations",
    "type": "repository",
    "youtubeId": null,
-   "host": "github.com"
+   "host": "github.com",
+   "icon": "repository"
+  },
+  {
+   "id": 7,
+   "title": "Pretraining LLMs",
+   "url": "https://www.deeplearning.ai/courses/pretraining-llms",
+   "author": "",
+   "description": "Short course on data preparation, model configuration and evaluating a pretrained base model.",
+   "also": [],
+   "paid": false,
+   "section": "courses-and-lectures",
+   "subsection": "llm-foundations",
+   "type": "course",
+   "youtubeId": null,
+   "host": "deeplearning.ai",
+   "icon": "course"
   },
   {
    "id": 8,
-   "title": "Pretraining LLMs",
-   "url": "https://www.deeplearning.ai/courses/pretraining-llms",
-   "author": "Sung Kim and Lucy Park (Upstage), course on DeepLearning.AI",
-   "description": "Data preparation, model configuration (including depth upscaling) and evaluation of a pretrained base model.",
+   "title": "How Transformer LLMs Work",
+   "url": "https://www.deeplearning.ai/courses/how-transformer-llms-work",
+   "author": "",
+   "description": "Short course on the transformer architecture behind LLMs, about 1 hour 44 minutes.",
    "also": [],
    "paid": false,
    "section": "courses-and-lectures",
    "subsection": "llm-foundations",
    "type": "course",
    "youtubeId": null,
-   "host": "deeplearning.ai"
+   "host": "deeplearning.ai",
+   "icon": "course"
   },
   {
    "id": 9,
-   "title": "How Transformer LLMs Work",
-   "url": "https://www.deeplearning.ai/courses/how-transformer-llms-work",
-   "author": "Jay Alammar and Maarten Grootendorst, course on DeepLearning.AI",
-   "description": "Short course (about 1 hour 44 minutes) on the transformer architecture behind LLMs.",
-   "also": [],
-   "paid": false,
-   "section": "courses-and-lectures",
-   "subsection": "llm-foundations",
-   "type": "course",
-   "youtubeId": null,
-   "host": "deeplearning.ai"
-  },
-  {
-   "id": 10,
    "title": "CS25: Transformers United V6",
    "url": "https://web.stanford.edu/class/cs25/",
-   "author": "Steven Feng, Karan Singh, Michael C. Frank and Christopher Manning (Stanford)",
-   "description": "Stanford's seminar on Transformer research with a guest speaker most weeks.",
+   "author": "",
+   "description": "Seminar on Transformer research with guest talks, including LLM reasoning and world models.",
    "also": [
     {
      "label": "recordings",
@@ -396,14 +390,15 @@
    "subsection": "llm-foundations",
    "type": "course",
    "youtubeId": null,
-   "host": "web.stanford.edu"
+   "host": "web.stanford.edu",
+   "icon": "course"
   },
   {
-   "id": 11,
+   "id": 10,
    "title": "The Post-Training Course (with Nathan Lambert's RLHF Book)",
    "url": "https://www.youtube.com/playlist?list=PLL1tdVxB1CpVpEtMHxwuR4uI4Lxjw00_y",
-   "author": "Nathan Lambert",
-   "description": "Free 21-video course on RLHF and post-training: reward models, PPO, DPO, RLVR, preference data and evals.",
+   "author": "",
+   "description": "Free 21-video course on RLHF: reward models, PPO, DPO, RLVR, preference data and evals.",
    "also": [
     {
      "label": "course page",
@@ -416,13 +411,14 @@
    "subsection": "post-training-and-rl",
    "type": "playlist",
    "youtubeId": null,
-   "host": "youtube.com"
+   "host": "youtube.com",
+   "icon": "youtube"
   },
   {
-   "id": 12,
+   "id": 11,
    "title": "Reinforcement Learning From Human Feedback",
    "url": "https://www.deeplearning.ai/courses/reinforcement-learning-from-human-feedback",
-   "author": "Nikita Namjoshi (Google Cloud), course on DeepLearning.AI",
+   "author": "",
    "description": "Short course on tuning an LLM with RLHF using a reward model.",
    "also": [],
    "paid": false,
@@ -430,13 +426,14 @@
    "subsection": "post-training-and-rl",
    "type": "course",
    "youtubeId": null,
-   "host": "deeplearning.ai"
+   "host": "deeplearning.ai",
+   "icon": "course"
   },
   {
-   "id": 13,
+   "id": 12,
    "title": "LLMs from Scratch: Practical Engineering from Base Model to PPO RLHF",
    "url": "https://www.youtube.com/watch?v=p3sij8QzONQ",
-   "author": "freeCodeCamp.org",
+   "author": "",
    "description": "Long video that builds a language model and takes it through PPO-based RLHF.",
    "also": [],
    "paid": false,
@@ -444,55 +441,59 @@
    "subsection": "post-training-and-rl",
    "type": "video",
    "youtubeId": "p3sij8QzONQ",
-   "host": "youtube.com"
+   "host": "youtube.com",
+   "icon": "youtube"
+  },
+  {
+   "id": 13,
+   "title": "Post-training of LLMs",
+   "url": "https://www.deeplearning.ai/courses/post-training-of-llms",
+   "author": "",
+   "description": "Short course on SFT, DPO and online RL; videos are free, labs need Pro.",
+   "also": [],
+   "paid": false,
+   "section": "courses-and-lectures",
+   "subsection": "post-training-and-rl",
+   "type": "course",
+   "youtubeId": null,
+   "host": "deeplearning.ai",
+   "icon": "course"
   },
   {
    "id": 14,
-   "title": "Post-training of LLMs",
-   "url": "https://www.deeplearning.ai/courses/post-training-of-llms",
-   "author": "Banghua Zhu (Nexusflow) on DeepLearning.AI",
-   "description": "Short course on SFT, DPO and online RL (PPO and GRPO), with labs. The videos are free; the labs need Pro.",
+   "title": "Fine-tuning & RL for LLMs: Intro to Post-training",
+   "url": "https://www.deeplearning.ai/courses/fine-tuning-and-reinforcement-learning-for-llms-intro-to-post-training",
+   "author": "",
+   "description": "Five modules on SFT, RLHF, reward modeling, PPO, GRPO, LoRA and production pipelines.",
    "also": [],
    "paid": false,
    "section": "courses-and-lectures",
    "subsection": "post-training-and-rl",
    "type": "course",
    "youtubeId": null,
-   "host": "deeplearning.ai"
+   "host": "deeplearning.ai",
+   "icon": "course"
   },
   {
    "id": 15,
-   "title": "Fine-tuning & RL for LLMs: Intro to Post-training",
-   "url": "https://www.deeplearning.ai/courses/fine-tuning-and-reinforcement-learning-for-llms-intro-to-post-training",
-   "author": "Sharon Zhou (AMD) on DeepLearning.AI",
-   "description": "Five modules on SFT, RLHF, reward modeling, PPO, GRPO and LoRA, then evaluation, data and production pipelines.",
+   "title": "Reinforcement Fine-Tuning LLMs With GRPO",
+   "url": "https://www.deeplearning.ai/courses/reinforcement-fine-tuning-llms-grpo",
+   "author": "",
+   "description": "Reward functions, LLM judges for subjective tasks, reward hacking and the GRPO loss.",
    "also": [],
    "paid": false,
    "section": "courses-and-lectures",
    "subsection": "post-training-and-rl",
    "type": "course",
    "youtubeId": null,
-   "host": "deeplearning.ai"
+   "host": "deeplearning.ai",
+   "icon": "course"
   },
   {
    "id": 16,
-   "title": "Reinforcement Fine-Tuning LLMs With GRPO",
-   "url": "https://www.deeplearning.ai/courses/reinforcement-fine-tuning-llms-grpo",
-   "author": "Travis Addair and Arnav Garg (Predibase), course on DeepLearning.AI",
-   "description": "Reward functions, LLM-as-a-judge for subjective tasks, reward hacking and the GRPO loss.",
-   "also": [],
-   "paid": false,
-   "section": "courses-and-lectures",
-   "subsection": "post-training-and-rl",
-   "type": "course",
-   "youtubeId": null,
-   "host": "deeplearning.ai"
-  },
-  {
-   "id": 17,
    "title": "Stanford CS329H: Machine Learning from Human Preferences",
    "url": "https://web.stanford.edu/class/cs329h/",
-   "author": "Sanmi Koyejo (Stanford)",
+   "author": "",
    "description": "Graduate course on learning from human preferences, including RLHF.",
    "also": [
     {
@@ -506,13 +507,14 @@
    "subsection": "post-training-and-rl",
    "type": "course",
    "youtubeId": null,
-   "host": "web.stanford.edu"
+   "host": "web.stanford.edu",
+   "icon": "course"
   },
   {
-   "id": 18,
+   "id": 17,
    "title": "Reinforcement Learning for LLMs",
    "url": "https://www.youtube.com/playlist?list=PLs8w1Cdi-zvbUan-KlgwKN2CycndyKXXS",
-   "author": "Luis Serrano (Luis Serrano Academy)",
+   "author": "",
    "description": "Free playlist on RLHF, PPO, DPO, GRPO and KL divergence.",
    "also": [],
    "paid": false,
@@ -520,83 +522,89 @@
    "subsection": "post-training-and-rl",
    "type": "playlist",
    "youtubeId": null,
-   "host": "youtube.com"
+   "host": "youtube.com",
+   "icon": "youtube"
   },
   {
-   "id": 19,
+   "id": 18,
    "title": "Build A Reasoning Model (From Scratch)",
    "url": "https://www.youtube.com/playlist?list=PLfrHAQCRxtUs",
-   "author": "Sebastian Raschka",
-   "description": "Eight-video coding course on evaluation, verifiers, inference-time scaling, GRPO and distillation.",
+   "author": "",
+   "description": "Eight-video coding course: evaluation, verifiers, inference-time scaling, GRPO and distillation.",
    "also": [],
    "paid": false,
    "section": "courses-and-lectures",
    "subsection": "post-training-and-rl",
    "type": "playlist",
    "youtubeId": null,
-   "host": "youtube.com"
+   "host": "youtube.com",
+   "icon": "youtube"
   },
   {
-   "id": 20,
+   "id": 19,
    "title": "Adding New Knowledge to LLMs (paid)",
    "url": "https://learn.nvidia.com/courses/course-detail?course_id=course-v1:DLI+C-FX-26+V1",
-   "author": "NVIDIA Deep Learning Institute",
-   "description": "One-day course on curating data with NeMo Curator, evaluation (including LLM-as-a-judge), continued pretraining, SFT, DPO and compression for deployment.",
+   "author": "",
+   "description": "One-day course: data curation, evaluation, continued pretraining, SFT, DPO and compression.",
    "also": [],
    "paid": true,
    "section": "courses-and-lectures",
    "subsection": "post-training-and-rl",
    "type": "course",
    "youtubeId": null,
-   "host": "learn.nvidia.com"
+   "host": "learn.nvidia.com",
+   "icon": "course"
   },
   {
-   "id": 21,
-   "title": "EfficientML.ai Lecture 1: Introduction (MIT 6.5940, Fall 2026)",
-   "url": "https://www.youtube.com/watch?v=tY75czj43_4",
-   "author": "MIT HAN Lab",
-   "description": "Opening lecture of the efficient ML course (quantization, pruning, distillation and systems).",
-   "also": [],
-   "paid": false,
-   "section": "courses-and-lectures",
-   "subsection": "efficiency-inference-and-systems",
-   "type": "video",
-   "youtubeId": "tY75czj43_4",
-   "host": "youtube.com"
-  },
-  {
-   "id": 22,
-   "title": "MS&E 319: Efficient Generative Language Models",
-   "url": "https://web.stanford.edu/class/msande319/",
-   "author": "Amin Karbasi, Anay Mehrotra, Amin Saberi and Grigoris Velegkas (Stanford)",
-   "description": "Autumn 2026 course on efficient pretraining, architectures, quantization, speculative decoding and post-training.",
-   "also": [],
-   "paid": false,
-   "section": "courses-and-lectures",
-   "subsection": "efficiency-inference-and-systems",
-   "type": "course",
-   "youtubeId": null,
-   "host": "web.stanford.edu"
-  },
-  {
-   "id": 23,
-   "title": "AI Training and Inference",
-   "url": "https://www.youtube.com/playlist?list=PLXrQ2OzD3YKA",
-   "author": "Jia-Bin Huang",
-   "description": "Short playlist on ZeRO and FSDP, parallelism, LoRA, speculative decoding, on-policy distillation, GRPO and serving.",
+   "id": 20,
+   "title": "EfficientML.ai Course (MIT 6.5940, Fall 2026 lecture playlist)",
+   "url": "https://www.youtube.com/playlist?list=PLH7PIPKvCm38",
+   "author": "",
+   "description": "Full efficient ML course: quantization, pruning, knowledge distillation and systems.",
    "also": [],
    "paid": false,
    "section": "courses-and-lectures",
    "subsection": "efficiency-inference-and-systems",
    "type": "playlist",
    "youtubeId": null,
-   "host": "youtube.com"
+   "host": "youtube.com",
+   "icon": "youtube"
   },
   {
-   "id": 24,
+   "id": 21,
+   "title": "MS&E 319: Efficient Generative Language Models",
+   "url": "https://web.stanford.edu/class/msande319/",
+   "author": "",
+   "description": "Autumn 2026 course on efficient pretraining, quantization, speculative decoding and post-training.",
+   "also": [],
+   "paid": false,
+   "section": "courses-and-lectures",
+   "subsection": "efficiency-inference-and-systems",
+   "type": "course",
+   "youtubeId": null,
+   "host": "web.stanford.edu",
+   "icon": "course"
+  },
+  {
+   "id": 22,
+   "title": "AI Training and Inference",
+   "url": "https://www.youtube.com/playlist?list=PLXrQ2OzD3YKA",
+   "author": "",
+   "description": "Short playlist on ZeRO, FSDP, parallelism, LoRA, speculative decoding, distillation and serving.",
+   "also": [],
+   "paid": false,
+   "section": "courses-and-lectures",
+   "subsection": "efficiency-inference-and-systems",
+   "type": "playlist",
+   "youtubeId": null,
+   "host": "youtube.com",
+   "icon": "youtube"
+  },
+  {
+   "id": 23,
    "title": "Fast & Efficient LLM Inference with vLLM",
    "url": "https://www.deeplearning.ai/courses/fast-and-efficient-llm-inference-with-vllm",
-   "author": "Cedric Clyburn (Red Hat) on DeepLearning.AI",
+   "author": "",
    "description": "Short course on quantization, vLLM serving and benchmarking.",
    "also": [],
    "paid": false,
@@ -604,41 +612,44 @@
    "subsection": "efficiency-inference-and-systems",
    "type": "course",
    "youtubeId": null,
-   "host": "deeplearning.ai"
+   "host": "deeplearning.ai",
+   "icon": "course"
   },
   {
-   "id": 25,
+   "id": 24,
    "title": "CS2680 Modern AI Systems: Agents and System Optimizations",
    "url": "https://cs2680.seas.harvard.edu",
-   "author": "Juncheng Yang (Harvard)",
-   "description": "Follows one agent from the agent loop down to serving: batching, KV cache, routing, quantization and speculative decoding.",
+   "author": "",
+   "description": "Follows one agent from the agent loop down to batching, KV cache and serving.",
    "also": [],
    "paid": false,
    "section": "courses-and-lectures",
    "subsection": "efficiency-inference-and-systems",
    "type": "course",
    "youtubeId": null,
-   "host": "cs2680.seas.harvard.edu"
+   "host": "cs2680.seas.harvard.edu",
+   "icon": "course"
   },
   {
-   "id": 26,
+   "id": 25,
    "title": "Model Parallelism: Building and Deploying Large Neural Networks (paid)",
    "url": "https://learn.nvidia.com/courses/course-detail?course_id=course-v1:DLI+C-FX-07+V1",
-   "author": "NVIDIA Deep Learning Institute",
-   "description": "Instructor-led workshop on data, tensor and pipeline parallelism for training and deploying large models.",
+   "author": "",
+   "description": "Instructor-led workshop on data, tensor and pipeline parallelism for large models.",
    "also": [],
    "paid": true,
    "section": "courses-and-lectures",
    "subsection": "efficiency-inference-and-systems",
    "type": "course",
    "youtubeId": null,
-   "host": "learn.nvidia.com"
+   "host": "learn.nvidia.com",
+   "icon": "course"
   },
   {
-   "id": 27,
+   "id": 26,
    "title": "Stanford CS329A: Self-Improving AI Agents",
    "url": "https://cs329a.stanford.edu/",
-   "author": "Aakanksha Chowdhery and Azalia Mirhoseini (Stanford)",
+   "author": "",
    "description": "Course page and reading list on test-time compute, verifiers, tool use and agent evals.",
    "also": [],
    "paid": false,
@@ -646,69 +657,59 @@
    "subsection": "agent-courses",
    "type": "course",
    "youtubeId": null,
-   "host": "cs329a.stanford.edu"
+   "host": "cs329a.stanford.edu",
+   "icon": "course"
   },
   {
-   "id": 28,
-   "title": "Stanford CS329A, Part 1: Course Overview",
-   "url": "https://www.youtube.com/watch?v=6YnLB0XbTnI",
-   "author": "Aakanksha Chowdhery and Azalia Mirhoseini (Stanford)",
-   "description": "Overview lecture for the course.",
-   "also": [],
-   "paid": false,
-   "section": "courses-and-lectures",
-   "subsection": "agent-courses",
-   "type": "video",
-   "youtubeId": "6YnLB0XbTnI",
-   "host": "youtube.com"
-  },
-  {
-   "id": 29,
+   "id": 27,
    "title": "Stanford CS329A: Self-Improving AI Agents (lecture playlist)",
    "url": "https://www.youtube.com/playlist?list=PLangBM27OtEA",
-   "author": "Aakanksha Chowdhery and Azalia Mirhoseini (Stanford Online)",
-   "description": "The nine official lectures, from test-time compute and verification to deep-research agents and agent evals.",
+   "author": "",
+   "description": "The nine official lectures, from test-time compute and verification to agent evals.",
    "also": [],
    "paid": false,
    "section": "courses-and-lectures",
    "subsection": "agent-courses",
    "type": "playlist",
    "youtubeId": null,
-   "host": "youtube.com"
+   "host": "youtube.com",
+   "icon": "youtube"
   },
   {
-   "id": 30,
+   "id": 28,
    "title": "Stanford CS329Z: Engineering AI Agents",
    "url": "https://cs329z.stanford.edu/",
-   "author": "Diyi Yang, Michael Ryan and John Yang (Stanford)",
-   "description": "Fall 2026 course on RAG, tool use, agent loops, data, evaluation and frameworks such as DSPy.",
+   "author": "",
+   "description": "Fall 2026 course on RAG, tool use, agent loops, data, evaluation and DSPy.",
    "also": [],
    "paid": false,
    "section": "courses-and-lectures",
    "subsection": "agent-courses",
    "type": "course",
    "youtubeId": null,
-   "host": "cs329z.stanford.edu"
+   "host": "cs329z.stanford.edu",
+   "icon": "course"
   },
   {
-   "id": 31,
+   "id": 29,
    "title": "Stanford CS329Z: Engineering AI Agents (lecture playlist)",
    "url": "https://www.youtube.com/playlist?list=PLPRcF5HR02_U",
-   "author": "Diyi Yang, Michael Ryan and John Yang (Stanford Online)",
-   "description": "The official Autumn 2026 lecture series.",
+   "author": "",
+   "description": "Full Autumn 2026 lectures: tool use, MCP, frameworks, multi-agent systems, optimization and agent evaluation.",
    "also": [],
    "paid": false,
    "section": "courses-and-lectures",
    "subsection": "agent-courses",
    "type": "playlist",
    "youtubeId": null,
-   "host": "youtube.com"
+   "host": "youtube.com",
+   "icon": "youtube"
   },
   {
-   "id": 32,
+   "id": 30,
    "title": "Hugging Face AI Agents Course",
    "url": "https://huggingface.co/learn/agents-course/en/unit0/introduction",
-   "author": "Hugging Face",
+   "author": "",
    "description": "Free course on building and evaluating agents.",
    "also": [],
    "paid": false,
@@ -716,13 +717,14 @@
    "subsection": "agent-courses",
    "type": "course",
    "youtubeId": null,
-   "host": "huggingface.co"
+   "host": "huggingface.co",
+   "icon": "course"
   },
   {
-   "id": 33,
+   "id": 31,
    "title": "The Smol Training Playbook",
    "url": "https://huggingface.co/spaces/HuggingFaceTB/smol-training-playbook",
-   "author": "Hugging Face (HuggingFaceTB)",
+   "author": "",
    "description": "Playbook for training small LLMs end to end.",
    "also": [],
    "paid": false,
@@ -730,97 +732,104 @@
    "subsection": "training-recipes-and-pipelines",
    "type": "other",
    "youtubeId": null,
-   "host": "huggingface.co"
+   "host": "huggingface.co",
+   "icon": "article"
   },
   {
-   "id": 34,
+   "id": 32,
    "title": "Everything I Learned Training Frontier Small Models",
    "url": "https://www.youtube.com/watch?v=fLUtUkqYHnQ",
-   "author": "Maxime Labonne (Liquid AI), talk at AI Engineer",
-   "description": "Data and post-training choices for training small frontier models.",
+   "author": "",
+   "description": "Data and post-training choices behind training small frontier models.",
    "also": [],
    "paid": false,
    "section": "foundations-and-pretraining",
    "subsection": "training-recipes-and-pipelines",
    "type": "video",
    "youtubeId": "fLUtUkqYHnQ",
-   "host": "youtube.com"
+   "host": "youtube.com",
+   "icon": "youtube"
   },
   {
-   "id": 35,
+   "id": 33,
    "title": "Give Me 35 Minutes, I'll Make LLM Pre-training Click Forever",
    "url": "https://www.youtube.com/watch?v=qLEBXkHb_w4",
-   "author": "Zachary Huang",
-   "description": "Short, focused pretraining overview.",
+   "author": "",
+   "description": "Short, focused overview of LLM pretraining.",
    "also": [],
    "paid": false,
    "section": "foundations-and-pretraining",
    "subsection": "training-recipes-and-pipelines",
    "type": "video",
    "youtubeId": "qLEBXkHb_w4",
-   "host": "youtube.com"
+   "host": "youtube.com",
+   "icon": "youtube"
   },
   {
-   "id": 36,
+   "id": 34,
    "title": "Mastering LLM Techniques: Training",
    "url": "https://developer.nvidia.com/blog/mastering-llm-techniques-training/",
-   "author": "Anjali Shah, Tiffany Yeung and Annamalai Chockalingam (NVIDIA)",
-   "description": "Building blocks of transformer training: tokenization, self-attention and faster attention variants such as FlashAttention and grouped-query attention.",
+   "author": "",
+   "description": "Transformer training building blocks: tokenization, self-attention, FlashAttention and grouped-query attention.",
    "also": [],
    "paid": false,
    "section": "foundations-and-pretraining",
    "subsection": "training-recipes-and-pipelines",
    "type": "other",
    "youtubeId": null,
-   "host": "developer.nvidia.com"
+   "host": "developer.nvidia.com",
+   "icon": "article"
   },
   {
-   "id": 37,
+   "id": 35,
    "title": "Techniques for Efficient and Reproducible Foundation Model Pre-Training",
    "url": "https://www.youtube.com/watch?v=vHCVNr0uX_k",
-   "author": "Dan Su (NVIDIA), talk on NVIDIA Developer",
-   "description": "The Nemotron pretraining workflow: data curation, mixture and ordering, and architecture iteration.",
+   "author": "",
+   "description": "A pretraining workflow: data curation, mixture and ordering, and architecture iteration.",
    "also": [],
    "paid": false,
    "section": "foundations-and-pretraining",
    "subsection": "training-recipes-and-pipelines",
    "type": "video",
    "youtubeId": "vHCVNr0uX_k",
-   "host": "youtube.com"
+   "host": "youtube.com",
+   "icon": "youtube"
   },
   {
-   "id": 38,
+   "id": 36,
    "title": "Understanding the end-to-end LLM training and inference pipeline",
    "url": "https://www.youtube.com/watch?v=V2L6hufE2X4",
-   "author": "Mark Moyou, talk at PyData",
-   "description": "Reviews the pipeline from pretraining, SFT and RLHF to deployment, cost and GPU choice.",
+   "author": "",
+   "description": "End-to-end pipeline from pretraining, SFT and RLHF to deployment, cost and GPU choice.",
    "also": [],
    "paid": false,
    "section": "foundations-and-pretraining",
    "subsection": "training-recipes-and-pipelines",
    "type": "video",
    "youtubeId": "V2L6hufE2X4",
-   "host": "youtube.com"
+   "host": "youtube.com",
+   "icon": "youtube"
   },
   {
-   "id": 39,
+   "id": 37,
    "title": "Give Me 2 Hours, I'll Make LLM Architectures Click Forever",
    "url": "https://www.youtube.com/watch?v=CRHeytFA65g",
-   "author": "Zachary Huang",
-   "description": "How decoder-only Transformers are put together, including attention variants, embeddings and the blocks that show up in modern LLMs.",
+   "author": "",
+   "description": "How decoder-only Transformers are built: attention variants, embeddings and modern LLM blocks.",
    "also": [],
    "paid": false,
    "section": "foundations-and-pretraining",
    "subsection": "architecture-and-scaling-laws",
    "type": "video",
    "youtubeId": "CRHeytFA65g",
-   "host": "youtube.com"
+   "host": "youtube.com",
+   "icon": "youtube"
   },
   {
-   "id": 40,
+   "id": 38,
    "title": "Training Compute-Optimal Large Language Models (Chinchilla)",
    "url": "https://arxiv.org/abs/2203.15556",
-   "author": "Jordan Hoffmann, Sebastian Borgeaud, Arthur Mensch et al. (DeepMind)",
+   "author": "",
    "description": "Classic scaling-laws paper on compute-optimal pretraining.",
    "also": [],
    "paid": false,
@@ -828,55 +837,44 @@
    "subsection": "architecture-and-scaling-laws",
    "type": "paper",
    "youtubeId": null,
-   "host": "arxiv.org"
+   "host": "arxiv.org",
+   "icon": "paper"
   },
   {
-   "id": 41,
+   "id": 39,
    "title": "How to Loop Your Transformer: Loop Scaling, Specialization, and Parallel Inference",
    "url": "https://arxiv.org/abs/2610.40325",
-   "author": "Chanakya Ekbote, Artidoro Pagnoni, Devendra Singh Sachan, Shruti Bhosale et al.",
-   "description": "Study of looping Transformer layers: when it helps, loop-specific adapters and parallel decoding.",
+   "author": "",
+   "description": "When looping Transformer layers helps, with loop-specific adapters and parallel decoding.",
    "also": [],
    "paid": false,
    "section": "foundations-and-pretraining",
    "subsection": "architecture-and-scaling-laws",
    "type": "paper",
    "youtubeId": null,
-   "host": "arxiv.org"
+   "host": "arxiv.org",
+   "icon": "paper"
   },
   {
-   "id": 42,
+   "id": 40,
    "title": "NVIDIA NeMo Accelerates LLM Innovation with Hybrid State Space Model Support",
    "url": "https://developer.nvidia.com/blog/nvidia-nemo-accelerates-llm-innovation-with-hybrid-state-space-model-support/",
-   "author": "Ashraf Eassa (NVIDIA)",
-   "description": "How NeMo and Megatron-Core support pretraining and fine-tuning hybrid state space models.",
+   "author": "",
+   "description": "Pretraining and fine-tuning hybrid state space models with NeMo and Megatron-Core.",
    "also": [],
    "paid": false,
    "section": "foundations-and-pretraining",
    "subsection": "architecture-and-scaling-laws",
    "type": "other",
    "youtubeId": null,
-   "host": "developer.nvidia.com"
+   "host": "developer.nvidia.com",
+   "icon": "article"
   },
   {
-   "id": 43,
-   "title": "CS25 V6: From Representation Learning to World Modeling",
-   "url": "https://www.youtube.com/watch?v=GBd7iuJkW08",
-   "author": "Hazel Nam (Brown University) and Lucas Maes (Mila)",
-   "description": "Seminar on world models moving from reconstruction to prediction in latent space, with two JEPA-based approaches.",
-   "also": [],
-   "paid": false,
-   "section": "foundations-and-pretraining",
-   "subsection": "architecture-and-scaling-laws",
-   "type": "video",
-   "youtubeId": "GBd7iuJkW08",
-   "host": "youtube.com"
-  },
-  {
-   "id": 44,
+   "id": 41,
    "title": "The Synthetic Data Playbook: Generating Trillions of the Finest Tokens",
    "url": "https://huggingface.co/spaces/HuggingFaceFW/finephrase",
-   "author": "Joël Niklaus, Guilherme Penedo, Hynek Kydlíček, Elie Bakouch et al. (Hugging Face)",
+   "author": "",
    "description": "Playbook for turning web text into synthetic pretraining data, with the FinePhrase mix.",
    "also": [],
    "paid": false,
@@ -884,13 +882,14 @@
    "subsection": null,
    "type": "other",
    "youtubeId": null,
-   "host": "huggingface.co"
+   "host": "huggingface.co",
+   "icon": "article"
   },
   {
-   "id": 45,
+   "id": 42,
    "title": "What Makes Good Synthetic Pretraining Data",
    "url": "https://www.youtube.com/watch?v=Nk2HpRb1Vl4",
-   "author": "Joël Niklaus, interviewed on Deep Learning with Yacine",
+   "author": "",
    "description": "Interview on what makes synthetic pretraining data useful.",
    "also": [
     {
@@ -904,27 +903,29 @@
    "subsection": null,
    "type": "video",
    "youtubeId": "Nk2HpRb1Vl4",
-   "host": "youtube.com"
+   "host": "youtube.com",
+   "icon": "youtube"
   },
   {
-   "id": 46,
+   "id": 43,
    "title": "Building Synthetic Data Pipelines for Open Research and Scalable AI Development",
    "url": "https://www.youtube.com/watch?v=s_o0myJzh30",
-   "author": "Maarten Van Segbroeck (NVIDIA), talk on NVIDIA Developer",
-   "description": "Argues for manufacturing synthetic data on purpose and introduces NeMo Data Designer.",
+   "author": "",
+   "description": "The case for designing synthetic data on purpose, introducing NeMo Data Designer.",
    "also": [],
    "paid": false,
    "section": "data-and-synthetic-data",
    "subsection": null,
    "type": "video",
    "youtubeId": "s_o0myJzh30",
-   "host": "youtube.com"
+   "host": "youtube.com",
+   "icon": "youtube"
   },
   {
-   "id": 47,
+   "id": 44,
    "title": "How to Curate Text Data for LLM Pretraining with NVIDIA NeMo Curator",
    "url": "https://www.youtube.com/watch?v=3N-z1FgWbxw",
-   "author": "NVIDIA Developer",
+   "author": "",
    "description": "Tutorial on cleaning, filtering, de-duplicating and redacting pretraining text.",
    "also": [],
    "paid": false,
@@ -932,41 +933,44 @@
    "subsection": null,
    "type": "video",
    "youtubeId": "3N-z1FgWbxw",
-   "host": "youtube.com"
+   "host": "youtube.com",
+   "icon": "youtube"
   },
   {
-   "id": 48,
+   "id": 45,
    "title": "How to Create an LLM Dataset: FineWeb Overview",
    "url": "https://www.youtube.com/watch?v=vB9pHTZKoGQ",
-   "author": "Hugging Face",
-   "description": "Overview of FineWeb and how to build a pretraining dataset.",
+   "author": "",
+   "description": "How FineWeb was built and how to build a pretraining dataset.",
    "also": [],
    "paid": false,
    "section": "data-and-synthetic-data",
    "subsection": null,
    "type": "video",
    "youtubeId": "vB9pHTZKoGQ",
-   "host": "youtube.com"
+   "host": "youtube.com",
+   "icon": "youtube"
   },
   {
-   "id": 49,
+   "id": 46,
    "title": "Optimizing Pretraining Data Mixes with LLM-Estimated Utility",
    "url": "https://huggingface.co/blog/WillHeld/utilimax-and-medu",
-   "author": "Will Held",
-   "description": "Balances utility, diversity and scale in pretraining mixtures using LLM estimates of source utility.",
+   "author": "",
+   "description": "Balancing utility, diversity and scale in pretraining mixes using LLM-estimated source utility.",
    "also": [],
    "paid": false,
    "section": "data-and-synthetic-data",
    "subsection": null,
    "type": "other",
    "youtubeId": null,
-   "host": "huggingface.co"
+   "host": "huggingface.co",
+   "icon": "article"
   },
   {
-   "id": 50,
+   "id": 47,
    "title": "Data Mixing for Large Language Models Pretraining: A Survey and Outlook",
    "url": "https://arxiv.org/abs/2604.16380",
-   "author": "Zhuo Chen, Yuxuan Miao, Supryadi and Deyi Xiong",
+   "author": "",
    "description": "Survey of static and dynamic domain-sampling strategies for pretraining.",
    "also": [],
    "paid": false,
@@ -974,15 +978,21 @@
    "subsection": null,
    "type": "paper",
    "youtubeId": null,
-   "host": "arxiv.org"
+   "host": "arxiv.org",
+   "icon": "paper"
   },
   {
-   "id": 51,
-   "title": "Stanford CME295 Transformers & LLMs, Lecture 8: LLM Evaluation (Autumn 2025)",
-   "url": "https://www.youtube.com/watch?v=8fNP4N46RRo",
-   "author": "Afshine Amidi and Shervine Amidi (Stanford Online)",
-   "description": "Evaluating LLM output, from human ratings and BLEU or ROUGE to LLM-as-a-judge, factuality, agent evaluation and benchmarks.",
+   "id": 48,
+   "title": "Stanford CME295: Transformers and Large Language Models (Autumn 2025 lecture playlist)",
+   "url": "https://www.youtube.com/playlist?list=PLoROMvodv4rOCXd21gf0CF4xr35yINeOy",
+   "author": "",
+   "description": "Full Autumn 2025 lecture series; Lecture 8 covers LLM evaluation, from human ratings to benchmarks.",
    "also": [
+    {
+     "label": "Lecture 8: LLM Evaluation",
+     "url": "https://www.youtube.com/watch?v=8fNP4N46RRo",
+     "paid": false
+    },
     {
      "label": "syllabus",
      "url": "https://cme295.stanford.edu/syllabus/2025/",
@@ -997,43 +1007,46 @@
    "paid": false,
    "section": "evaluation-and-benchmarking",
    "subsection": "evaluation-methodology-and-llm-as-judge",
-   "type": "video",
-   "youtubeId": "8fNP4N46RRo",
-   "host": "youtube.com"
+   "type": "playlist",
+   "youtubeId": null,
+   "host": "youtube.com",
+   "icon": "youtube"
   },
   {
-   "id": 52,
+   "id": 49,
    "title": "Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena",
    "url": "https://arxiv.org/abs/2306.05685",
-   "author": "Lianmin Zheng, Wei-Lin Chiang, Ying Sheng et al.",
-   "description": "Shows strong LLM judges can agree closely with humans, and measures position, verbosity and self-enhancement bias.",
+   "author": "",
+   "description": "Shows strong LLM judges agree closely with humans, and measures their biases.",
    "also": [],
    "paid": false,
    "section": "evaluation-and-benchmarking",
    "subsection": "evaluation-methodology-and-llm-as-judge",
    "type": "paper",
    "youtubeId": null,
-   "host": "arxiv.org"
+   "host": "arxiv.org",
+   "icon": "paper"
   },
   {
-   "id": 53,
+   "id": 50,
    "title": "LLM Evaluation Needs a Real Science",
    "url": "https://www.youtube.com/watch?v=Fk7ro8YtUNA",
-   "author": "Alex Shaw and Sanmi Koyejo, Snorkel AI",
-   "description": "Talk on making LLM evaluation more rigorous than leaderboards.",
+   "author": "",
+   "description": "Making LLM evaluation more rigorous than leaderboards.",
    "also": [],
    "paid": false,
    "section": "evaluation-and-benchmarking",
    "subsection": "evaluation-methodology-and-llm-as-judge",
    "type": "video",
    "youtubeId": "Fk7ro8YtUNA",
-   "host": "youtube.com"
+   "host": "youtube.com",
+   "icon": "youtube"
   },
   {
-   "id": 54,
+   "id": 51,
    "title": "How to Benchmark Frontier LLM?",
    "url": "https://www.youtube.com/watch?v=CGjuKIppZSs",
-   "author": "Florian Brand (Prime Intellect), on Deep Learning with Yacine",
+   "author": "",
    "description": "Practitioner discussion of how to benchmark frontier models.",
    "also": [],
    "paid": false,
@@ -1041,167 +1054,179 @@
    "subsection": "evaluation-methodology-and-llm-as-judge",
    "type": "video",
    "youtubeId": "CGjuKIppZSs",
-   "host": "youtube.com"
+   "host": "youtube.com",
+   "icon": "youtube"
   },
   {
-   "id": 55,
+   "id": 52,
    "title": "Why benchmarking is hard",
    "url": "https://epoch.ai/gradient-updates/why-benchmarking-is-hard",
-   "author": "Florian Brand and Jean-Stanislas Denain (Epoch AI)",
-   "description": "Why two scores on the same benchmark are hard to compare: benchmark setup versus model access.",
+   "author": "",
+   "description": "Why two scores on the same benchmark are hard to compare.",
    "also": [],
    "paid": false,
    "section": "evaluation-and-benchmarking",
    "subsection": "evaluation-methodology-and-llm-as-judge",
    "type": "other",
    "youtubeId": null,
-   "host": "epoch.ai"
+   "host": "epoch.ai",
+   "icon": "article"
   },
   {
-   "id": 56,
+   "id": 53,
    "title": "Give Me 45 Minutes, I'll Make LLM Evaluation Click Forever",
    "url": "https://www.youtube.com/watch?v=5NCmJA8VoAE",
-   "author": "Zachary Huang",
-   "description": "How LLM benchmarks evolved, ending with Goodhart's law and how to read a model launch table.",
+   "author": "",
+   "description": "How LLM benchmarks evolved, Goodhart's law and how to read a model launch table.",
    "also": [],
    "paid": false,
    "section": "evaluation-and-benchmarking",
    "subsection": "evaluation-methodology-and-llm-as-judge",
    "type": "video",
    "youtubeId": "5NCmJA8VoAE",
-   "host": "youtube.com"
+   "host": "youtube.com",
+   "icon": "youtube"
+  },
+  {
+   "id": 54,
+   "title": "Build your own LLM Workshop (playlist)",
+   "url": "https://www.youtube.com/playlist?list=PLweJS2YZCfkeXXdfCKGaxAhm2w8p0u1z6",
+   "author": "",
+   "description": "26-video workshop series building a small LLM from scratch; part 20 covers evaluation.",
+   "also": [],
+   "paid": false,
+   "section": "evaluation-and-benchmarking",
+   "subsection": "evaluation-methodology-and-llm-as-judge",
+   "type": "playlist",
+   "youtubeId": null,
+   "host": "youtube.com",
+   "icon": "youtube"
+  },
+  {
+   "id": 55,
+   "title": "Building strong safety evaluations",
+   "url": "https://www.anthropic.com/research/building-strong-safety-evaluations",
+   "author": "",
+   "description": "How safety evaluations are designed, run and reported in practice.",
+   "also": [],
+   "paid": false,
+   "section": "evaluation-and-benchmarking",
+   "subsection": "evaluation-methodology-and-llm-as-judge",
+   "type": "other",
+   "youtubeId": null,
+   "host": "anthropic.com",
+   "icon": "article"
+  },
+  {
+   "id": 56,
+   "title": "Scaling FineWeb to 1000+ languages, Step 1: finding signal in 100s of evaluation tasks",
+   "url": "https://huggingface.co/spaces/HuggingFaceFW/blogpost-fine-tasks",
+   "author": "",
+   "description": "Screening hundreds of multilingual tasks for evals with reliable signal in small ablations.",
+   "also": [],
+   "paid": false,
+   "section": "evaluation-and-benchmarking",
+   "subsection": "evaluation-methodology-and-llm-as-judge",
+   "type": "other",
+   "youtubeId": null,
+   "host": "huggingface.co",
+   "icon": "article"
   },
   {
    "id": 57,
-   "title": "Evaluation, Build Your Own LLM Workshop #20",
-   "url": "https://www.youtube.com/watch?v=S6uLzsqOOUc",
-   "author": "Justin Angel",
-   "description": "Workshop on leaderboards, benchmarks and perplexity, using a small model trained from scratch.",
-   "also": [],
-   "paid": false,
-   "section": "evaluation-and-benchmarking",
-   "subsection": "evaluation-methodology-and-llm-as-judge",
-   "type": "video",
-   "youtubeId": "S6uLzsqOOUc",
-   "host": "youtube.com"
-  },
-  {
-   "id": 58,
-   "title": "Building strong safety evaluations",
-   "url": "https://www.anthropic.com/research/building-strong-safety-evaluations",
-   "author": "Ruth Appel, Evan Frondorf, Jeremy Hadfield et al. (Anthropic)",
-   "description": "How Anthropic designs, runs and reports safety evaluations.",
-   "also": [],
-   "paid": false,
-   "section": "evaluation-and-benchmarking",
-   "subsection": "evaluation-methodology-and-llm-as-judge",
-   "type": "other",
-   "youtubeId": null,
-   "host": "anthropic.com"
-  },
-  {
-   "id": 59,
-   "title": "Scaling FineWeb to 1000+ languages, Step 1: finding signal in 100s of evaluation tasks",
-   "url": "https://huggingface.co/spaces/HuggingFaceFW/blogpost-fine-tasks",
-   "author": "Hynek Kydlíček, Guilherme Penedo, Clémentine Fourier, Nathan Habib and Thomas Wolf (Hugging Face)",
-   "description": "Screens hundreds of multilingual tasks to find evals that give reliable signal in small ablations.",
-   "also": [],
-   "paid": false,
-   "section": "evaluation-and-benchmarking",
-   "subsection": "evaluation-methodology-and-llm-as-judge",
-   "type": "other",
-   "youtubeId": null,
-   "host": "huggingface.co"
-  },
-  {
-   "id": 60,
    "title": "Detecting Data Contamination in LLMs via In-Context Learning (CoDeC)",
    "url": "https://arxiv.org/abs/2510.27055",
-   "author": "Michał Zawalski, Meriem Boubdir, Klaudia Bałazy, Besmira Nushi and Pablo Ribalta (NVIDIA)",
-   "description": "Flags training-data contamination by measuring how in-context examples change model confidence.",
+   "author": "",
+   "description": "Flags training-data contamination by how in-context examples change model confidence.",
    "also": [],
    "paid": false,
    "section": "evaluation-and-benchmarking",
    "subsection": "evaluation-methodology-and-llm-as-judge",
    "type": "paper",
    "youtubeId": null,
-   "host": "arxiv.org"
+   "host": "arxiv.org",
+   "icon": "paper"
   },
   {
-   "id": 61,
+   "id": 58,
    "title": "Building Closed-Loop Evals for a Multimodal Agent at Scale",
    "url": "https://www.youtube.com/watch?v=31GUkCBD-Uc",
-   "author": "Soumya Gupta and Jai Chopra (Uber), talk at AI Engineer",
-   "description": "How Uber builds closed-loop evaluations for a multimodal agent in production.",
+   "author": "",
+   "description": "Closed-loop evaluations for a multimodal agent running in production.",
    "also": [],
    "paid": false,
    "section": "evaluation-and-benchmarking",
    "subsection": "evaluation-methodology-and-llm-as-judge",
    "type": "video",
    "youtubeId": "31GUkCBD-Uc",
-   "host": "youtube.com"
+   "host": "youtube.com",
+   "icon": "youtube"
   },
   {
-   "id": 62,
+   "id": 59,
    "title": "Complete Beginner's Course on AI Evaluations in 50 Minutes",
    "url": "https://www.youtube.com/watch?v=TL527yTpxlk",
-   "author": "Aman Khan, on Peter Yang's channel",
-   "description": "Introductory walkthrough of AI evals practice, in about 50 minutes.",
+   "author": "",
+   "description": "Introductory walkthrough of AI evals practice in about 50 minutes.",
    "also": [],
    "paid": false,
    "section": "evaluation-and-benchmarking",
    "subsection": "evaluation-methodology-and-llm-as-judge",
    "type": "video",
    "youtubeId": "TL527yTpxlk",
-   "host": "youtube.com"
+   "host": "youtube.com",
+   "icon": "youtube"
   },
   {
-   "id": 63,
+   "id": 60,
    "title": "Evaluating LLM-based Applications",
    "url": "https://www.youtube.com/watch?v=2CIIQ5KZWUM",
-   "author": "Databricks",
-   "description": "Talk on evaluating applications built on LLMs, not only the models themselves.",
+   "author": "",
+   "description": "Evaluating applications built on LLMs, not only the models themselves.",
    "also": [],
    "paid": false,
    "section": "evaluation-and-benchmarking",
    "subsection": "evaluation-methodology-and-llm-as-judge",
    "type": "video",
    "youtubeId": "2CIIQ5KZWUM",
-   "host": "youtube.com"
+   "host": "youtube.com",
+   "icon": "youtube"
   },
   {
-   "id": 64,
+   "id": 61,
    "title": "The essentials of evaluating LLM systems",
    "url": "https://www.youtube.com/watch?v=pu4Yc1BQu6o",
-   "author": "Snorkel AI",
-   "description": "Talk on how to evaluate LLM systems in practice.",
+   "author": "",
+   "description": "How to evaluate LLM systems in practice.",
    "also": [],
    "paid": false,
    "section": "evaluation-and-benchmarking",
    "subsection": "evaluation-methodology-and-llm-as-judge",
    "type": "video",
    "youtubeId": "pu4Yc1BQu6o",
-   "host": "youtube.com"
+   "host": "youtube.com",
+   "icon": "youtube"
   },
   {
-   "id": 65,
+   "id": 62,
    "title": "Mitigating LLM Hallucinations with a Metrics-First Evaluation Framework",
    "url": "https://www.youtube.com/watch?v=u1pNrsR1txA",
-   "author": "DeepLearning.AI",
-   "description": "A metrics-first framework for spotting hallucination and related failures.",
+   "author": "",
+   "description": "A metrics-first framework for spotting hallucinations and related failures.",
    "also": [],
    "paid": false,
    "section": "evaluation-and-benchmarking",
    "subsection": "evaluation-methodology-and-llm-as-judge",
    "type": "video",
    "youtubeId": "u1pNrsR1txA",
-   "host": "youtube.com"
+   "host": "youtube.com",
+   "icon": "youtube"
   },
   {
-   "id": 66,
+   "id": 63,
    "title": "AI Evals: Everything You Need to Know",
    "url": "https://hamel.dev/blog/posts/evals-faq/",
-   "author": "Hamel Husain and Shreya Shankar",
+   "author": "",
    "description": "Practical FAQ on designing and running AI evals.",
    "also": [],
    "paid": false,
@@ -1209,13 +1234,14 @@
    "subsection": "guides-and-courses",
    "type": "other",
    "youtubeId": null,
-   "host": "hamel.dev"
+   "host": "hamel.dev",
+   "icon": "article"
   },
   {
-   "id": 67,
+   "id": 64,
    "title": "Evaluation Guidebook",
    "url": "https://huggingface.co/spaces/OpenEvals/evaluation-guidebook",
-   "author": "OpenEvals (Hugging Face)",
+   "author": "",
    "description": "Structured guidebook for LLM evaluation practice.",
    "also": [],
    "paid": false,
@@ -1223,13 +1249,14 @@
    "subsection": "guides-and-courses",
    "type": "other",
    "youtubeId": null,
-   "host": "huggingface.co"
+   "host": "huggingface.co",
+   "icon": "article"
   },
   {
-   "id": 68,
+   "id": 65,
    "title": "AI Evals For Engineers & PMs (paid)",
    "url": "https://maven.com/parlance-labs/evals",
-   "author": "Hamel Husain and Shreya Shankar, on Maven",
+   "author": "",
    "description": "Cohort course on designing and running AI evals.",
    "also": [],
    "paid": true,
@@ -1237,13 +1264,14 @@
    "subsection": "guides-and-courses",
    "type": "course",
    "youtubeId": null,
-   "host": "maven.com"
+   "host": "maven.com",
+   "icon": "course"
   },
   {
-   "id": 69,
+   "id": 66,
    "title": "From Vibes to Production: Evaluating and Shipping AI Agents That Work 101",
    "url": "https://www.youtube.com/watch?v=qZj7sqmidqA",
-   "author": "Laurie Voss (Arize AI), talk at AI Engineer",
+   "author": "",
    "description": "Why a faithfulness evaluator that sees the agent's sources beats a plain correctness judge.",
    "also": [],
    "paid": false,
@@ -1251,83 +1279,44 @@
    "subsection": "agent-evaluation",
    "type": "video",
    "youtubeId": "qZj7sqmidqA",
-   "host": "youtube.com"
+   "host": "youtube.com",
+   "icon": "youtube"
   },
   {
-   "id": 70,
-   "title": "How to Evaluate AI Agents: Benchmark Design (Stanford CS329Z Lecture 12)",
-   "url": "https://www.youtube.com/watch?v=_iVIugwpiUI",
-   "author": "John Yang (Stanford Online)",
-   "description": "Why agents are hard to evaluate and what makes a benchmark trustworthy.",
-   "also": [],
-   "paid": false,
-   "section": "evaluation-and-benchmarking",
-   "subsection": "agent-evaluation",
-   "type": "video",
-   "youtubeId": "_iVIugwpiUI",
-   "host": "youtube.com"
-  },
-  {
-   "id": 71,
-   "title": "LLM-as-a-Judge: How to Grade AI Agents (Stanford CS329Z Lecture 13)",
-   "url": "https://www.youtube.com/watch?v=J61-q-mk9y0",
-   "author": "John Yang (Stanford Online)",
-   "description": "Grader types, judge prompts, judge biases and pass@k versus pass^k.",
-   "also": [],
-   "paid": false,
-   "section": "evaluation-and-benchmarking",
-   "subsection": "agent-evaluation",
-   "type": "video",
-   "youtubeId": "J61-q-mk9y0",
-   "host": "youtube.com"
-  },
-  {
-   "id": 72,
+   "id": 67,
    "title": "Demystifying evals for AI agents",
    "url": "https://www.anthropic.com/research/demystifying-evals-for-ai-agents",
-   "author": "Mikaela Grace, Jeremy Hadfield, Rodrigo Olivares and Jiri De Jonghe (Anthropic)",
-   "description": "Structure of an agent eval, grader types, capability versus regression tests and non-determinism.",
+   "author": "",
+   "description": "Agent eval structure, grader types, capability versus regression tests and non-determinism.",
    "also": [],
    "paid": false,
    "section": "evaluation-and-benchmarking",
    "subsection": "agent-evaluation",
    "type": "other",
    "youtubeId": null,
-   "host": "anthropic.com"
+   "host": "anthropic.com",
+   "icon": "article"
   },
   {
-   "id": 73,
-   "title": "Terminal-Bench: Evaluating AI Agents (Stanford CS329Z Guest Lecture)",
-   "url": "https://www.youtube.com/watch?v=7GW-9ug2nvw",
-   "author": "Alex Shaw and Ryan Marten (Laude Institute), Stanford Online",
-   "description": "How Terminal-Bench is built, from writing tasks and verifiers to preventing reward hacking.",
-   "also": [],
-   "paid": false,
-   "section": "evaluation-and-benchmarking",
-   "subsection": "agent-evaluation",
-   "type": "video",
-   "youtubeId": "7GW-9ug2nvw",
-   "host": "youtube.com"
-  },
-  {
-   "id": 74,
+   "id": 68,
    "title": "Benchtalks #1: Alex Shaw (Terminal-Bench, Harbor): Building the benchmark factory",
    "url": "https://www.youtube.com/watch?v=UCn5gG0haCI",
-   "author": "Alex Shaw, Snorkel AI",
-   "description": "How Terminal-Bench and Harbor were built.",
+   "author": "",
+   "description": "How the Terminal-Bench and Harbor benchmark factory was built.",
    "also": [],
    "paid": false,
    "section": "evaluation-and-benchmarking",
    "subsection": "agent-evaluation",
    "type": "video",
    "youtubeId": "UCn5gG0haCI",
-   "host": "youtube.com"
+   "host": "youtube.com",
+   "icon": "youtube"
   },
   {
-   "id": 75,
+   "id": 69,
    "title": "The Art & Science of Benchmarking Agents",
    "url": "https://www.youtube.com/watch?v=iNkFlCiij0U",
-   "author": "Vincent Chen (Snorkel AI), talk at AI Engineer",
+   "author": "",
    "description": "How to design agent benchmarks.",
    "also": [],
    "paid": false,
@@ -1335,13 +1324,14 @@
    "subsection": "agent-evaluation",
    "type": "video",
    "youtubeId": "iNkFlCiij0U",
-   "host": "youtube.com"
+   "host": "youtube.com",
+   "icon": "youtube"
   },
   {
-   "id": 76,
+   "id": 70,
    "title": "Agentic Evaluations Workshop",
    "url": "https://www.youtube.com/watch?v=UxMZfbWI3LY",
-   "author": "Hugging Face",
+   "author": "",
    "description": "Workshop on evaluating agents.",
    "also": [],
    "paid": false,
@@ -1349,14 +1339,15 @@
    "subsection": "agent-evaluation",
    "type": "video",
    "youtubeId": "UxMZfbWI3LY",
-   "host": "youtube.com"
+   "host": "youtube.com",
+   "icon": "youtube"
   },
   {
-   "id": 77,
+   "id": 71,
    "title": "Humanity's First Exam: Measuring the Reliability Floor of LLMs",
    "url": "https://storage.googleapis.com/deepmind-media/papers/hfe_tech_paper.pdf",
-   "author": "Oran Kelly, Anastasios Kementsietsidis, Chrysovalantis Anastasiou, Alex Yakubovich et al. (Google DeepMind)",
-   "description": "Benchmark of simple prompts that measures consistent success on easy variants, not only pass@1.",
+   "author": "",
+   "description": "Simple prompts that measure consistent success on easy variants, not only pass@1.",
    "also": [
     {
      "label": "leaderboard",
@@ -1369,13 +1360,14 @@
    "subsection": "benchmarks-and-leaderboards",
    "type": "paper",
    "youtubeId": null,
-   "host": "storage.googleapis.com"
+   "host": "storage.googleapis.com",
+   "icon": "paper"
   },
   {
-   "id": 78,
+   "id": 72,
    "title": "Learnings from Auditing Public Evaluations",
    "url": "https://www.primeintellect.ai/blog/auditing-public-evaluations",
-   "author": "Prime Intellect",
+   "author": "",
    "description": "Broken graders, reward hacking and saturated public evals, with open fixes.",
    "also": [],
    "paid": false,
@@ -1383,13 +1375,14 @@
    "subsection": "benchmarks-and-leaderboards",
    "type": "other",
    "youtubeId": null,
-   "host": "primeintellect.ai"
+   "host": "primeintellect.ai",
+   "icon": "article"
   },
   {
-   "id": 79,
+   "id": 73,
    "title": "Intelligence Benchmarking (methodology)",
    "url": "https://artificialanalysis.ai/methodology/intelligence-benchmarking",
-   "author": "Artificial Analysis",
+   "author": "",
    "description": "Methodology behind an independent model leaderboard.",
    "also": [],
    "paid": false,
@@ -1397,13 +1390,14 @@
    "subsection": "benchmarks-and-leaderboards",
    "type": "other",
    "youtubeId": null,
-   "host": "artificialanalysis.ai"
+   "host": "artificialanalysis.ai",
+   "icon": "article"
   },
   {
-   "id": 80,
+   "id": 74,
    "title": "Berkeley Function Calling Leaderboard (BFCL) V4",
    "url": "https://gorilla.cs.berkeley.edu/leaderboard.html",
-   "author": "Shishir Patil et al. (UC Berkeley)",
+   "author": "",
    "description": "Leaderboard and harness for tool and function calling.",
    "also": [
     {
@@ -1417,14 +1411,15 @@
    "subsection": "benchmarks-and-leaderboards",
    "type": "other",
    "youtubeId": null,
-   "host": "gorilla.cs.berkeley.edu"
+   "host": "gorilla.cs.berkeley.edu",
+   "icon": "article"
   },
   {
-   "id": 81,
+   "id": 75,
    "title": "Terminal-Bench 2",
    "url": "https://github.com/harbor-framework/terminal-bench-2",
-   "author": "Harbor / Laude Institute",
-   "description": "Second major version of Terminal-Bench.",
+   "author": "",
+   "description": "Second major version of the Terminal-Bench agent benchmark.",
    "also": [
     {
      "label": "Terminal-Bench 1",
@@ -1437,14 +1432,15 @@
    "subsection": "benchmarks-and-leaderboards",
    "type": "repository",
    "youtubeId": null,
-   "host": "github.com"
+   "host": "github.com",
+   "icon": "repository"
   },
   {
-   "id": 82,
+   "id": 76,
    "title": "The Ultra-Scale Playbook: Training LLMs on GPU Clusters",
    "url": "https://huggingface.co/spaces/nanotron/ultrascale-playbook",
-   "author": "Nouamane Tazi, Ferdinand Mom, Haojun Zhao, Phuc Nguyen et al. (Hugging Face)",
-   "description": "Guide built on 4,000+ scaling experiments covering data, tensor, pipeline, context and expert parallelism, ZeRO and kernels.",
+   "author": "",
+   "description": "Guide from 4,000+ scaling experiments: data, tensor, pipeline, context and expert parallelism, ZeRO, kernels.",
    "also": [
     {
      "label": "walkthrough",
@@ -1477,27 +1473,29 @@
    "subsection": "distributed-training",
    "type": "other",
    "youtubeId": null,
-   "host": "huggingface.co"
+   "host": "huggingface.co",
+   "icon": "article"
   },
   {
-   "id": 83,
+   "id": 77,
    "title": "Distributed LLM Training Explained: Data, Tensor and Pipeline Parallelism",
    "url": "https://www.youtube.com/watch?v=dHAEc9dmsF4",
-   "author": "Codemia",
-   "description": "Walks through training a 70B model on 512 GPUs, including ZeRO, FSDP and what goes wrong on long runs.",
+   "author": "",
+   "description": "Training a 70B model on 512 GPUs: ZeRO, FSDP and what fails on long runs.",
    "also": [],
    "paid": false,
    "section": "distributed-training-and-systems",
    "subsection": "distributed-training",
    "type": "video",
    "youtubeId": "dHAEc9dmsF4",
-   "host": "youtube.com"
+   "host": "youtube.com",
+   "icon": "youtube"
   },
   {
-   "id": 84,
+   "id": 78,
    "title": "Give Me 1 Hour, I'll Make LLM Training Engines Click Forever",
    "url": "https://www.youtube.com/watch?v=lrEL8y8oy7c",
-   "author": "Zachary Huang",
+   "author": "",
    "description": "How large-scale training stacks are put together.",
    "also": [],
    "paid": false,
@@ -1505,27 +1503,29 @@
    "subsection": "distributed-training",
    "type": "video",
    "youtubeId": "lrEL8y8oy7c",
-   "host": "youtube.com"
+   "host": "youtube.com",
+   "icon": "youtube"
   },
   {
-   "id": 85,
+   "id": 79,
    "title": "Efficient Large-Scale Language Model Training on GPU Clusters Using Megatron-LM",
    "url": "https://www.youtube.com/watch?v=gHaNUcS1_O4",
-   "author": "Jared Casper, talk at @Scale",
-   "description": "Author talk on the Megatron-LM cluster-training paper.",
+   "author": "",
+   "description": "Talk on the Megatron-LM paper for training on GPU clusters.",
    "also": [],
    "paid": false,
    "section": "distributed-training-and-systems",
    "subsection": "distributed-training",
    "type": "video",
    "youtubeId": "gHaNUcS1_O4",
-   "host": "youtube.com"
+   "host": "youtube.com",
+   "icon": "youtube"
   },
   {
-   "id": 86,
+   "id": 80,
    "title": "Efficient Large-Scale Language Model Training on GPU Clusters Using Megatron-LM",
    "url": "https://arxiv.org/abs/2104.04473",
-   "author": "Deepak Narayanan, Mohammad Shoeybi, Jared Casper et al.",
+   "author": "",
    "description": "The standard paper on data, tensor and pipeline parallelism for LLM pretraining.",
    "also": [],
    "paid": false,
@@ -1533,13 +1533,14 @@
    "subsection": "distributed-training",
    "type": "paper",
    "youtubeId": null,
-   "host": "arxiv.org"
+   "host": "arxiv.org",
+   "icon": "paper"
   },
   {
-   "id": 87,
+   "id": 81,
    "title": "Megatron-LM: Training Multi-Billion Parameter Language Models Using Model Parallelism",
    "url": "https://arxiv.org/abs/1909.08053",
-   "author": "Mohammad Shoeybi, Mostofa Patwary, Raul Puri, Patrick LeGresley, Jared Casper and Bryan Catanzaro (NVIDIA)",
+   "author": "",
    "description": "The 2019 paper that introduced Megatron-style intra-layer model parallelism.",
    "also": [],
    "paid": false,
@@ -1547,55 +1548,59 @@
    "subsection": "distributed-training",
    "type": "paper",
    "youtubeId": null,
-   "host": "arxiv.org"
+   "host": "arxiv.org",
+   "icon": "paper"
   },
   {
-   "id": 88,
+   "id": 82,
    "title": "PipeDream: Fast and Efficient Pipeline Parallel DNN Training",
    "url": "https://arxiv.org/abs/1806.03377",
-   "author": "Aaron Harlap, Deepak Narayanan, Amar Phanishayee, Vivek Seshadri, Nikhil Devanur, Greg Ganger and Phil Gibbons",
-   "description": "Pipeline-parallel training paper, including the 1F1B schedule later used in large LLM training.",
+   "author": "",
+   "description": "Pipeline-parallel training paper with the 1F1B schedule later used for large LLMs.",
    "also": [],
    "paid": false,
    "section": "distributed-training-and-systems",
    "subsection": "distributed-training",
    "type": "paper",
    "youtubeId": null,
-   "host": "arxiv.org"
+   "host": "arxiv.org",
+   "icon": "paper"
   },
   {
-   "id": 89,
+   "id": 83,
    "title": "Sequence Parallelism: Long Sequence Training from System Perspective",
    "url": "https://aclanthology.org/2023.acl-long.134/",
-   "author": "Shenggui Li, Fuzhao Xue, Chaitanya Baranwal, Yongbin Li and Yang You",
-   "description": "ACL 2023 paper on sequence (ring) parallelism for long-context training.",
+   "author": "",
+   "description": "Sequence (ring) parallelism for long-context training.",
    "also": [],
    "paid": false,
    "section": "distributed-training-and-systems",
    "subsection": "distributed-training",
    "type": "paper",
    "youtubeId": null,
-   "host": "aclanthology.org"
+   "host": "aclanthology.org",
+   "icon": "paper"
   },
   {
-   "id": 90,
+   "id": 84,
    "title": "Efficiently Scale LLM Training Across a Large GPU Cluster with Alpa and Ray",
    "url": "https://developer.nvidia.com/blog/efficiently-scale-llm-training-across-a-large-gpu-cluster-with-alpa-and-ray/",
-   "author": "Jiao Dong (Anyscale), Hao Zheng and Lianmin Zheng (UC Berkeley) and Phi Nguyen",
-   "description": "How Alpa searches for a parallelism plan and Ray runs it across a cluster. Published on the NVIDIA Technical Blog.",
+   "author": "",
+   "description": "How Alpa plans parallelism and Ray runs it across a GPU cluster.",
    "also": [],
    "paid": false,
    "section": "distributed-training-and-systems",
    "subsection": "distributed-training",
    "type": "other",
    "youtubeId": null,
-   "host": "developer.nvidia.com"
+   "host": "developer.nvidia.com",
+   "icon": "article"
   },
   {
-   "id": 91,
+   "id": 85,
    "title": "How Do You Train One Model on 16,000 GPUs?",
    "url": "https://wrightfunctions.com/articles/training-on-16000-gpus/",
-   "author": "Konrad Wright",
+   "author": "",
    "description": "Practitioner account of large-scale training failures and coordination.",
    "also": [],
    "paid": false,
@@ -1603,27 +1608,29 @@
    "subsection": "distributed-training",
    "type": "other",
    "youtubeId": null,
-   "host": "wrightfunctions.com"
+   "host": "wrightfunctions.com",
+   "icon": "article"
   },
   {
-   "id": 92,
+   "id": 86,
    "title": "Training Foundation Models on a Full-Stack AMD Platform: Compute, Networking, and System Design",
    "url": "https://arxiv.org/abs/2511.17127",
-   "author": "Quentin Anthony, Yury Tokpanov, Skyler Szot et al. (Zyphra, IBM, AMD)",
-   "description": "Case study of large MoE pretraining on AMD MI300X, covering collectives, sizing and operations.",
+   "author": "",
+   "description": "Case study of large MoE pretraining on MI300X GPUs: collectives, sizing and operations.",
    "also": [],
    "paid": false,
    "section": "distributed-training-and-systems",
    "subsection": "distributed-training",
    "type": "paper",
    "youtubeId": null,
-   "host": "arxiv.org"
+   "host": "arxiv.org",
+   "icon": "paper"
   },
   {
-   "id": 93,
+   "id": 87,
    "title": "The Engineering Behind Training a 2 Trillion Parameter LLM",
    "url": "https://www.youtube.com/watch?v=yn4GGAtZ7QE",
-   "author": "PY",
+   "author": "",
    "description": "The engineering of very large-scale LLM training.",
    "also": [],
    "paid": false,
@@ -1631,42 +1638,45 @@
    "subsection": "distributed-training",
    "type": "video",
    "youtubeId": "yn4GGAtZ7QE",
-   "host": "youtube.com"
+   "host": "youtube.com",
+   "icon": "youtube"
   },
   {
-   "id": 94,
+   "id": 88,
    "title": "DeepSpeed: All the tricks to scale to gigantic models",
    "url": "https://www.youtube.com/watch?v=pDGI668pNg0",
-   "author": "Mark Saroufim",
-   "description": "DeepSpeed's methods for scaling training, including ZeRO and related techniques.",
+   "author": "",
+   "description": "DeepSpeed's methods for scaling training, including ZeRO.",
    "also": [],
    "paid": false,
    "section": "distributed-training-and-systems",
    "subsection": "distributed-training",
    "type": "video",
    "youtubeId": "pDGI668pNg0",
-   "host": "youtube.com"
+   "host": "youtube.com",
+   "icon": "youtube"
   },
   {
-   "id": 95,
+   "id": 89,
    "title": "Mixture of Experts Explained",
    "url": "https://huggingface.co/blog/moe",
-   "author": "Omar Sanseviero, Lewis Tunstall, Philipp Schmid, Sourab Mangrulkar et al. (Hugging Face)",
-   "description": "Sparse expert routing, load balancing and Switch Transformers. Read before the handbook below.",
+   "author": "",
+   "description": "Sparse expert routing, load balancing and Switch Transformers; read before the handbook below.",
    "also": [],
    "paid": false,
    "section": "distributed-training-and-systems",
    "subsection": "mixture-of-experts",
    "type": "other",
    "youtubeId": null,
-   "host": "huggingface.co"
+   "host": "huggingface.co",
+   "icon": "article"
   },
   {
-   "id": 96,
+   "id": 90,
    "title": "The Ultimate MoE Training Handbook",
    "url": "https://huggingface.co/spaces/huggingface/moe-blogpost",
-   "author": "Nouamane Tazi, Leandro von Werra and Thomas Wolf (Hugging Face)",
-   "description": "Practical guide to training MoE models with Megatron-LM: routing, expert parallelism and communication.",
+   "author": "",
+   "description": "Training MoE models with Megatron-LM: routing, expert parallelism and communication.",
    "also": [
     {
      "label": "section 3.2, who selects",
@@ -1679,111 +1689,104 @@
    "subsection": "mixture-of-experts",
    "type": "other",
    "youtubeId": null,
-   "host": "huggingface.co"
+   "host": "huggingface.co",
+   "icon": "article"
   },
   {
-   "id": 97,
+   "id": 91,
    "title": "How To Scale Your Model",
    "url": "https://jax-ml.github.io/scaling-book/",
-   "author": "Jacob Austin, Sholto Douglas, Roy Frostig, Anselm Levskaya et al. (Google DeepMind)",
-   "description": "Systems book on LLM training and inference: accelerators, roofline analysis, communication and parallelism.",
+   "author": "",
+   "description": "Systems book on LLM training and inference: accelerators, rooflines, communication and parallelism.",
    "also": [],
    "paid": false,
    "section": "distributed-training-and-systems",
    "subsection": "gpus-and-hardware",
    "type": "book",
    "youtubeId": null,
-   "host": "jax-ml.github.io"
+   "host": "jax-ml.github.io",
+   "icon": "book"
   },
   {
-   "id": 98,
+   "id": 92,
    "title": "How to Think About GPUs",
    "url": "https://jax-ml.github.io/scaling-book/gpus/",
-   "author": "Jacob Austin, Swapnil Patil, Adam Paszke et al. (Google DeepMind)",
-   "description": "The GPU chapter of How To Scale Your Model: architecture, networking and collectives.",
+   "author": "",
+   "description": "The GPU chapter: architecture, networking and collectives.",
    "also": [],
    "paid": false,
    "section": "distributed-training-and-systems",
    "subsection": "gpus-and-hardware",
    "type": "book",
    "youtubeId": null,
-   "host": "jax-ml.github.io"
+   "host": "jax-ml.github.io",
+   "icon": "book"
   },
   {
-   "id": 99,
+   "id": 93,
    "title": "Give Me 42 Minutes, I'll Make LLM Post-Training Click Forever",
    "url": "https://www.youtube.com/watch?v=5l3l9aEwHlo",
-   "author": "Zachary Huang",
-   "description": "SFT and chat templates, RLHF with PPO and DPO, RLVR and GRPO, distillation and tool use.",
+   "author": "",
+   "description": "SFT, chat templates, RLHF, DPO, RLVR, GRPO, distillation and tool use in one overview.",
    "also": [],
    "paid": false,
    "section": "post-training-sft-rlhf-rl",
    "subsection": "overviews-and-talks",
    "type": "video",
    "youtubeId": "5l3l9aEwHlo",
-   "host": "youtube.com"
+   "host": "youtube.com",
+   "icon": "youtube"
   },
   {
-   "id": 100,
+   "id": 94,
    "title": "Introduction to LLM Post Training",
    "url": "https://www.youtube.com/watch?v=1pmyTnGOevU",
-   "author": "Maxime Labonne",
-   "description": "Compact post-training survey.",
+   "author": "",
+   "description": "Compact survey of LLM post-training.",
    "also": [],
    "paid": false,
    "section": "post-training-sft-rlhf-rl",
    "subsection": "overviews-and-talks",
    "type": "video",
    "youtubeId": "1pmyTnGOevU",
-   "host": "youtube.com"
+   "host": "youtube.com",
+   "icon": "youtube"
   },
   {
-   "id": 101,
+   "id": 95,
    "title": "Today's Most Impactful Post-Training Research Directions",
    "url": "https://www.youtube.com/watch?v=Ud4sQz-5TOk",
-   "author": "Nathan Lambert, talk at Cornell University",
-   "description": "Open problems in post-training, from character training to agentic RL and open RL environments.",
+   "author": "",
+   "description": "Open problems in post-training, from character training to agentic RL environments.",
    "also": [],
    "paid": false,
    "section": "post-training-sft-rlhf-rl",
    "subsection": "overviews-and-talks",
    "type": "video",
    "youtubeId": "Ud4sQz-5TOk",
-   "host": "youtube.com"
+   "host": "youtube.com",
+   "icon": "youtube"
   },
   {
-   "id": 102,
-   "title": "Stanford CS336, Lecture 15: Mid/Post-Training",
-   "url": "https://www.youtube.com/watch?v=2oH6PWPrYFo",
-   "author": "Tatsunori Hashimoto (Stanford)",
-   "description": "Mid-training, SFT and RLHF.",
-   "also": [],
-   "paid": false,
-   "section": "post-training-sft-rlhf-rl",
-   "subsection": "overviews-and-talks",
-   "type": "video",
-   "youtubeId": "2oH6PWPrYFo",
-   "host": "youtube.com"
-  },
-  {
-   "id": 103,
+   "id": 96,
    "title": "Post-Training Is Where Models Are Made Now",
    "url": "https://www.the-information-bottleneck.com/p/post-training-is-where-models-are-a6d484e3",
-   "author": "Ravid Shwartz Ziv, podcast with Maxime Labonne",
-   "description": "Conversation on SFT, RL and distillation, and why post-training now shapes most of a model's useful behavior.",
+   "author": "",
+   "description": "Why post-training now shapes most of a model's useful behavior.",
    "also": [],
    "paid": false,
    "section": "post-training-sft-rlhf-rl",
    "subsection": "overviews-and-talks",
    "type": "other",
    "youtubeId": null,
-   "host": "the-information-bottleneck.com"
+   "host": "the-information-bottleneck.com",
+   "icon": "article"
   },
   {
-   "id": 104,
+   "id": 97,
    "title": "LLM Post-Training: A Deep Dive into Reasoning Large Language Models",
    "url": "https://arxiv.org/abs/2502.21321",
-   "author": "Komal Kumar, Tajamul Ashraf, Omkar Thawakar, Rao Muhammad Anwer et al.",
+   "author": "",
    "description": "Survey of post-training methods for reasoning models.",
    "also": [],
    "paid": false,
@@ -1791,27 +1794,29 @@
    "subsection": "overviews-and-talks",
    "type": "paper",
    "youtubeId": null,
-   "host": "arxiv.org"
+   "host": "arxiv.org",
+   "icon": "paper"
   },
   {
-   "id": 105,
+   "id": 98,
    "title": "Reinforcement Learning, Kernels, Reasoning, Quantization & Agents (Full Workshop)",
    "url": "https://www.youtube.com/watch?v=OkEGJ5G3foU",
-   "author": "Daniel Han, workshop at AI Engineer",
-   "description": "RL for LLMs including reward design, plus kernels and very low-bit quantization of models such as DeepSeek-R1.",
+   "author": "",
+   "description": "RL and reward design for LLMs, plus kernels and very low-bit quantization.",
    "also": [],
    "paid": false,
    "section": "post-training-sft-rlhf-rl",
    "subsection": "overviews-and-talks",
    "type": "video",
    "youtubeId": "OkEGJ5G3foU",
-   "host": "youtube.com"
+   "host": "youtube.com",
+   "icon": "youtube"
   },
   {
-   "id": 106,
+   "id": 99,
    "title": "Reinforcement Learning with Human Feedback (RLHF), Clearly Explained!!!",
    "url": "https://www.youtube.com/watch?v=qPN_XZcJf_s",
-   "author": "Josh Starmer (StatQuest)",
+   "author": "",
    "description": "First-principles explainer of RLHF.",
    "also": [],
    "paid": false,
@@ -1819,13 +1824,14 @@
    "subsection": "rlhf-and-preference-learning",
    "type": "video",
    "youtubeId": "qPN_XZcJf_s",
-   "host": "youtube.com"
+   "host": "youtube.com",
+   "icon": "youtube"
   },
   {
-   "id": 107,
+   "id": 100,
    "title": "Reinforcement Learning: Mathematics and algorithms from MDPs to RLHF, InstructGPT, and DeepSeek-R1, with Python",
    "url": "https://zenodo.org/records/23996511",
-   "author": "Dipesh Gautam",
+   "author": "",
    "description": "Free open textbook from MDPs to RLHF and reasoning-model RL.",
    "also": [
     {
@@ -1839,56 +1845,45 @@
    "subsection": "rlhf-and-preference-learning",
    "type": "other",
    "youtubeId": null,
-   "host": "zenodo.org"
+   "host": "zenodo.org",
+   "icon": "article"
   },
   {
-   "id": 108,
+   "id": 101,
    "title": "Give Me 12 Minutes, and DPO Will Click Forever",
    "url": "https://www.youtube.com/watch?v=y2aBgSgbsIk",
-   "author": "Zachary Huang",
-   "description": "Direct Preference Optimization.",
+   "author": "",
+   "description": "Short explainer of Direct Preference Optimization.",
    "also": [],
    "paid": false,
    "section": "post-training-sft-rlhf-rl",
    "subsection": "rlhf-and-preference-learning",
    "type": "video",
    "youtubeId": "y2aBgSgbsIk",
-   "host": "youtube.com"
+   "host": "youtube.com",
+   "icon": "youtube"
   },
   {
-   "id": 109,
+   "id": 102,
    "title": "DeepSeek's GRPO (Group Relative Policy Optimization)",
    "url": "https://www.youtube.com/watch?v=xT4jxQUl0X8",
-   "author": "Julia Turc",
-   "description": "How Group Relative Policy Optimization works, the method behind much recent reasoning-model post-training.",
+   "author": "",
+   "description": "How GRPO works, the method behind much recent reasoning-model post-training.",
    "also": [],
    "paid": false,
    "section": "post-training-sft-rlhf-rl",
    "subsection": "reasoning-rl-and-fine-tuning",
    "type": "video",
    "youtubeId": "xT4jxQUl0X8",
-   "host": "youtube.com"
+   "host": "youtube.com",
+   "icon": "youtube"
   },
   {
-   "id": 110,
-   "title": "Stanford CS25 V5: Large Language Model Reasoning",
-   "url": "https://www.youtube.com/watch?v=ebnX5Ur1hBk",
-   "author": "Denny Zhou (Google DeepMind), on Stanford Online",
-   "description": "Reasoning, decoding-time compute, and when RL with verifiers helps more than prompting or SFT.",
-   "also": [],
-   "paid": false,
-   "section": "post-training-sft-rlhf-rl",
-   "subsection": "reasoning-rl-and-fine-tuning",
-   "type": "video",
-   "youtubeId": "ebnX5Ur1hBk",
-   "host": "youtube.com"
-  },
-  {
-   "id": 111,
+   "id": 103,
    "title": "LoRA Without Regret",
    "url": "https://thinkingmachines.ai/blog/lora/",
-   "author": "John Schulman and Thinking Machines Lab",
-   "description": "Shows carefully configured LoRA can match full fine-tuning on post-training workloads.",
+   "author": "",
+   "description": "Carefully configured LoRA can match full fine-tuning on post-training workloads.",
    "also": [
     {
      "label": "TRL reproduction guide",
@@ -1901,27 +1896,29 @@
    "subsection": "reasoning-rl-and-fine-tuning",
    "type": "other",
    "youtubeId": null,
-   "host": "thinkingmachines.ai"
+   "host": "thinkingmachines.ai",
+   "icon": "article"
   },
   {
-   "id": 112,
+   "id": 104,
    "title": "Mastering LLM Techniques: Inference Optimization",
    "url": "https://developer.nvidia.com/blog/mastering-llm-techniques-inference-optimization/",
-   "author": "Shashank Verma and Neal Vaidya (NVIDIA)",
-   "description": "Prefill and decoding, KV cache, attention optimizations, batching, quantization and speculative decoding.",
+   "author": "",
+   "description": "Prefill and decode, KV cache, attention optimizations, batching, quantization and speculative decoding.",
    "also": [],
    "paid": false,
    "section": "inference-and-serving",
    "subsection": "fundamentals",
    "type": "other",
    "youtubeId": null,
-   "host": "developer.nvidia.com"
+   "host": "developer.nvidia.com",
+   "icon": "article"
   },
   {
-   "id": 113,
+   "id": 105,
    "title": "The Engineering Behind LLM Inference: Inside the GPU",
    "url": "https://www.youtube.com/watch?v=cbEhkd4ZeKs",
-   "author": "PY",
+   "author": "",
    "description": "Why the GPU often waits on memory during token generation.",
    "also": [],
    "paid": false,
@@ -1929,27 +1926,29 @@
    "subsection": "fundamentals",
    "type": "video",
    "youtubeId": "cbEhkd4ZeKs",
-   "host": "youtube.com"
+   "host": "youtube.com",
+   "icon": "youtube"
   },
   {
-   "id": 114,
+   "id": 106,
    "title": "The Engineering Behind LLM Inference: Speculative Decoding and Long Context",
    "url": "https://www.youtube.com/watch?v=jLDyJqAOrmQ",
-   "author": "PY",
-   "description": "Follow-up on speculative decoding and long context.",
+   "author": "",
+   "description": "Speculative decoding and long-context inference.",
    "also": [],
    "paid": false,
    "section": "inference-and-serving",
    "subsection": "fundamentals",
    "type": "video",
    "youtubeId": "jLDyJqAOrmQ",
-   "host": "youtube.com"
+   "host": "youtube.com",
+   "icon": "youtube"
   },
   {
-   "id": 115,
+   "id": 107,
    "title": "Inference Engines explained in 10min..",
    "url": "https://www.youtube.com/watch?v=_xM8scs4_x4",
-   "author": "Caleb Writes Code",
+   "author": "",
    "description": "Short tour of llama.cpp, vLLM, SGLang, TensorRT-LLM and TGI.",
    "also": [],
    "paid": false,
@@ -1957,27 +1956,29 @@
    "subsection": "fundamentals",
    "type": "video",
    "youtubeId": "_xM8scs4_x4",
-   "host": "youtube.com"
+   "host": "youtube.com",
+   "icon": "youtube"
   },
   {
-   "id": 116,
+   "id": 108,
    "title": "Give Me 1 Hour, I'll Make LLM Inference Engines Click Forever",
    "url": "https://www.youtube.com/watch?v=I2QhfZ0aVmk",
-   "author": "Zachary Huang",
-   "description": "How an inference engine runs, from the KV cache and continuous batching to PagedAttention, speculative decoding and parallelism.",
+   "author": "",
+   "description": "Inference engines, from KV cache and continuous batching to PagedAttention and speculative decoding.",
    "also": [],
    "paid": false,
    "section": "inference-and-serving",
    "subsection": "fundamentals",
    "type": "video",
    "youtubeId": "I2QhfZ0aVmk",
-   "host": "youtube.com"
+   "host": "youtube.com",
+   "icon": "youtube"
   },
   {
-   "id": 117,
+   "id": 109,
    "title": "LLM Inference Handbook",
    "url": "https://handbook.modular.com/",
-   "author": "Modular",
+   "author": "",
    "description": "Handbook on the main ideas in LLM inference and serving.",
    "also": [],
    "paid": false,
@@ -1985,13 +1986,14 @@
    "subsection": "fundamentals",
    "type": "other",
    "youtubeId": null,
-   "host": "handbook.modular.com"
+   "host": "handbook.modular.com",
+   "icon": "article"
   },
   {
-   "id": 118,
+   "id": 110,
    "title": "An Open Field Guide to Inference Engineering",
    "url": "https://docs.modelplane.ai/guides/inference-guide/",
-   "author": "Modelplane",
+   "author": "",
    "description": "Practical guide to designing and operating LLM inference systems.",
    "also": [],
    "paid": false,
@@ -1999,14 +2001,15 @@
    "subsection": "fundamentals",
    "type": "documentation",
    "youtubeId": null,
-   "host": "docs.modelplane.ai"
+   "host": "docs.modelplane.ai",
+   "icon": "documentation"
   },
   {
-   "id": 119,
+   "id": 111,
    "title": "LLM Inference Benchmarking: Fundamental Concepts",
    "url": "https://developer.nvidia.com/blog/llm-benchmarking-fundamental-concepts/",
-   "author": "Vinh Nguyen, Wenwen Gao, Emily Apsey, Ganesh Kudleppanavar, Neelay Shah and Elias Bermudez (NVIDIA)",
-   "description": "First post in a three-part series on latency and throughput metrics for LLM inference.",
+   "author": "",
+   "description": "First of three posts on latency and throughput metrics for LLM inference.",
    "also": [
     {
      "label": "GenAI-Perf and NIM",
@@ -2024,13 +2027,14 @@
    "subsection": "fundamentals",
    "type": "other",
    "youtubeId": null,
-   "host": "developer.nvidia.com"
+   "host": "developer.nvidia.com",
+   "icon": "article"
   },
   {
-   "id": 120,
+   "id": 112,
    "title": "The KV Cache: Memory Usage in Transformers",
    "url": "https://www.youtube.com/watch?v=80bIUggRJf4",
-   "author": "Efficient NLP",
+   "author": "",
    "description": "How the KV cache uses memory in transformers.",
    "also": [],
    "paid": false,
@@ -2038,13 +2042,14 @@
    "subsection": "fundamentals",
    "type": "video",
    "youtubeId": "80bIUggRJf4",
-   "host": "youtube.com"
+   "host": "youtube.com",
+   "icon": "youtube"
   },
   {
-   "id": 121,
+   "id": 113,
    "title": "Mastering LLM Inference Optimization From Theory to Cost Effective Deployment",
    "url": "https://www.youtube.com/watch?v=9tvJ_GYJA-o",
-   "author": "Mark Moyou, talk at AI Engineer",
+   "author": "",
    "description": "Inference optimization from theory through cost-aware deployment.",
    "also": [],
    "paid": false,
@@ -2052,27 +2057,29 @@
    "subsection": "fundamentals",
    "type": "video",
    "youtubeId": "9tvJ_GYJA-o",
-   "host": "youtube.com"
+   "host": "youtube.com",
+   "icon": "youtube"
   },
   {
-   "id": 122,
+   "id": 114,
    "title": "Optimizing LLM Training and Inference Performance on GPUs (Workshop)",
    "url": "https://www.youtube.com/watch?v=uV_aY2JDyc0",
-   "author": "Faradawn Yang, at the Optimized AI Conference",
-   "description": "Workshop on GPU performance for both training and inference.",
+   "author": "",
+   "description": "Workshop on GPU performance for training and inference.",
    "also": [],
    "paid": false,
    "section": "inference-and-serving",
    "subsection": "fundamentals",
    "type": "video",
    "youtubeId": "uV_aY2JDyc0",
-   "host": "youtube.com"
+   "host": "youtube.com",
+   "icon": "youtube"
   },
   {
-   "id": 123,
+   "id": 115,
    "title": "vLLM documentation",
    "url": "https://docs.vllm.ai/en/latest/",
-   "author": "vLLM project",
+   "author": "",
    "description": "Official documentation for the vLLM serving engine.",
    "also": [
     {
@@ -2091,13 +2098,14 @@
    "subsection": "vllm-and-serving-systems",
    "type": "documentation",
    "youtubeId": null,
-   "host": "docs.vllm.ai"
+   "host": "docs.vllm.ai",
+   "icon": "documentation"
   },
   {
-   "id": 124,
+   "id": 116,
    "title": "Inside vLLM: Anatomy of a High-Throughput LLM Inference System",
    "url": "https://www.aleksagordic.com/blog/vllm",
-   "author": "Aleksa Gordić",
+   "author": "",
    "description": "How vLLM is built, from scheduling and PagedAttention to the serving path.",
    "also": [],
    "paid": false,
@@ -2105,13 +2113,14 @@
    "subsection": "vllm-and-serving-systems",
    "type": "other",
    "youtubeId": null,
-   "host": "aleksagordic.com"
+   "host": "aleksagordic.com",
+   "icon": "article"
   },
   {
-   "id": 125,
+   "id": 117,
    "title": "Continuous batching from first principles",
    "url": "https://huggingface.co/blog/continuous_batching",
-   "author": "Rémi Ouazan Reboul and Luc Georges (Hugging Face)",
+   "author": "",
    "description": "Derives continuous batching from attention and the KV cache.",
    "also": [],
    "paid": false,
@@ -2119,41 +2128,44 @@
    "subsection": "vllm-and-serving-systems",
    "type": "other",
    "youtubeId": null,
-   "host": "huggingface.co"
+   "host": "huggingface.co",
+   "icon": "article"
   },
   {
-   "id": 126,
+   "id": 118,
    "title": "vLLM Deep Dive: How PagedAttention, Continuous Batching and the V1 Engine Serve LLMs in Production",
    "url": "https://blog.shubhamtatvamasi.com/vllm-deep-dive-how-pagedattention-continuous-batching-and-the-v1-engine-serve-llms-in-production",
-   "author": "Shubham Tatvamasi",
-   "description": "Production-oriented look at PagedAttention, continuous batching and the V1 engine.",
+   "author": "",
+   "description": "Production look at PagedAttention, continuous batching and the vLLM V1 engine.",
    "also": [],
    "paid": false,
    "section": "inference-and-serving",
    "subsection": "vllm-and-serving-systems",
    "type": "other",
    "youtubeId": null,
-   "host": "blog.shubhamtatvamasi.com"
+   "host": "blog.shubhamtatvamasi.com",
+   "icon": "article"
   },
   {
-   "id": 127,
+   "id": 119,
    "title": "How NVIDIA Dynamo Speeds Up LLM Inference with Disaggregated Serving",
    "url": "https://www.youtube.com/watch?v=7_h-024X7l8",
-   "author": "Nathan Sudhakar",
-   "description": "Disaggregated prefill and decode with NVIDIA Dynamo.",
+   "author": "",
+   "description": "Disaggregated prefill and decode serving with Dynamo.",
    "also": [],
    "paid": false,
    "section": "inference-and-serving",
    "subsection": "vllm-and-serving-systems",
    "type": "video",
    "youtubeId": "7_h-024X7l8",
-   "host": "youtube.com"
+   "host": "youtube.com",
+   "icon": "youtube"
   },
   {
-   "id": 128,
+   "id": 120,
    "title": "How to Reduce KV Cache Bottlenecks with NVIDIA Dynamo",
    "url": "https://developer.nvidia.com/blog/how-to-reduce-kv-cache-bottlenecks-with-nvidia-dynamo",
-   "author": "NVIDIA Technical Blog",
+   "author": "",
    "description": "KV-cache bottlenecks and how Dynamo addresses them.",
    "also": [],
    "paid": false,
@@ -2161,27 +2173,29 @@
    "subsection": "vllm-and-serving-systems",
    "type": "other",
    "youtubeId": null,
-   "host": "developer.nvidia.com"
+   "host": "developer.nvidia.com",
+   "icon": "article"
   },
   {
-   "id": 129,
+   "id": 121,
    "title": "Scaling Large MoE Models with Wide Expert Parallelism on NVL72 Rack Scale Systems",
    "url": "https://developer.nvidia.com/blog/scaling-large-moe-models-with-wide-expert-parallelism-on-nvl72-rack-scale-systems/",
-   "author": "Eduardo Alvarez, Chen Xiaoming, Jun Yang, Kaiyu Xie and Dongxu Yang (NVIDIA)",
-   "description": "How wide expert parallelism is used to serve and scale large MoE models on NVL72 racks.",
+   "author": "",
+   "description": "Wide expert parallelism for serving and scaling large MoE models on NVL72 racks.",
    "also": [],
    "paid": false,
    "section": "inference-and-serving",
    "subsection": "vllm-and-serving-systems",
    "type": "other",
    "youtubeId": null,
-   "host": "developer.nvidia.com"
+   "host": "developer.nvidia.com",
+   "icon": "article"
   },
   {
-   "id": 130,
+   "id": 122,
    "title": "Disaggregated Inference at Scale with PyTorch & vLLM",
    "url": "https://pytorch.org/blog/disaggregated-inference-at-scale-with-pytorch-vllm/",
-   "author": "Hongyi Jia, Jinghui Zhang, Lu Fang, Stephen Chen et al. (PyTorch)",
+   "author": "",
    "description": "Disaggregated prefill and decode serving with PyTorch and vLLM.",
    "also": [],
    "paid": false,
@@ -2189,112 +2203,120 @@
    "subsection": "vllm-and-serving-systems",
    "type": "other",
    "youtubeId": null,
-   "host": "pytorch.org"
+   "host": "pytorch.org",
+   "icon": "article"
   },
   {
-   "id": 131,
+   "id": 123,
    "title": "Interactive Tutorials on AI: Flow Matching, Diffusion, and Speculative Decoding",
    "url": "https://www.fast.ai/posts/2026-11-30-tutorials/",
-   "author": "Tommy C, Erik Gaasedelen and Rachel Thomas (Answer.AI), with a tutorial by Lisa Dlima",
-   "description": "Interactive tutorials; the speculative decoding material is the relevant part here.",
+   "author": "",
+   "description": "Interactive tutorials; the speculative decoding material is the relevant part.",
    "also": [],
    "paid": false,
    "section": "inference-and-serving",
    "subsection": "vllm-and-serving-systems",
    "type": "other",
    "youtubeId": null,
-   "host": "fast.ai"
+   "host": "fast.ai",
+   "icon": "article"
   },
   {
-   "id": 132,
+   "id": 124,
    "title": "Compact Language Models via Pruning and Knowledge Distillation",
    "url": "https://arxiv.org/abs/2407.14679",
-   "author": "Saurav Muralidharan, Sharath Turuvekere Sreenivas, Raviraj Joshi et al.",
-   "description": "Pruning followed by distillation, deriving 8B and 4B Minitron models from Nemotron-4 15B with far fewer tokens.",
+   "author": "",
+   "description": "Pruning then distillation to derive small Minitron models with far fewer tokens.",
    "also": [],
    "paid": false,
    "section": "compression-quantization-and-distillation",
    "subsection": "pruning-and-compression",
    "type": "paper",
    "youtubeId": null,
-   "host": "arxiv.org"
+   "host": "arxiv.org",
+   "icon": "paper"
   },
   {
-   "id": 133,
+   "id": 125,
    "title": "LLM Model Pruning and Knowledge Distillation with NVIDIA NeMo Framework",
    "url": "https://developer.nvidia.com/blog/llm-model-pruning-and-knowledge-distillation-with-nvidia-nemo-framework/",
-   "author": "Gomathy Venkata Krishnan, Vinh Nguyen, Shashank Verma and Asha Anoosheh (NVIDIA)",
-   "description": "Worked tutorial that prunes a Llama 3.1 8B teacher to 4B and distills it.",
+   "author": "",
+   "description": "Worked tutorial that prunes an 8B teacher to 4B and distills it.",
    "also": [],
    "paid": false,
    "section": "compression-quantization-and-distillation",
    "subsection": "pruning-and-compression",
    "type": "other",
    "youtubeId": null,
-   "host": "developer.nvidia.com"
+   "host": "developer.nvidia.com",
+   "icon": "article"
   },
   {
-   "id": 134,
+   "id": 126,
    "title": "Choose Your Model Size: Any Compression of Large Language Models Without Re-Computation",
    "url": "https://arxiv.org/abs/2502.01717",
-   "author": "Martin Genzel, Patrick Putzky, Pengfei Zhao et al. (TMLR)",
-   "description": "ACIP: prune once, then cut a model to any size without re-running compression.",
+   "author": "",
+   "description": "Prune once, then cut a model to any size without re-running compression.",
    "also": [],
    "paid": false,
    "section": "compression-quantization-and-distillation",
    "subsection": "pruning-and-compression",
    "type": "paper",
    "youtubeId": null,
-   "host": "arxiv.org"
+   "host": "arxiv.org",
+   "icon": "paper"
   },
   {
-   "id": 135,
+   "id": 127,
    "title": "Float8@2bits: Entropy Coding Enables Data-Free Model Compression",
    "url": "https://arxiv.org/abs/2601.22787",
-   "author": "Patrick Putzky, Martin Genzel, Mattes Mollenhauer, Sebastian Schulze et al.",
-   "description": "Data-free compression using Float8 and entropy coding.",
+   "author": "",
+   "description": "Data-free model compression using Float8 and entropy coding.",
    "also": [],
    "paid": false,
    "section": "compression-quantization-and-distillation",
    "subsection": "pruning-and-compression",
    "type": "paper",
    "youtubeId": null,
-   "host": "arxiv.org"
+   "host": "arxiv.org",
+   "icon": "paper"
   },
   {
-   "id": 136,
+   "id": 128,
    "title": "WMT26 Shared Task: Model Compression",
    "url": "https://www2.statmt.org/wmt26/model-compression.html",
-   "author": "WMT26 (EMNLP 2026)",
-   "description": "Shared task on compressing models for machine translation, a current public compression evaluation setting.",
+   "author": "",
+   "description": "Shared task on compressing machine translation models, a current public compression evaluation.",
    "also": [],
    "paid": false,
    "section": "compression-quantization-and-distillation",
    "subsection": "pruning-and-compression",
    "type": "other",
    "youtubeId": null,
-   "host": "www2.statmt.org"
+   "host": "www2.statmt.org",
+   "icon": "article"
   },
   {
-   "id": 137,
+   "id": 129,
    "title": "How LLMs survive in low precision: Quantization Fundamentals",
    "url": "https://www.youtube.com/watch?v=qoQJq5UwV1c",
-   "author": "Julia Turc",
-   "description": "Integer and floating-point formats, PTQ versus QAT, scale, zero point and clipping.",
+   "author": "",
+   "description": "Integer and float formats, PTQ versus QAT, scale, zero point and clipping.",
    "also": [],
    "paid": false,
    "section": "compression-quantization-and-distillation",
    "subsection": "quantization",
    "type": "video",
    "youtubeId": "qoQJq5UwV1c",
-   "host": "youtube.com"
+   "host": "youtube.com",
+   "icon": "youtube"
   },
   {
-   "id": 138,
+   "id": 130,
    "title": "Model Quantization: Concepts, Methods, and Why It Matters",
    "url": "https://developer.nvidia.com/blog/model-quantization-concepts-methods-and-why-it-matters/",
-   "author": "Ruixiang Wang and Luca Spindler (NVIDIA)",
-   "description": "First post in a quantization series covering formats, PTQ versus QAT, and why quantization works.",
+   "author": "",
+   "description": "Quantization formats, PTQ versus QAT, and why quantization works.",
    "also": [
     {
      "label": "Post-Training Quantization Using NVIDIA Model Optimizer",
@@ -2307,27 +2329,29 @@
    "subsection": "quantization",
    "type": "other",
    "youtubeId": null,
-   "host": "developer.nvidia.com"
+   "host": "developer.nvidia.com",
+   "icon": "article"
   },
   {
-   "id": 139,
+   "id": 131,
    "title": "Optimizing LLMs for Performance and Accuracy with Post-Training Quantization",
    "url": "https://developer.nvidia.com/blog/optimizing-llms-for-performance-and-accuracy-with-post-training-quantization/",
-   "author": "Eduardo Alvarez, Huizi Mao, Wei-Ming Chen and Omri Almog (NVIDIA)",
-   "description": "Post-training quantization for inference performance with limited accuracy loss.",
+   "author": "",
+   "description": "Post-training quantization for faster inference with limited accuracy loss.",
    "also": [],
    "paid": false,
    "section": "compression-quantization-and-distillation",
    "subsection": "quantization",
    "type": "other",
    "youtubeId": null,
-   "host": "developer.nvidia.com"
+   "host": "developer.nvidia.com",
+   "icon": "article"
   },
   {
-   "id": 140,
+   "id": 132,
    "title": "NVFP4 Trains with Precision of 16-Bit and Speed and Efficiency of 4-Bit",
    "url": "https://developer.nvidia.com/blog/nvfp4-trains-with-precision-of-16-bit-and-speed-and-efficiency-of-4-bit",
-   "author": "NVIDIA Technical Blog",
+   "author": "",
    "description": "Native 4-bit training with NVFP4.",
    "also": [],
    "paid": false,
@@ -2335,14 +2359,15 @@
    "subsection": "quantization",
    "type": "other",
    "youtubeId": null,
-   "host": "developer.nvidia.com"
+   "host": "developer.nvidia.com",
+   "icon": "article"
   },
   {
-   "id": 141,
+   "id": 133,
    "title": "Introducing NVFP4 for Efficient and Accurate Low-Precision Inference",
    "url": "https://developer.nvidia.com/blog/introducing-nvfp4-for-efficient-and-accurate-low-precision-inference/",
-   "author": "Eduardo Alvarez, Omri Almog, Eric Chung, Simon Layton, Dusan Stosic, Ronny Krashinsky and Kyle Aubrey (NVIDIA)",
-   "description": "NVFP4 for inference.",
+   "author": "",
+   "description": "The NVFP4 4-bit format for efficient inference.",
    "also": [
     {
      "label": "NVFP4 Trains with Precision of 16-Bit and Speed and Efficiency of 4-Bit",
@@ -2355,13 +2380,14 @@
    "subsection": "quantization",
    "type": "other",
    "youtubeId": null,
-   "host": "developer.nvidia.com"
+   "host": "developer.nvidia.com",
+   "icon": "article"
   },
   {
-   "id": 142,
+   "id": 134,
    "title": "any4: Learned 4-bit Numeric Representation for LLMs",
    "url": "https://arxiv.org/abs/2507.04610",
-   "author": "Mostafa Elhoushi and Jeff Johnson",
+   "author": "",
    "description": "Learned 4-bit weight format for LLM quantization.",
    "also": [
     {
@@ -2375,13 +2401,14 @@
    "subsection": "quantization",
    "type": "paper",
    "youtubeId": null,
-   "host": "arxiv.org"
+   "host": "arxiv.org",
+   "icon": "paper"
   },
   {
-   "id": 143,
+   "id": 135,
    "title": "Beyond Outliers: A Study of Optimizers Under Quantization",
    "url": "https://arxiv.org/abs/2509.23500",
-   "author": "Georgios Vlassis, Saleh Ashkboos, Alexandra Volkova, Torsten Hoefler and Dan Alistarh",
+   "author": "",
    "description": "How optimizer choice interacts with quantization.",
    "also": [],
    "paid": false,
@@ -2389,69 +2416,44 @@
    "subsection": "quantization",
    "type": "paper",
    "youtubeId": null,
-   "host": "arxiv.org"
+   "host": "arxiv.org",
+   "icon": "paper"
   },
   {
-   "id": 144,
+   "id": 136,
    "title": "Everything You Need to Know about Knowledge Distillation",
    "url": "https://huggingface.co/blog/Kseniase/kd",
-   "author": "Alyona Vert, edited by Ksenia Se",
-   "description": "Teacher-student distillation, main variants, scaling laws and limits.",
+   "author": "",
+   "description": "Teacher-student distillation: main variants, scaling laws and limits.",
    "also": [],
    "paid": false,
    "section": "compression-quantization-and-distillation",
    "subsection": "distillation",
    "type": "other",
    "youtubeId": null,
-   "host": "huggingface.co"
+   "host": "huggingface.co",
+   "icon": "article"
   },
   {
-   "id": 145,
-   "title": "EfficientML.ai Lecture 9: Knowledge Distillation (MIT 6.5940, Fall 2026)",
-   "url": "https://www.youtube.com/watch?v=JIPaWplqj_A",
-   "author": "MIT HAN Lab",
-   "description": "The distillation lecture of the 2026 course.",
-   "also": [],
-   "paid": false,
-   "section": "compression-quantization-and-distillation",
-   "subsection": "distillation",
-   "type": "video",
-   "youtubeId": "JIPaWplqj_A",
-   "host": "youtube.com"
-  },
-  {
-   "id": 146,
-   "title": "Build A Reasoning Model From Scratch 8: Distillation",
-   "url": "https://www.youtube.com/watch?v=msp69FR5NZs",
-   "author": "Sebastian Raschka",
-   "description": "Distillation episode of the reasoning-model series.",
-   "also": [],
-   "paid": false,
-   "section": "compression-quantization-and-distillation",
-   "subsection": "distillation",
-   "type": "video",
-   "youtubeId": "msp69FR5NZs",
-   "host": "youtube.com"
-  },
-  {
-   "id": 147,
+   "id": 137,
    "title": "Distillation Scaling Laws",
    "url": "https://arxiv.org/abs/2502.08606",
-   "author": "Dan Busbridge, Amitis Shidani, Floris Weers et al.",
-   "description": "How student quality scales with size, tokens and teacher loss, and when distillation beats training from scratch.",
+   "author": "",
+   "description": "How student quality scales, and when distillation beats training from scratch.",
    "also": [],
    "paid": false,
    "section": "compression-quantization-and-distillation",
    "subsection": "distillation",
    "type": "paper",
    "youtubeId": null,
-   "host": "arxiv.org"
+   "host": "arxiv.org",
+   "icon": "paper"
   },
   {
-   "id": 148,
+   "id": 138,
    "title": "Don't Ignore the Tail: Decoupling top-K Probabilities for Efficient Language Model Distillation",
    "url": "https://arxiv.org/abs/2602.20816",
-   "author": "Sayantan Dasgupta, Trevor Cohn and Timothy Baldwin",
+   "author": "",
    "description": "Tail-aware distillation loss that avoids domination by the teacher's top modes.",
    "also": [],
    "paid": false,
@@ -2459,27 +2461,29 @@
    "subsection": "distillation",
    "type": "paper",
    "youtubeId": null,
-   "host": "arxiv.org"
+   "host": "arxiv.org",
+   "icon": "paper"
   },
   {
-   "id": 149,
+   "id": 139,
    "title": "A Study on Hidden Layer Distillation for Large Language Model Pre-Training",
    "url": "https://arxiv.org/abs/2605.11513",
-   "author": "Maxime Guigon, Lucas Dixon and Michaël E. Sander",
-   "description": "Hidden-state distillation during pretraining can lower perplexity relative to logit distillation, but does not show a reliable gain on downstream tasks.",
+   "author": "",
+   "description": "Hidden-state distillation in pretraining lowers perplexity but shows no reliable downstream gain.",
    "also": [],
    "paid": false,
    "section": "compression-quantization-and-distillation",
    "subsection": "distillation",
    "type": "paper",
    "youtubeId": null,
-   "host": "arxiv.org"
+   "host": "arxiv.org",
+   "icon": "paper"
   },
   {
-   "id": 150,
+   "id": 140,
    "title": "Improving Language Model Distillation through Hidden State Matching",
    "url": "https://openreview.net/forum?id=IcVSKhVpKu",
-   "author": "Sayantan Dasgupta and Trevor Cohn (ICLR 2025)",
+   "author": "",
    "description": "Earlier hidden-state matching work for distillation.",
    "also": [],
    "paid": false,
@@ -2487,13 +2491,14 @@
    "subsection": "distillation",
    "type": "paper",
    "youtubeId": null,
-   "host": "openreview.net"
+   "host": "openreview.net",
+   "icon": "paper"
   },
   {
-   "id": 151,
+   "id": 141,
    "title": "MOPD: how frontier labs merge RL experts into one model and how to do it using TRL",
    "url": "https://huggingface.co/blog/sergiopaniego/mopd-trl",
-   "author": "Sergio Paniego",
+   "author": "",
    "description": "Multi-teacher on-policy distillation, with a TRL walkthrough.",
    "also": [],
    "paid": false,
@@ -2501,13 +2506,14 @@
    "subsection": "distillation",
    "type": "other",
    "youtubeId": null,
-   "host": "huggingface.co"
+   "host": "huggingface.co",
+   "icon": "article"
   },
   {
-   "id": 152,
+   "id": 142,
    "title": "A Comprehensive Survey on Knowledge Distillation",
    "url": "https://arxiv.org/abs/2503.12067",
-   "author": "Amir M. Mansourian, Rozhan Ahmadi et al.",
+   "author": "",
    "description": "2025 survey of knowledge distillation, including LLM settings.",
    "also": [],
    "paid": false,
@@ -2515,27 +2521,14 @@
    "subsection": "distillation",
    "type": "paper",
    "youtubeId": null,
-   "host": "arxiv.org"
+   "host": "arxiv.org",
+   "icon": "paper"
   },
   {
-   "id": 153,
-   "title": "Stanford CME295 Transformers & LLMs, Lecture 6: AI Agents",
-   "url": "https://www.youtube.com/watch?v=nU2a2lm6vDE",
-   "author": "Afshine Amidi and Shervine Amidi (Stanford Online)",
-   "description": "The agents lecture from the Autumn 2026 series.",
-   "also": [],
-   "paid": false,
-   "section": "agents",
-   "subsection": "concepts-and-design",
-   "type": "video",
-   "youtubeId": "nU2a2lm6vDE",
-   "host": "youtube.com"
-  },
-  {
-   "id": 154,
+   "id": 143,
    "title": "Building effective agents",
    "url": "https://www.anthropic.com/research/building-effective-agents",
-   "author": "Erik S. and Barry Zhang (Anthropic)",
+   "author": "",
    "description": "Simple, composable agent patterns and when a workflow is enough.",
    "also": [],
    "paid": false,
@@ -2543,13 +2536,14 @@
    "subsection": "concepts-and-design",
    "type": "other",
    "youtubeId": null,
-   "host": "anthropic.com"
+   "host": "anthropic.com",
+   "icon": "article"
   },
   {
-   "id": 155,
+   "id": 144,
    "title": "A Visual Guide to Agent Harnesses",
    "url": "https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses",
-   "author": "Maarten Grootendorst",
+   "author": "",
    "description": "Illustrated guide to the tools, memory, context and orchestration around a model.",
    "also": [],
    "paid": false,
@@ -2557,41 +2551,44 @@
    "subsection": "concepts-and-design",
    "type": "other",
    "youtubeId": null,
-   "host": "newsletter.maartengrootendorst.com"
+   "host": "newsletter.maartengrootendorst.com",
+   "icon": "article"
   },
   {
-   "id": 156,
+   "id": 145,
    "title": "Small Language Models are the Future of Agentic AI",
    "url": "https://arxiv.org/abs/2506.02153",
-   "author": "Peter Belcak, Greg Heinrich, Shizhe Diao et al. (NVIDIA)",
-   "description": "Position paper arguing smaller specialized models often suit agent systems better.",
+   "author": "",
+   "description": "Position paper: smaller specialized models often suit agent systems better.",
    "also": [],
    "paid": false,
    "section": "agents",
    "subsection": "concepts-and-design",
    "type": "paper",
    "youtubeId": null,
-   "host": "arxiv.org"
+   "host": "arxiv.org",
+   "icon": "paper"
   },
   {
-   "id": 157,
+   "id": 146,
    "title": "Loop Engineering explained in 8min..",
    "url": "https://www.youtube.com/watch?v=4biXYSNkn9Y",
-   "author": "Caleb Writes Code",
-   "description": "Putting loops around the agent and its environment to handle wider scope.",
+   "author": "",
+   "description": "Putting loops around the agent and its environment to widen its scope.",
    "also": [],
    "paid": false,
    "section": "agents",
    "subsection": "concepts-and-design",
    "type": "video",
    "youtubeId": "4biXYSNkn9Y",
-   "host": "youtube.com"
+   "host": "youtube.com",
+   "icon": "youtube"
   },
   {
-   "id": 158,
+   "id": 147,
    "title": "Weight-Space Programming explained in 10min..",
    "url": "https://www.youtube.com/watch?v=77hHgDkbtLI",
-   "author": "Caleb Writes Code",
+   "author": "",
    "description": "An LLM inspecting and editing another model's weights.",
    "also": [],
    "paid": false,
@@ -2599,13 +2596,14 @@
    "subsection": "concepts-and-design",
    "type": "video",
    "youtubeId": "77hHgDkbtLI",
-   "host": "youtube.com"
+   "host": "youtube.com",
+   "icon": "youtube"
   },
   {
-   "id": 159,
+   "id": 148,
    "title": "Ontologies as Guardrails for Agents",
    "url": "https://www.youtube.com/watch?v=438fSpJ-FjE",
-   "author": "Frank Coyle (UC Berkeley), talk at AI Engineer",
+   "author": "",
    "description": "Using ontologies as guardrails for agent behavior.",
    "also": [],
    "paid": false,
@@ -2613,97 +2611,44 @@
    "subsection": "concepts-and-design",
    "type": "video",
    "youtubeId": "438fSpJ-FjE",
-   "host": "youtube.com"
+   "host": "youtube.com",
+   "icon": "youtube"
   },
   {
-   "id": 160,
+   "id": 149,
    "title": "From 46% to 90%: Fine-Tuning Tiny LLMs for On-Device Agents",
    "url": "https://www.youtube.com/watch?v=-TiET_K-E_g",
-   "author": "Cormac Brick (Google), talk at AI Engineer",
-   "description": "Fine-tuning small models so they can act as on-device agents.",
+   "author": "",
+   "description": "Fine-tuning small models to act as on-device agents.",
    "also": [],
    "paid": false,
    "section": "agents",
    "subsection": "concepts-and-design",
    "type": "video",
    "youtubeId": "-TiET_K-E_g",
-   "host": "youtube.com"
+   "host": "youtube.com",
+   "icon": "youtube"
   },
   {
-   "id": 161,
-   "title": "How AI Agents Use Tools: Function Calling & MCP (Stanford CS329Z Lecture 4)",
-   "url": "https://www.youtube.com/watch?v=s0S38lz6O7M",
-   "author": "Diyi Yang (Stanford Online)",
-   "description": "Function calling and the Model Context Protocol.",
-   "also": [],
-   "paid": false,
-   "section": "agents",
-   "subsection": "tool-use-and-frameworks",
-   "type": "video",
-   "youtubeId": "s0S38lz6O7M",
-   "host": "youtube.com"
-  },
-  {
-   "id": 162,
-   "title": "DSPy vs. LangGraph: AI Agent Frameworks Explained (Stanford CS329Z Lecture 5)",
-   "url": "https://www.youtube.com/watch?v=q0Q-Hy8TTps",
-   "author": "Michael Ryan (Stanford Online)",
-   "description": "Compares DSPy and LangGraph as agent frameworks.",
-   "also": [],
-   "paid": false,
-   "section": "agents",
-   "subsection": "tool-use-and-frameworks",
-   "type": "video",
-   "youtubeId": "q0Q-Hy8TTps",
-   "host": "youtube.com"
-  },
-  {
-   "id": 163,
-   "title": "Multi-Agent Systems: When More Agents Help or Hurt (Stanford CS329Z Lecture 8)",
-   "url": "https://www.youtube.com/watch?v=TlX_ft_PQIM",
-   "author": "Michael Ryan (Stanford Online)",
-   "description": "When multi-agent setups help and when they hurt.",
-   "also": [],
-   "paid": false,
-   "section": "agents",
-   "subsection": "tool-use-and-frameworks",
-   "type": "video",
-   "youtubeId": "TlX_ft_PQIM",
-   "host": "youtube.com"
-  },
-  {
-   "id": 164,
-   "title": "Optimizing AI Agents: Prompts vs. Weights, GEPA and GRPO (Stanford CS329Z Lecture 9)",
-   "url": "https://www.youtube.com/watch?v=e_m99aR7_3Q",
-   "author": "Michael Ryan (Stanford Online)",
-   "description": "Optimizing agents through prompts or weights.",
-   "also": [],
-   "paid": false,
-   "section": "agents",
-   "subsection": "tool-use-and-frameworks",
-   "type": "video",
-   "youtubeId": "e_m99aR7_3Q",
-   "host": "youtube.com"
-  },
-  {
-   "id": 165,
+   "id": 150,
    "title": "ToolBench",
    "url": "https://github.com/OpenBMB/ToolBench",
-   "author": "OpenBMB",
-   "description": "ICLR 2024 platform and benchmark for training, serving and evaluating tool-using LLMs.",
+   "author": "",
+   "description": "Platform and benchmark for training, serving and evaluating tool-using LLMs.",
    "also": [],
    "paid": false,
    "section": "agents",
    "subsection": "tool-use-and-frameworks",
    "type": "repository",
    "youtubeId": null,
-   "host": "github.com"
+   "host": "github.com",
+   "icon": "repository"
   },
   {
-   "id": 166,
+   "id": 151,
    "title": "Harness²: Recursive Agent Harnessing for an Open World",
    "url": "https://arxiv.org/abs/2610.14224",
-   "author": "Ruiyao Xu, Yanfei Chen, Zhongying CuiZhu, Bhavana Dalvi Mishra et al. (Google Cloud AI Research and Northwestern University)",
+   "author": "",
    "description": "Improves an agent's prompts, tools, memory and skills with model weights fixed.",
    "also": [
     {
@@ -2722,13 +2667,14 @@
    "subsection": "harnesses",
    "type": "paper",
    "youtubeId": null,
-   "host": "arxiv.org"
+   "host": "arxiv.org",
+   "icon": "paper"
   },
   {
-   "id": 167,
+   "id": 152,
    "title": "Harness Engineering Full Course: Claude Code From First Principles",
    "url": "https://www.youtube.com/watch?v=dHJxhvKIMlU",
-   "author": "Decoding AI",
+   "author": "",
    "description": "Free two-hour course on building a coding-agent harness.",
    "also": [],
    "paid": false,
@@ -2736,13 +2682,14 @@
    "subsection": "harnesses",
    "type": "video",
    "youtubeId": "dHJxhvKIMlU",
-   "host": "youtube.com"
+   "host": "youtube.com",
+   "icon": "youtube"
   },
   {
-   "id": 168,
+   "id": 153,
    "title": "Don't Train the Model, Evolve the Harness (ADK + Gemma 4, Part 3)",
    "url": "https://www.youtube.com/watch?v=ajzjtJR9-uY",
-   "author": "Anusha Sabbineni",
+   "author": "",
    "description": "Improving the agent harness instead of the model weights.",
    "also": [],
    "paid": false,
@@ -2750,28 +2697,36 @@
    "subsection": "harnesses",
    "type": "video",
    "youtubeId": "ajzjtJR9-uY",
-   "host": "youtube.com"
+   "host": "youtube.com",
+   "icon": "youtube"
   },
   {
-   "id": 169,
+   "id": 154,
    "title": "Post-training Agents",
    "url": "https://www.youtube.com/playlist?list=PLo2EIpI_JMQvQZm-kVlz4wY1vWF0LBcf5",
-   "author": "Hugging Face",
-   "description": "Seven-video series on training agents, including [a workshop](https://www.youtube.com/watch?v=CKFUx7COIwQ) on training agents at the industry frontier.",
-   "also": [],
+   "author": "",
+   "description": "Seven-video series on training agents.",
+   "also": [
+    {
+     "label": "workshop",
+     "url": "https://www.youtube.com/watch?v=CKFUx7COIwQ",
+     "paid": false
+    }
+   ],
    "paid": false,
    "section": "agents",
    "subsection": "training-agents",
    "type": "playlist",
    "youtubeId": null,
-   "host": "youtube.com"
+   "host": "youtube.com",
+   "icon": "youtube"
   },
   {
-   "id": 170,
+   "id": 155,
    "title": "Skill2Env: Reinforcing Agents with Collective Skills",
    "url": "https://yifanzhang-pro.github.io/Skill2Env/",
-   "author": "Binfeng Xu, Jian Hu, Hao Zhang et al. (NVIDIA)",
-   "description": "Turns public Agent Skills into executable terminal environments for agentic RL.",
+   "author": "",
+   "description": "Turns public Agent Skills into terminal environments for agentic RL.",
    "also": [
     {
      "label": "code",
@@ -2784,27 +2739,29 @@
    "subsection": "training-agents",
    "type": "other",
    "youtubeId": null,
-   "host": "yifanzhang-pro.github.io"
+   "host": "yifanzhang-pro.github.io",
+   "icon": "article"
   },
   {
-   "id": 171,
+   "id": 156,
    "title": "Inference Engineering",
    "url": "https://www.baseten.co/inference-engineering",
-   "author": "Philip Kiely (Baseten)",
-   "description": "A 256-page book on LLM inference engineering, with a free PDF on the site.",
+   "author": "",
+   "description": "A 256-page book on LLM inference engineering, with a free PDF.",
    "also": [],
    "paid": false,
    "section": "books",
    "subsection": "free-books-and-online-texts",
    "type": "book",
    "youtubeId": null,
-   "host": "baseten.co"
+   "host": "baseten.co",
+   "icon": "book"
   },
   {
-   "id": 172,
+   "id": 157,
    "title": "Build a Large Language Model (From Scratch)",
    "url": "https://github.com/rasbt/LLMs-from-scratch",
-   "author": "Sebastian Raschka",
+   "author": "",
    "description": "Free code repository behind the book.",
    "also": [
     {
@@ -2818,13 +2775,14 @@
    "subsection": "free-books-and-online-texts",
    "type": "repository",
    "youtubeId": null,
-   "host": "github.com"
+   "host": "github.com",
+   "icon": "repository"
   },
   {
-   "id": 173,
+   "id": 158,
    "title": "Foundations of Large Language Models",
    "url": "https://arxiv.org/abs/2501.09223",
-   "author": "Tong Xiao and Jingbo Zhu",
+   "author": "",
    "description": "Free book-length introduction to LLM foundations and pretraining.",
    "also": [],
    "paid": false,
@@ -2832,28 +2790,36 @@
    "subsection": "free-books-and-online-texts",
    "type": "paper",
    "youtubeId": null,
-   "host": "arxiv.org"
+   "host": "arxiv.org",
+   "icon": "paper"
   },
   {
-   "id": 174,
+   "id": 159,
    "title": "Inference Engineering (Manning)",
    "url": "https://www.manning.com/books/inference-engineering",
-   "author": "Guglielmo Iozzia, Pere Martra, Vivek Kalyanarangan and Harshwardhan Fartale",
-   "description": "A Manning eBook (ISBN 9781638358879, 187 pages, October 2026) that collects five chapters from other Manning books on speeding up and serving LLMs. The same eBook is offered free on the [Manning blog](https://blog.manning.com/free-ebook-inference-engineering).",
-   "also": [],
+   "author": "",
+   "description": "eBook of five chapters on speeding up and serving LLMs, also offered free.",
+   "also": [
+    {
+     "label": "free copy",
+     "url": "https://blog.manning.com/free-ebook-inference-engineering",
+     "paid": false
+    }
+   ],
    "paid": false,
    "section": "books",
    "subsection": "free-books-and-online-texts",
    "type": "book",
    "youtubeId": null,
-   "host": "manning.com"
+   "host": "manning.com",
+   "icon": "book"
   },
   {
-   "id": 175,
+   "id": 160,
    "title": "Agentic Design Patterns (paid)",
    "url": "https://link.springer.com/book/10.1007/978-3-032-01402-3",
-   "author": "Antonio Gullí (Springer Nature, 2025)",
-   "description": "Hands-on guide to building agent systems, covering 21 design patterns.",
+   "author": "",
+   "description": "Hands-on guide to building agent systems with 21 design patterns.",
    "also": [
     {
      "label": "public table of contents and announcement",
@@ -2866,13 +2832,14 @@
    "subsection": "published-books-paid",
    "type": "book",
    "youtubeId": null,
-   "host": "link.springer.com"
+   "host": "link.springer.com",
+   "icon": "book"
   },
   {
-   "id": 176,
+   "id": 161,
    "title": "Hands-On LLM Serving and Optimization (paid)",
    "url": "https://www.oreilly.com/library/view/hands-on-llm-serving/9798341621480/",
-   "author": "Chi Wang and Peiheng Hu (O'Reilly)",
+   "author": "",
    "description": "Batching, KV cache, quantization, distributed serving and cost.",
    "also": [],
    "paid": true,
@@ -2880,13 +2847,14 @@
    "subsection": "published-books-paid",
    "type": "book",
    "youtubeId": null,
-   "host": "oreilly.com"
+   "host": "oreilly.com",
+   "icon": "book"
   },
   {
-   "id": 177,
+   "id": 162,
    "title": "LLM Engineer's Handbook (paid)",
    "url": "https://www.oreilly.com/library/view/llm-engineers-handbook/9781836200079/",
-   "author": "Paul Iusztin and Maxime Labonne (Packt)",
+   "author": "",
    "description": "Building, fine-tuning, aligning and deploying LLM systems.",
    "also": [
     {
@@ -2900,13 +2868,14 @@
    "subsection": "published-books-paid",
    "type": "book",
    "youtubeId": null,
-   "host": "oreilly.com"
+   "host": "oreilly.com",
+   "icon": "book"
   },
   {
-   "id": 178,
+   "id": 163,
    "title": "Designing Large Language Model Applications (paid)",
    "url": "https://www.oreilly.com/library/view/designing-large-language/9781098150495/",
-   "author": "Suhas Pai (O'Reilly)",
+   "author": "",
    "description": "Datasets, Transformer variants, fine-tuning, RAG and agents for LLM applications.",
    "also": [
     {
@@ -2920,13 +2889,14 @@
    "subsection": "published-books-paid",
    "type": "book",
    "youtubeId": null,
-   "host": "oreilly.com"
+   "host": "oreilly.com",
+   "icon": "book"
   },
   {
-   "id": 179,
+   "id": 164,
    "title": "An Illustrated Guide to AI Agents (paid)",
    "url": "https://ai-agents-book.com/",
-   "author": "Maarten Grootendorst and Jay Alammar (O'Reilly)",
+   "author": "",
    "description": "Illustrated guide to agent architecture, reasoning, memory, tools and evaluation.",
    "also": [
     {
@@ -2940,14 +2910,15 @@
    "subsection": "published-books-paid",
    "type": "book",
    "youtubeId": null,
-   "host": "ai-agents-book.com"
+   "host": "ai-agents-book.com",
+   "icon": "book"
   },
   {
-   "id": 180,
+   "id": 165,
    "title": "Hands-On Large Language Models (paid)",
    "url": "https://www.llm-book.com/",
-   "author": "Jay Alammar and Maarten Grootendorst (O'Reilly)",
-   "description": "Illustrated book covering representations, RAG, multimodal models and fine-tuning.",
+   "author": "",
+   "description": "Illustrated book on representations, RAG, multimodal models and fine-tuning.",
    "also": [
     {
      "label": "O'Reilly page",
@@ -2960,13 +2931,14 @@
    "subsection": "published-books-paid",
    "type": "book",
    "youtubeId": null,
-   "host": "llm-book.com"
+   "host": "llm-book.com",
+   "icon": "book"
   },
   {
-   "id": 181,
+   "id": 166,
    "title": "Generative AI Design Patterns (paid)",
    "url": "https://www.oreilly.com/library/view/generative-ai-design/9798341622654/",
-   "author": "Valliappa Lakshmanan and Hannes Hapke (O'Reilly)",
+   "author": "",
    "description": "Patterns for designing generative AI and LLM applications.",
    "also": [],
    "paid": true,
@@ -2974,13 +2946,14 @@
    "subsection": "published-books-paid",
    "type": "book",
    "youtubeId": null,
-   "host": "oreilly.com"
+   "host": "oreilly.com",
+   "icon": "book"
   },
   {
-   "id": 182,
+   "id": 167,
    "title": "lm-evaluation-harness",
    "url": "https://github.com/EleutherAI/lm-evaluation-harness",
-   "author": "EleutherAI",
+   "author": "",
    "description": "Standard open harness for few-shot and generation evals.",
    "also": [],
    "paid": false,
@@ -2988,13 +2961,14 @@
    "subsection": "evaluation-tools",
    "type": "repository",
    "youtubeId": null,
-   "host": "github.com"
+   "host": "github.com",
+   "icon": "repository"
   },
   {
-   "id": 183,
+   "id": 168,
    "title": "Harbor",
    "url": "https://github.com/harbor-framework/harbor",
-   "author": "Harbor / Laude Institute",
+   "author": "",
    "description": "Framework behind Terminal-Bench and related agent evaluations.",
    "also": [
     {
@@ -3008,13 +2982,14 @@
    "subsection": "evaluation-tools",
    "type": "repository",
    "youtubeId": null,
-   "host": "github.com"
+   "host": "github.com",
+   "icon": "repository"
   },
   {
-   "id": 184,
+   "id": 169,
    "title": "Terminal-Bench 1",
    "url": "https://github.com/harbor-framework/terminal-bench-1",
-   "author": "Harbor / Laude Institute",
+   "author": "",
    "description": "Benchmark for agents working in a terminal.",
    "also": [
     {
@@ -3028,13 +3003,14 @@
    "subsection": "evaluation-tools",
    "type": "repository",
    "youtubeId": null,
-   "host": "github.com"
+   "host": "github.com",
+   "icon": "repository"
   },
   {
-   "id": 185,
+   "id": 170,
    "title": "NVIDIA NeMo Skills",
    "url": "https://github.com/NVIDIA-NeMo/Skills",
-   "author": "NVIDIA",
+   "author": "",
    "description": "Toolkit for LLM skill training and evaluation, including tool-calling evals.",
    "also": [
     {
@@ -3048,27 +3024,29 @@
    "subsection": "evaluation-tools",
    "type": "repository",
    "youtubeId": null,
-   "host": "github.com"
+   "host": "github.com",
+   "icon": "repository"
   },
   {
-   "id": 186,
+   "id": 171,
    "title": "NeMo Evaluator",
    "url": "https://github.com/NVIDIA-NeMo/Evaluator",
-   "author": "NVIDIA",
-   "description": "Open library for scalable, reproducible model and benchmark evaluation. The repository is in maintenance mode and is scheduled to be archived on 30 December 2026.",
+   "author": "",
+   "description": "Library for reproducible model and benchmark evaluation; scheduled for archive on 30 December 2026.",
    "also": [],
    "paid": false,
    "section": "tools-and-libraries",
    "subsection": "evaluation-tools",
    "type": "repository",
    "youtubeId": null,
-   "host": "github.com"
+   "host": "github.com",
+   "icon": "repository"
   },
   {
-   "id": 187,
+   "id": 172,
    "title": "AutoFA: Towards Targeted AI Improvement",
    "url": "https://github.com/NVIDIA/AutoFA",
-   "author": "NVIDIA",
+   "author": "",
    "description": "Automated failure analysis of eval runs.",
    "also": [
     {
@@ -3082,14 +3060,15 @@
    "subsection": "evaluation-tools",
    "type": "repository",
    "youtubeId": null,
-   "host": "github.com"
+   "host": "github.com",
+   "icon": "repository"
   },
   {
-   "id": 188,
+   "id": 173,
    "title": "EvalScope",
    "url": "https://github.com/modelscope/evalscope",
-   "author": "ModelScope",
-   "description": "Open framework for evaluating LLMs, VLMs and related models, including performance benchmarks.",
+   "author": "",
+   "description": "Framework for evaluating LLMs, VLMs and related models, including performance benchmarks.",
    "also": [
     {
      "label": "extended benchmarks docs",
@@ -3102,13 +3081,14 @@
    "subsection": "evaluation-tools",
    "type": "repository",
    "youtubeId": null,
-   "host": "github.com"
+   "host": "github.com",
+   "icon": "repository"
   },
   {
-   "id": 189,
+   "id": 174,
    "title": "DeepEval",
    "url": "https://github.com/confident-ai/deepeval",
-   "author": "Confident AI",
+   "author": "",
    "description": "Open LLM evaluation framework, often described as pytest for LLMs.",
    "also": [],
    "paid": false,
@@ -3116,28 +3096,30 @@
    "subsection": "evaluation-tools",
    "type": "repository",
    "youtubeId": null,
-   "host": "github.com"
+   "host": "github.com",
+   "icon": "repository"
   },
   {
-   "id": 190,
+   "id": 175,
    "title": "eval-author",
    "url": "https://github.com/NVIDIA-NeMo/eval-author",
-   "author": "NVIDIA",
-   "description": "Research-preview skills that help a coding assistant write evals for custom agents, review existing suites and find coverage gaps. Works with NeMo Gym and Harbor.",
+   "author": "",
+   "description": "Skills that help a coding assistant write and review evals for custom agents.",
    "also": [],
    "paid": false,
    "section": "tools-and-libraries",
    "subsection": "evaluation-tools",
    "type": "repository",
    "youtubeId": null,
-   "host": "github.com"
+   "host": "github.com",
+   "icon": "repository"
   },
   {
-   "id": 191,
+   "id": 176,
    "title": "Megatron-LM",
    "url": "https://github.com/NVIDIA/Megatron-LM",
-   "author": "NVIDIA",
-   "description": "Framework for training transformer models at scale, including distributed MoE training.",
+   "author": "",
+   "description": "Framework for training transformers at scale, including distributed MoE training.",
    "also": [
     {
      "label": "MoE token dispatcher",
@@ -3150,27 +3132,29 @@
    "subsection": "training-and-post-training",
    "type": "repository",
    "youtubeId": null,
-   "host": "github.com"
+   "host": "github.com",
+   "icon": "repository"
   },
   {
-   "id": 192,
+   "id": 177,
    "title": "TransformerEngine",
    "url": "https://github.com/NVIDIA/TransformerEngine",
-   "author": "NVIDIA",
-   "description": "Library for faster Transformer layers with FP8, MXFP8 and NVFP4 on NVIDIA GPUs, for PyTorch and JAX.",
+   "author": "",
+   "description": "Faster Transformer layers with FP8, MXFP8 and NVFP4 for PyTorch and JAX.",
    "also": [],
    "paid": false,
    "section": "tools-and-libraries",
    "subsection": "training-and-post-training",
    "type": "repository",
    "youtubeId": null,
-   "host": "github.com"
+   "host": "github.com",
+   "icon": "repository"
   },
   {
-   "id": 193,
+   "id": 178,
    "title": "DeepEP",
    "url": "https://github.com/deepseek-ai/DeepEP",
-   "author": "DeepSeek",
+   "author": "",
    "description": "Expert-parallel communication library for large MoE training and inference.",
    "also": [],
    "paid": false,
@@ -3178,13 +3162,14 @@
    "subsection": "training-and-post-training",
    "type": "repository",
    "youtubeId": null,
-   "host": "github.com"
+   "host": "github.com",
+   "icon": "repository"
   },
   {
-   "id": 194,
+   "id": 179,
    "title": "verl",
    "url": "https://github.com/verl-project/verl",
-   "author": "verl-project",
+   "author": "",
    "description": "Open RL post-training framework (HybridFlow) for LLMs.",
    "also": [],
    "paid": false,
@@ -3192,97 +3177,104 @@
    "subsection": "training-and-post-training",
    "type": "repository",
    "youtubeId": null,
-   "host": "github.com"
+   "host": "github.com",
+   "icon": "repository"
   },
   {
-   "id": 195,
+   "id": 180,
    "title": "Model-Optimizer examples/gpt-oss",
    "url": "https://github.com/NVIDIA/Model-Optimizer/tree/main/examples/gpt-oss",
-   "author": "NVIDIA",
-   "description": "Quantization-aware training recipes for gpt-oss in MXFP4, plus conversion for TensorRT-LLM, vLLM and SGLang.",
+   "author": "",
+   "description": "Quantization-aware training recipes for gpt-oss in MXFP4, plus conversion for serving.",
    "also": [],
    "paid": false,
    "section": "tools-and-libraries",
    "subsection": "training-and-post-training",
    "type": "repository",
    "youtubeId": null,
-   "host": "github.com"
+   "host": "github.com",
+   "icon": "repository"
   },
   {
-   "id": 196,
+   "id": 181,
    "title": "Accelerate documentation",
    "url": "https://huggingface.co/docs/accelerate/en/index",
-   "author": "Hugging Face",
-   "description": "Official docs for PyTorch training across devices with mixed precision, FSDP and DeepSpeed.",
+   "author": "",
+   "description": "Official docs for multi-device PyTorch training with mixed precision, FSDP and DeepSpeed.",
    "also": [],
    "paid": false,
    "section": "tools-and-libraries",
    "subsection": "training-and-post-training",
    "type": "documentation",
    "youtubeId": null,
-   "host": "huggingface.co"
+   "host": "huggingface.co",
+   "icon": "documentation"
   },
   {
-   "id": 197,
+   "id": 182,
    "title": "PyTorch Distributed Overview",
    "url": "https://docs.pytorch.org/tutorials/beginner/dist_overview.html",
-   "author": "PyTorch",
-   "description": "Map of PyTorch's distributed APIs (DDP, FSDP, tensor parallel and pipeline parallel).",
+   "author": "",
+   "description": "Map of PyTorch distributed APIs: DDP, FSDP, tensor and pipeline parallel.",
    "also": [],
    "paid": false,
    "section": "tools-and-libraries",
    "subsection": "training-and-post-training",
    "type": "documentation",
    "youtubeId": null,
-   "host": "docs.pytorch.org"
+   "host": "docs.pytorch.org",
+   "icon": "documentation"
   },
   {
-   "id": 198,
+   "id": 183,
    "title": "Megatron-Bridge",
    "url": "https://github.com/NVIDIA-NeMo/Megatron-Bridge",
-   "author": "NVIDIA",
-   "description": "Training library for Megatron-based models with bidirectional conversion to and from Hugging Face. The repository is in maintenance mode and is scheduled to become a public archive on 21 December 2026.",
+   "author": "",
+   "description": "Megatron-based training with two-way checkpoint conversion; scheduled for archive on 21 December 2026.",
    "also": [],
    "paid": false,
    "section": "tools-and-libraries",
    "subsection": "training-and-post-training",
    "type": "repository",
    "youtubeId": null,
-   "host": "github.com"
+   "host": "github.com",
+   "icon": "repository"
   },
   {
-   "id": 199,
+   "id": 184,
    "title": "Automodel",
    "url": "https://github.com/NVIDIA-NeMo/Automodel",
-   "author": "NVIDIA",
-   "description": "PyTorch-distributed training library for LLMs and VLMs with first-class Hugging Face support.",
+   "author": "",
+   "description": "PyTorch-distributed training library for LLMs and VLMs.",
    "also": [],
    "paid": false,
    "section": "tools-and-libraries",
    "subsection": "training-and-post-training",
    "type": "repository",
    "youtubeId": null,
-   "host": "github.com"
+   "host": "github.com",
+   "icon": "repository"
   },
   {
-   "id": 200,
+   "id": 185,
    "title": "Profiling in PyTorch (Part 1): A Beginner's Guide to torch.profiler",
    "url": "https://huggingface.co/blog/torch-profiler",
-   "author": "Aritra Roy Gosthipaty, Sayak Paul, Sergio Paniego, Remi Ouazan Reboul and Pedro Cuenca (Hugging Face)",
-   "description": "Introduction to torch.profiler for finding training and inference bottlenecks.",
+   "author": "",
+   "description": "Beginner's guide to torch.profiler for finding training and inference bottlenecks.",
    "also": [],
    "paid": false,
    "section": "tools-and-libraries",
    "subsection": "training-and-post-training",
    "type": "other",
    "youtubeId": null,
-   "host": "huggingface.co"
+   "host": "huggingface.co",
+   "icon": "article"
   },
   {
-   "id": 201,
+   "id": 186,
    "title": "Datasets documentation",
    "url": "https://huggingface.co/docs/datasets/en/index",
-   "author": "Hugging Face",
+   "author": "",
    "description": "Official docs for loading, processing and streaming datasets.",
    "also": [],
    "paid": false,
@@ -3290,41 +3282,44 @@
    "subsection": "data-and-templates",
    "type": "documentation",
    "youtubeId": null,
-   "host": "huggingface.co"
+   "host": "huggingface.co",
+   "icon": "documentation"
   },
   {
-   "id": 202,
+   "id": 187,
    "title": "Chat templates",
    "url": "https://huggingface.co/docs/transformers/en/chat_templating",
-   "author": "Hugging Face",
-   "description": "How Transformers turns chat messages into model-specific token sequences.",
+   "author": "",
+   "description": "How chat messages become model-specific token sequences.",
    "also": [],
    "paid": false,
    "section": "tools-and-libraries",
    "subsection": "data-and-templates",
    "type": "documentation",
    "youtubeId": null,
-   "host": "huggingface.co"
+   "host": "huggingface.co",
+   "icon": "documentation"
   },
   {
-   "id": 203,
+   "id": 188,
    "title": "Department of Evals",
    "url": "https://departmentofevals.substack.com/about",
-   "author": "The Evals team at Braintrust",
-   "description": "Substack on whether an AI system is good for its users, covering eval methodology and experiments that flopped.",
+   "author": "",
+   "description": "Newsletter on whether AI systems are good for their users, including failed experiments.",
    "also": [],
    "paid": false,
    "section": "channels-and-newsletters",
    "subsection": null,
    "type": "channel",
    "youtubeId": null,
-   "host": "departmentofevals.substack.com"
+   "host": "departmentofevals.substack.com",
+   "icon": "newsletter"
   },
   {
-   "id": 204,
+   "id": 189,
    "title": "mesanu",
    "url": "https://www.youtube.com/@mesanu1/videos",
-   "author": "mesanu",
+   "author": "",
    "description": "YouTube channel with careful step-by-step visual explanations.",
    "also": [],
    "paid": false,
@@ -3332,21 +3327,23 @@
    "subsection": null,
    "type": "channel",
    "youtubeId": null,
-   "host": "youtube.com"
+   "host": "youtube.com",
+   "icon": "youtube"
   },
   {
-   "id": 205,
+   "id": 190,
    "title": "hu-po",
    "url": "https://www.youtube.com/@hu-po/streams",
-   "author": "hu-po",
-   "description": "Livestreams on ML papers, coding and research, with a public Discord and GitHub.",
+   "author": "",
+   "description": "Livestreams on ML papers, coding and research.",
    "also": [],
    "paid": false,
    "section": "channels-and-newsletters",
    "subsection": null,
    "type": "channel",
    "youtubeId": null,
-   "host": "youtube.com"
+   "host": "youtube.com",
+   "icon": "youtube"
   }
  ]
 }

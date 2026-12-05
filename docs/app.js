@@ -213,7 +213,7 @@
       '<div class="card-body">' +
       '<p class="meta">' + typeTag(e) + (e.youtubeId ? '<span class="sep" aria-hidden="true">·</span><span class="host">' + esc(e.host) + "</span>" : "") + "</p>" +
       '<h4><a href="' + esc(safeUrl(e.url)) + '" target="_blank" rel="noopener noreferrer">' + t.text + EXT + "</a>" + t.badge + "</h4>" +
-      '<p class="author">' + hl(e.author) + "</p>" +
+      (e.author ? '<p class="author">' + hl(e.author) + "</p>" : "") +
       (e.description ? '<p class="desc">' + richText(e.description) + "</p>" : "") +
       alsoHtml(e) +
       crumbHtml(e) +
@@ -225,7 +225,7 @@
     return '<li class="row" style="--c: var(--t-' + e.type + ')">' +
       '<p class="meta">' + typeTag(e) + "</p>" +
       '<p class="title"><a href="' + esc(safeUrl(e.url)) + '" target="_blank" rel="noopener noreferrer">' + t.text + "</a>" + t.badge + "</p>" +
-      '<p class="author">' + hl(e.author) + "</p>" +
+      (e.author ? '<p class="author">' + hl(e.author) + "</p>" : "") +
       (e.description ? '<p class="desc">' + richText(e.description) + "</p>" : "") +
       alsoHtml(e) +
       "</li>";

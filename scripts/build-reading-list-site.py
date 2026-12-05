@@ -3,10 +3,12 @@
 
 The README is the only source of truth. This script reads the
 "## Reading list" section (up to "## My notes"), parses every primary entry
-in either the original bullet form or the bold card form
+in the compact list form
 
-    - [Title](url): Author. Description. Also: [label](url), [label](url).
-    **[Title](url)**: Author. Description. Also: [label](url), [label](url).
+    - <img src="assets/reading-list/icons/<icon>.svg" alt="<Alt>" height="20"> **[Title](url)**: Short note. Also: [label](url), [label](url).
+
+The icon must match the entry type (YouTube for videos, playlists and YouTube
+channels, a type icon otherwise).
 
 and writes:
 
@@ -16,8 +18,7 @@ and writes:
 
 Every parsed entry is rebuilt back into a markdown line and compared with the
 original README line. If a single character differs, the build fails, so the
-site cannot silently drop or change an entry, a URL, an author or a
-description.
+site cannot silently drop or change an entry, a URL, a note or an Also link.
 
 Usage (from the repository root, Python 3.9+, standard library only):
 
@@ -40,13 +41,14 @@ START_HEADING = "## Reading list"
 END_HEADING = "## My notes"
 
 LINK_RE = re.compile(r"\[([^\]]+)\]\(([^)\s]+)\)")
-ENTRY_RE = re.compile(r"^- \[(?P<title>[^\]]+)\]\((?P<url>[^)\s]+)\): (?P<rest>.+)$")
+ENTRY_RE = re.compile(
+    r'^- <img src="assets/reading-list/icons/(?P<icon>[a-z]+)\.svg" alt="(?P<alt>[^"]+)" height="20"> '
+    r"\*\*\[(?P<title>[^\]]+)\]\((?P<url>[^)\s]+)\)\*\*: (?P<rest>.+)$"
+)
+ICON_ALT = {"youtube": "YouTube", "course": "Course", "paper": "Paper", "book": "Book",
+            "documentation": "Documentation", "repository": "Repository", "newsletter": "Newsletter", "article": "Article"}
 ALSO_SPLIT = " Also: "
 ALSO_ITEM_RE = re.compile(r"\[(?P<label>[^\]]+)\]\((?P<url>[^)\s]+)\)(?P<paid> \(paid\))?")
-
-# Words that end in a period inside an author line without ending it.
-NOT_SENTENCE_END = {"al", "Inc", "Jr", "Sr", "Dr", "St", "vs", "Ltd", "Co"}
-# Note: 'al' (from 'et al.') is special cased in split_author.
 
 TYPE_LABELS = {
     "video": "Video",
@@ -66,31 +68,6 @@ def slugify(text):
     s = text.strip().lower()
     s = re.sub(r"[^\w\- ]", "", s)
     return s.replace(" ", "-")
-
-
-def split_author(rest):
-    """Split 'Author. Description' at the first real sentence end.
-
-    Returns (author, description). The split only happens at '. ' outside
-    brackets and parentheses, and never after a single capital initial
-    (such as 'Michael C. Frank') or a known abbreviation.
-    """
-    depth = 0
-    for i, ch in enumerate(rest):
-        if ch in "([":
-            depth += 1
-        elif ch in ")]":
-            depth = max(0, depth - 1)
-        elif ch == "." and depth == 0 and rest[i + 1:i + 2] == " ":
-            word = re.split(r"[\s(]", rest[:i])[-1]
-            if re.fullmatch(r"[A-Z]", word) or word in NOT_SENTENCE_END:
-                # 'et al. (Org)' continues the author line; 'et al. Study of'
-                # starts the description.
-                if not (word == "al" and rest[i + 2:i + 3] not in ("(", "")):
-                    continue
-                return rest[:i + 1], rest[i + 2:]  # keep the period of 'et al.'
-            return rest[:i], rest[i + 2:]
-    return rest, ""
 
 
 def youtube_info(url):
@@ -155,6 +132,13 @@ def infer_type(url, title, section):
     return "other"
 
 
+def icon_for(url, entry_type):
+    """The README icon an entry must carry."""
+    if entry_type in ("video", "playlist") or "youtube.com" in urlparse(url).netloc:
+        return "youtube"
+    return {"channel": "newsletter", "other": "article"}.get(entry_type, entry_type)
+
+
 def parse_readme(text):
     lines = text.splitlines()
     try:
@@ -180,18 +164,7 @@ def parse_readme(text):
             subsection = {"name": line[5:].strip(), "slug": slugify(line[5:])}
             section["subsections"].append(subsection)
             continue
-        # GitHub resource cards keep one exact markdown entry inside each cell.
-        # Presentation markup is excluded from the resource data.
-        if line.startswith("**["):
-            card = re.fullmatch(r"\*\*(\[[^\]]+\]\([^)\s]+\))\*\*: (.+)", line)
-            if not card:
-                sys.exit(f"error: malformed card entry: {line!r}")
-            line = f"- {card.group(1)}: {card.group(2)}"
-        if re.fullmatch(r"</?(?:table|tr)>|<td(?: [^>]*)?>|</td>", line):
-            continue
-        if re.fullmatch(r'<a href="[^"]+"><img [^>]+></a>(?:<br>)?', line):
-            continue
-        if not line.startswith("- ["):
+        if not line.startswith("- "):
             if line.strip():
                 sys.exit(f"error: unexpected line in reading list: {line!r}")
             continue
@@ -199,7 +172,7 @@ def parse_readme(text):
         raw_lines.append(line)
         m = ENTRY_RE.match(line)
         if not m:
-            sys.exit(f"error: entry does not match '- [Title](url): ...': {line!r}")
+            sys.exit(f"error: entry does not match '- <img ...> **[Title](url)**: note': {line!r}")
         title, url, rest = m.group("title"), m.group("url"), m.group("rest")
 
         also = []
@@ -210,15 +183,13 @@ def parse_readme(text):
                 {"label": a.group("label"), "url": a.group("url"), "paid": bool(a.group("paid"))}
                 for a in ALSO_ITEM_RE.finditer(also_raw)
             ]
-        author, description = split_author(body)
-
         yt = youtube_info(url)
         entry = {
             "id": len(entries) + 1,
             "title": title,
             "url": url,
-            "author": author,
-            "description": description,
+            "author": "",
+            "description": body,
             "also": also,
             "paid": "(paid)" in title,
             "section": section["slug"],
@@ -227,6 +198,7 @@ def parse_readme(text):
             "youtubeId": yt["id"] if yt and yt["kind"] == "video" else None,
             "host": urlparse(url).netloc.lower().removeprefix("www."),
         }
+        entry["icon"] = icon_for(url, entry["type"])
         entries.append(entry)
 
         rebuilt = rebuild_line(entry, rest)
@@ -238,8 +210,7 @@ def parse_readme(text):
 
 def rebuild_line(e, original_rest):
     """Rebuild the markdown line from parsed fields (used as a lossless check)."""
-    sep = " " if e["author"].endswith(".") else ". "
-    rest = e["author"] + (sep + e["description"] if e["description"] else "")
+    rest = e["description"]
     if e["also"]:
         also_raw = original_rest.split(ALSO_SPLIT, 1)[1]
         items = [f"[{a['label']}]({a['url']})" + (" (paid)" if a["paid"] else "") for a in e["also"]]
@@ -247,21 +218,24 @@ def rebuild_line(e, original_rest):
         if ", ".join(items) + "." != also_raw:
             return f"(also links not fully parsed: {also_raw})"
         rest += ALSO_SPLIT + also_raw
-    return f"- [{e['title']}]({e['url']}): {rest}"
+    img = f'<img src="assets/reading-list/icons/{e["icon"]}.svg" alt="{ICON_ALT[e["icon"]]}" height="20">'
+    return f"- {img} **[{e['title']}]({e['url']})**: {rest}"
 
 
 def validate(entries, raw_lines):
     problems = []
     if len(entries) != len(raw_lines):
-        problems.append(f"parsed {len(entries)} entries but found {len(raw_lines)} '- [' lines")
+        problems.append(f"parsed {len(entries)} entries but found {len(raw_lines)} '- ' lines")
     urls = [e["url"] for e in entries] + [a["url"] for e in entries for a in e["also"]]
     for u in urls:
         q = parse_qs(urlparse(u).query)
         if "t" in q or "start" in q or "#t=" in u:
             problems.append(f"timestamp in URL: {u}")
     for e in entries:
-        if not e["author"]:
-            problems.append(f"empty author: {e['title']}")
+        if not e["description"]:
+            problems.append(f"empty note: {e['title']}")
+        if not (ROOT / "assets/reading-list/icons" / f"{e['icon']}.svg").exists():
+            problems.append(f"missing icon file for {e['title']}: {e['icon']}.svg")
     return problems
 
 

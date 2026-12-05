@@ -12,7 +12,7 @@ python3 scripts/build-reading-list-site.py          # writes docs/data.json and 
 python3 scripts/build-reading-list-site.py check    # verify only
 ```
 
-The script accepts the original `- [Title](url): ...` entries and the visual card form `**[Title](url)**: ...`. It ignores the surrounding presentation table and normalizes each card to the original line before checking the exact title, URL, author, description and Also links.
+The script reads the compact entries `- <img ...icons/<type>.svg ...> **[Title](url)**: Short note. Also: ...`, checks that each icon matches the entry type, and rebuilds every line to confirm the exact title, URL, note and Also links.
 
 The price control follows the literal `(paid)` labels in the README. Unmarked entries have no such label. Availability and pricing are set by each source.
 
