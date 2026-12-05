@@ -486,8 +486,30 @@ Articles include:
 
 ## About and contributions
 
-Curated by **Ali Hashemi**, AI/ML researcher. See [alihashemi-ai.github.io](https://alihashemi-ai.github.io).
-Found an error or a useful resource? [Open an issue](https://github.com/AliHashemi-ai/awesome-llm-engineering/issues) with the link and a short explanation.
+### About
+
+I am **Ali Hashemi**, Ph.D. (TU Berlin), an AI/ML researcher working on LLM evaluation, benchmarking, model compression and efficient inference.
+
+This list collects resources I have read, watched or used, covering data, training, evaluation, inference and systems for LLMs. Each one is chosen for practical depth. Within every subsection, free resources come first and paid ones are labelled (paid).
+
+<p>
+<a href="https://alihashemi-ai.github.io"><img src="https://img.shields.io/badge/Website-0969da?style=flat&logo=googlechrome&logoColor=white" alt="Website"></a>
+<a href="https://www.linkedin.com/in/alihashemi-ai"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat" alt="LinkedIn"></a>
+<a href="https://github.com/AliHashemi-ai"><img src="https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white" alt="GitHub"></a>
+<a href="https://scholar.google.com/citations?user=rCcFTFgAAAAJ&hl=en"><img src="https://img.shields.io/badge/Google_Scholar-4285F4?style=flat&logo=googlescholar&logoColor=white" alt="Google Scholar"></a>
+<a href="https://orcid.org/0000-0003-4957-4630"><img src="https://img.shields.io/badge/ORCID-A6CE39?style=flat&logo=orcid&logoColor=white" alt="ORCID"></a>
+</p>
+
+### Contributing
+
+Suggestions and fixes are welcome.
+
+- **Suggest a resource or report a broken link:** [open an issue](https://github.com/AliHashemi-ai/awesome-llm-engineering/issues/new).
+- **Please include:** the link, the section it belongs in, one sentence on why it is useful, and whether it is free or paid.
+- **What gets in:** practical, high quality, publicly reachable, and linked without timestamps (no `t=` in video links).
+- **Pull requests** are welcome too. Keep each one to a few related entries, and run `python3 scripts/build-reading-list-site.py` so the explorer data stays in sync.
+
+If you find this list useful, a star helps others find it.
 
 ## License and attribution
 
