@@ -2,23 +2,27 @@
 """Build the interactive reading list explorer in docs/ from README.md.
 
 The README is the only source of truth. This script reads the
-"## Reading list" section (up to "## My notes"), parses every primary entry
-in the compact list form
+"## Reading list" section (up to "## My notes"). Each subsection holds one
+table with the columns Source (logo) | Resource | Type | Note, one row per entry:
 
-    - <img src="assets/reading-list/icons/<icon>.svg" alt="<Alt>" height="20"> **[Title](url)**: Short note. Also: [label](url), [label](url).
+    | <a href="URL"><img src="assets/reading-list/logos/<slug>.svg" alt="Name" title="Name" width="20" height="20"></a> | **[Title](URL)**<br>Also: [label](url), [label](url). | Type | Short note. |
 
-The icon must match the entry type (YouTube for videos, playlists and YouTube
-channels, a type icon otherwise).
+The logo is the source or publisher, chosen from the URL host by
+SOURCE_LOGOS. Entries with no recognisable source use a type icon from
+assets/reading-list/icons/. The Type word comes from type_label(). Rows
+are ordered free before paid, then by TYPE_GROUPS, keeping the original
+order inside each group.
 
-and writes:
+The script writes:
 
     docs/data.json  machine readable list (committed, served by GitHub Pages)
     docs/data.js    the same data as a script, so index.html also works
                     when opened straight from disk (file://)
 
-Every parsed entry is rebuilt back into a markdown line and compared with the
-original README line. If a single character differs, the build fails, so the
-site cannot silently drop or change an entry, a URL, a note or an Also link.
+Every parsed row is rebuilt from its parsed fields plus the logo, Type and
+order rules, and compared with the README. If a single character differs,
+the build fails, so the README cannot silently drift from the rules or lose
+an entry, a URL, a note or an Also link.
 
 Usage (from the repository root, Python 3.9+, standard library only):
 
@@ -40,14 +44,14 @@ DOCS = ROOT / "docs"
 START_HEADING = "## Reading list"
 END_HEADING = "## My notes"
 
-LINK_RE = re.compile(r"\[([^\]]+)\]\(([^)\s]+)\)")
-ENTRY_RE = re.compile(
-    r'^- <img src="assets/reading-list/icons/(?P<icon>[a-z]+)\.svg" alt="(?P<alt>[^"]+)" height="20"> '
-    r"\*\*\[(?P<title>[^\]]+)\]\((?P<url>[^)\s]+)\)\*\*: (?P<rest>.+)$"
+TABLE_HEAD = "| Source | Resource | Type | Note |"
+TABLE_RULE = "|:-:|:---|:---|:---|"
+ROW_RE = re.compile(
+    r'^\| <a href="(?P<href>[^"]+)"><img src="assets/reading-list/(?P<dir>logos|icons)/(?P<slug>[a-z]+)\.svg" '
+    r'alt="(?P<alt>[^"]+)" title="(?P<alt2>[^"]+)" width="20" height="20"></a> '
+    r"\| \*\*\[(?P<title>[^\]]+)\]\((?P<url>[^)\s]+)\)\*\*(?:<br>Also: (?P<also>.+?))? "
+    r"\| (?P<label>[A-Za-z ]+) \| (?P<note>.+) \|$"
 )
-ICON_ALT = {"youtube": "YouTube", "course": "Course", "paper": "Paper", "book": "Book",
-            "documentation": "Documentation", "repository": "Repository", "newsletter": "Newsletter", "article": "Article"}
-ALSO_SPLIT = " Also: "
 ALSO_ITEM_RE = re.compile(r"\[(?P<label>[^\]]+)\]\((?P<url>[^)\s]+)\)(?P<paid> \(paid\))?")
 
 TYPE_LABELS = {
@@ -62,12 +66,58 @@ TYPE_LABELS = {
     "other": "Other",
 }
 
+# Source logos (assets/reading-list/logos/<slug>.svg), matched on the URL host.
+# Glyphs from Simple Icons (CC0); monograms where Simple Icons has no logo or
+# its wordmark is unreadable at 20px. Brands belong to their owners.
+SOURCE_LOGOS = [
+    ("youtube", "YouTube", lambda h, p: h in ("youtube.com", "youtu.be")),
+    ("arxiv", "arXiv", lambda h, p: h == "arxiv.org"),
+    ("github", "GitHub", lambda h, p: h == "github.com"),
+    ("huggingface", "Hugging Face", lambda h, p: h in ("huggingface.co", "hf.co")),
+    ("nvidia", "NVIDIA", lambda h, p: h == "nvidia.com" or h.endswith(".nvidia.com")),
+    ("deeplearningai", "DeepLearning.AI", lambda h, p: h == "deeplearning.ai"),
+    ("stanford", "Stanford", lambda h, p: h == "stanford.edu" or h.endswith(".stanford.edu")),
+    ("harvard", "Harvard", lambda h, p: h == "harvard.edu" or h.endswith(".harvard.edu")),
+    ("anthropic", "Anthropic", lambda h, p: h == "anthropic.com"),
+    ("pytorch", "PyTorch", lambda h, p: h == "pytorch.org" or h.endswith(".pytorch.org")),
+    ("deepmind", "Google DeepMind", lambda h, p: h == "storage.googleapis.com" and p.startswith("/deepmind-media/")),
+    ("vllm", "vLLM", lambda h, p: h == "vllm.ai" or h.endswith(".vllm.ai")),
+    ("oreilly", "O'Reilly", lambda h, p: h == "oreilly.com"),
+    ("manning", "Manning", lambda h, p: h == "manning.com"),
+    ("springer", "Springer", lambda h, p: h == "link.springer.com"),
+    ("substack", "Substack", lambda h, p: h.endswith(".substack.com")),
+    ("zenodo", "Zenodo", lambda h, p: h == "zenodo.org"),
+]
+# Fallback type icons (assets/reading-list/icons/<slug>.svg) by explorer type.
+FALLBACK_ICONS = {
+    "course": ("course", "Course"), "paper": ("paper", "Paper"), "book": ("book", "Book"),
+    "documentation": ("documentation", "Documentation"), "repository": ("repository", "Repository"),
+    "channel": ("newsletter", "Newsletter"), "other": ("article", "Article"),
+}
+
+# Type column words and the order groups used inside each subsection.
+TYPE_GROUPS = [
+    ("Course", "Playlist"),
+    ("Video", "Podcast", "Channel"),
+    ("Paper",),
+    ("Blog", "Guide", "Tutorial", "Leaderboard", "Shared task", "Project", "Newsletter"),
+    ("Docs",),
+    ("Repo",),
+    ("Book",),
+]
+GROUP_OF = {label: i for i, group in enumerate(TYPE_GROUPS) for label in group}
+
 
 def slugify(text):
     """GitHub style heading anchor, so #hash links match the README."""
     s = text.strip().lower()
     s = re.sub(r"[^\w\- ]", "", s)
     return s.replace(" ", "-")
+
+
+def host_path(url):
+    p = urlparse(url)
+    return p.netloc.lower().removeprefix("www."), p.path
 
 
 def youtube_info(url):
@@ -87,7 +137,7 @@ def youtube_info(url):
 
 
 def infer_type(url, title, section):
-    """Type from the URL, the title and the README section only.
+    """Explorer type from the URL, the title and the README section only.
 
     Anything that cannot be supported from those is 'other'.
     """
@@ -132,11 +182,57 @@ def infer_type(url, title, section):
     return "other"
 
 
-def icon_for(url, entry_type):
-    """The README icon an entry must carry."""
-    if entry_type in ("video", "playlist") or "youtube.com" in urlparse(url).netloc:
-        return "youtube"
-    return {"channel": "newsletter", "other": "article"}.get(entry_type, entry_type)
+def source_logo(url, entry_type):
+    """(directory, slug, display name) of the one image shown for an entry."""
+    host, path = host_path(url)
+    for slug, name, match in SOURCE_LOGOS:
+        if match(host, path):
+            return "logos", slug, name
+    slug, name = FALLBACK_ICONS[entry_type]
+    return "icons", slug, name
+
+
+def type_label(url, title, section, entry_type, note):
+    """Short word for the Type column, from the URL, title, section and note."""
+    host, path = host_path(url)
+    if entry_type == "channel":
+        return "Channel" if "youtube.com" in host else "Newsletter"
+    if entry_type == "paper" and section == "Books":
+        return "Book"
+    simple = {"video": "Video", "playlist": "Playlist", "course": "Course", "paper": "Paper",
+              "book": "Book", "documentation": "Docs", "repository": "Repo"}
+    if entry_type in simple:
+        return simple[entry_type]
+    if re.search(r"\b(Playbook|Handbook|Guidebook|Guide)\b", title):
+        return "Guide"
+    if "leaderboard" in note.lower() or "leaderboard" in path.lower():
+        return "Leaderboard"
+    if host == "zenodo.org" and "textbook" in note.lower():
+        return "Book"
+    if host == "www2.statmt.org":
+        return "Shared task"
+    if host.endswith(".github.io"):
+        return "Project"
+    if host == "fast.ai":
+        return "Tutorial"
+    if host == "the-information-bottleneck.com":
+        return "Podcast"
+    return "Blog"
+
+
+def sort_key(e):
+    return (e["paid"], GROUP_OF[e["label"]], e["_pos"])
+
+
+def render_row(e):
+    d, slug, name = e["_logo"]
+    img = (f'<a href="{e["url"]}"><img src="assets/reading-list/{d}/{slug}.svg" alt="{name}" title="{name}" '
+           f'width="20" height="20"></a>')
+    resource = f"**[{e['title']}]({e['url']})**"
+    if e["also"]:
+        items = [f"[{a['label']}]({a['url']})" + (" (paid)" if a["paid"] else "") for a in e["also"]]
+        resource += "<br>Also: " + ", ".join(items) + "."
+    return f"| {img} | {resource} | {e['label']} | {e['description']} |"
 
 
 def parse_readme(text):
@@ -152,90 +248,93 @@ def parse_readme(text):
     intro = " ".join(l for l in block[1:first_h3]
                      if l and not l.startswith(("<", "[", "**", "- ")))
 
-    sections, entries, raw_lines = [], [], []
+    sections, entries, raw_rows = [], [], []
     section = subsection = None
+    group = []
+
+    def close_group():
+        if group and [e["_pos"] for e in sorted(group, key=sort_key)] != [e["_pos"] for e in group]:
+            where = section["name"] + (" / " + subsection["name"] if subsection else "")
+            sys.exit(f"error: rows in {where} are not ordered free before paid, then by type group")
+        group.clear()
+
     for line in block[first_h3:]:
         if line.startswith("### "):
+            close_group()
             section = {"name": line[4:].strip(), "slug": slugify(line[4:]), "subsections": []}
             sections.append(section)
             subsection = None
             continue
         if line.startswith("#### "):
+            close_group()
             subsection = {"name": line[5:].strip(), "slug": slugify(line[5:])}
             section["subsections"].append(subsection)
             continue
-        if not line.startswith("- "):
+        if line in (TABLE_HEAD, TABLE_RULE):
+            continue
+        if not line.startswith("| "):
             if line.strip():
                 sys.exit(f"error: unexpected line in reading list: {line!r}")
             continue
 
-        raw_lines.append(line)
-        m = ENTRY_RE.match(line)
+        raw_rows.append(line)
+        m = ROW_RE.match(line)
         if not m:
-            sys.exit(f"error: entry does not match '- <img ...> **[Title](url)**: note': {line!r}")
-        title, url, rest = m.group("title"), m.group("url"), m.group("rest")
-
-        also = []
-        body = rest
-        if ALSO_SPLIT in rest:
-            body, also_raw = rest.split(ALSO_SPLIT, 1)
-            also = [
-                {"label": a.group("label"), "url": a.group("url"), "paid": bool(a.group("paid"))}
-                for a in ALSO_ITEM_RE.finditer(also_raw)
-            ]
+            sys.exit(f"error: row does not match the logo | Resource | Type | Note format: {line!r}")
+        title, url, note = m.group("title"), m.group("url"), m.group("note")
+        also = [
+            {"label": a.group("label"), "url": a.group("url"), "paid": bool(a.group("paid"))}
+            for a in ALSO_ITEM_RE.finditer(m.group("also") or "")
+        ]
+        etype = infer_type(url, title, section["name"])
         yt = youtube_info(url)
         entry = {
             "id": len(entries) + 1,
             "title": title,
             "url": url,
             "author": "",
-            "description": body,
+            "description": note,
             "also": also,
             "paid": "(paid)" in title,
             "section": section["slug"],
             "subsection": subsection["slug"] if subsection else None,
-            "type": infer_type(url, title, section["name"]),
+            "type": etype,
+            "label": type_label(url, title, section["name"], etype, note),
             "youtubeId": yt["id"] if yt and yt["kind"] == "video" else None,
             "host": urlparse(url).netloc.lower().removeprefix("www."),
+            "_pos": len(entries),
         }
-        entry["icon"] = icon_for(url, entry["type"])
+        entry["_logo"] = source_logo(url, etype)
+        d, slug, name = entry["_logo"]
+        entry["logo"] = f"assets/reading-list/{d}/{slug}.svg"
+        entry["source"] = name if d == "logos" else None
         entries.append(entry)
+        group.append(entry)
 
-        rebuilt = rebuild_line(entry, rest)
+        rebuilt = render_row(entry)
         if rebuilt != line:
-            sys.exit(f"error: round trip failed\n  README: {line}\n  parsed: {rebuilt}")
+            sys.exit(f"error: round trip failed\n  README: {line}\n  rebuilt: {rebuilt}")
+    close_group()
 
-    return intro, sections, entries, raw_lines
-
-
-def rebuild_line(e, original_rest):
-    """Rebuild the markdown line from parsed fields (used as a lossless check)."""
-    rest = e["description"]
-    if e["also"]:
-        also_raw = original_rest.split(ALSO_SPLIT, 1)[1]
-        items = [f"[{a['label']}]({a['url']})" + (" (paid)" if a["paid"] else "") for a in e["also"]]
-        # The joining text between Also links must be exactly ', ' and a final '.'.
-        if ", ".join(items) + "." != also_raw:
-            return f"(also links not fully parsed: {also_raw})"
-        rest += ALSO_SPLIT + also_raw
-    img = f'<img src="assets/reading-list/icons/{e["icon"]}.svg" alt="{ICON_ALT[e["icon"]]}" height="20">'
-    return f"- {img} **[{e['title']}]({e['url']})**: {rest}"
+    for e in entries:
+        del e["_pos"], e["_logo"]
+    return intro, sections, entries, raw_rows
 
 
-def validate(entries, raw_lines):
+def validate(entries, raw_rows):
     problems = []
-    if len(entries) != len(raw_lines):
-        problems.append(f"parsed {len(entries)} entries but found {len(raw_lines)} '- ' lines")
+    if len(entries) != len(raw_rows):
+        problems.append(f"parsed {len(entries)} entries but found {len(raw_rows)} table rows")
     urls = [e["url"] for e in entries] + [a["url"] for e in entries for a in e["also"]]
     for u in urls:
         q = parse_qs(urlparse(u).query)
-        if "t" in q or "start" in q or "#t=" in u:
-            problems.append(f"timestamp in URL: {u}")
+        if "t" in q or "start" in q or "index" in q or "#t=" in u:
+            problems.append(f"timestamp or index in URL: {u}")
     for e in entries:
         if not e["description"]:
             problems.append(f"empty note: {e['title']}")
-        if not (ROOT / "assets/reading-list/icons" / f"{e['icon']}.svg").exists():
-            problems.append(f"missing icon file for {e['title']}: {e['icon']}.svg")
+        if not (ROOT / e["logo"]).exists():
+            problems.append(f"missing logo file for {e['title']}: {e['logo']}")
     return problems
 
 
@@ -245,8 +344,8 @@ def main():
                     help="build (default) writes docs/data.json and docs/data.js; check only verifies")
     args = ap.parse_args()
 
-    intro, sections, entries, raw_lines = parse_readme(README.read_text(encoding="utf-8"))
-    problems = validate(entries, raw_lines)
+    intro, sections, entries, raw_rows = parse_readme(README.read_text(encoding="utf-8"))
+    problems = validate(entries, raw_rows)
     if problems:
         sys.exit("error:\n  " + "\n  ".join(problems))
 
@@ -264,10 +363,14 @@ def main():
     }
 
     counts = {t: sum(1 for e in entries if e["type"] == t) for t in TYPE_LABELS}
+    logos = {}
+    for e in entries:
+        logos[e["logo"].rsplit("/", 1)[1][:-4]] = logos.get(e["logo"].rsplit("/", 1)[1][:-4], 0) + 1
     print(f"entries: {len(entries)}")
     print(f"sections: {len(sections)}, subsections: {sum(len(s['subsections']) for s in sections)}")
     print(f"paid: {sum(e['paid'] for e in entries)}, also links: {sum(len(e['also']) for e in entries)}")
     print("types: " + ", ".join(f"{k} {v}" for k, v in counts.items()))
+    print(f"source logos: {sum(1 for e in entries if e['source'])}, type icon fallbacks: {sum(1 for e in entries if not e['source'])}")
 
     if args.mode == "check":
         print("check only, nothing written")
