@@ -153,6 +153,20 @@ a { color: inherit; }
 .detail li .sw { display: inline-block; width: 0.55rem; height: 0.55rem; border-radius: 50%; background: var(--c); margin-right: 0.4rem; vertical-align: 0.05em; }
 .detail li button:hover, .detail li button:focus-visible { color: var(--accent); }
 .detail li .why { display: block; color: var(--muted); font-size: 0.76rem; }
+/* Resource rows: the title opens the resource in a new tab; the target button shows it in the graph. */
+.detail li.res .why { padding-right: 2.1rem; }
+.detail .res-row { display: flex; align-items: flex-start; gap: 0.4rem; }
+.detail .res-link { flex: 1; min-width: 0; color: var(--ink); text-decoration: underline; text-decoration-color: var(--rule-strong); text-underline-offset: 0.18em; overflow-wrap: anywhere; }
+.detail .res-link:hover, .detail .res-link:focus-visible { color: var(--accent); text-decoration-color: currentColor; }
+.detail .res-link .ext { display: inline-block; width: 0.8em; height: 0.8em; margin-left: 0.25em; vertical-align: -0.05em; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; opacity: 0.55; }
+.detail .res-link:hover .ext, .detail .res-link:focus-visible .ext { opacity: 1; }
+.detail .show-in-graph {
+  all: unset; box-sizing: border-box; flex: none; display: inline-grid; place-items: center; width: 1.7rem; height: 1.7rem; margin-top: -0.2rem;
+  border: 1px solid var(--rule); border-radius: 50%; color: var(--muted); cursor: pointer; background: var(--surface-solid);
+}
+.detail .show-in-graph svg { width: 0.95rem; height: 0.95rem; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; }
+.detail .show-in-graph:hover, .detail .show-in-graph:focus-visible { color: var(--accent); border-color: var(--accent); background: var(--accent-soft); }
+.detail .show-in-graph:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 .detail .close { position: absolute; top: 0.6rem; right: 0.6rem; font: inherit; font-size: 1.1rem; line-height: 1; background: none; border: 0; color: var(--muted); cursor: pointer; padding: 0.2rem 0.4rem; }
 
 .legend { right: 1.1rem; bottom: 1.1rem; padding: 0.5rem 0.85rem; display: flex; flex-wrap: nowrap; align-items: center; gap: 0.9rem; font-size: 0.78rem; color: var(--ink-2); white-space: nowrap; }

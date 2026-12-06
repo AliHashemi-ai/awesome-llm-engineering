@@ -581,6 +581,8 @@
     }
     draw();
   }
+  var ICON_EXT = '<svg class="ext" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 5h5v5M19 5l-8 8M18 14v4a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h4"/></svg>';
+  var ICON_TARGET = '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="6.5"/><circle cx="12" cy="12" r="2.2"/><path d="M12 2.5v3M12 18.5v3M2.5 12h3M18.5 12h3"/></svg>';
   function renderDetail(n) {
     var groups = {};
     nb[n.id].forEach(function (m) {
@@ -600,7 +602,15 @@
       if (!groups[g]) return;
       var items = groups[g].sort(function (a, b) { return (b.o.degree - a.o.degree) || a.o.label.localeCompare(b.o.label); });
       html += "<h3>" + esc(g) + " (" + items.length + ")</h3><ul>" + items.slice(0, 80).map(function (it) {
-        return '<li><button type="button" data-id="' + esc(it.o.id) + '"><span class="sw" style="--c:' + colorOf(it.o) + '"></span>' + esc(it.o.label) + '</button><span class="why">' + esc(it.reason) + "</span></li>";
+        var sw = '<span class="sw" style="--c:' + colorOf(it.o) + '"></span>';
+        if (it.o.kind === "resource" && /^https?:\/\//i.test(it.o.url || "")) {
+          // A resource opens directly in a new tab; the small target button shows it in the graph instead.
+          return '<li class="res"><div class="res-row"><a class="res-link" href="' + esc(it.o.url) + '" target="_blank" rel="noopener noreferrer">' + sw +
+            '<span class="res-title">' + esc(it.o.label) + "</span>" + ICON_EXT + "</a>" +
+            '<button type="button" class="show-in-graph" data-id="' + esc(it.o.id) + '" aria-label="Show in graph" title="Show in graph">' + ICON_TARGET + "</button></div>" +
+            '<span class="why">' + esc(it.reason) + "</span></li>";
+        }
+        return '<li><button type="button" data-id="' + esc(it.o.id) + '">' + sw + esc(it.o.label) + '</button><span class="why">' + esc(it.reason) + "</span></li>";
       }).join("") + (items.length > 80 ? "<li>and " + (items.length - 80) + " more</li>" : "") + "</ul>";
     });
     detail.innerHTML = html;
