@@ -399,10 +399,10 @@ def main():
         encoding="utf-8",
     )
     print("wrote docs/data.json and docs/data.js")
-    # Rebuild the knowledge graph (docs/graph-data.js) from the new data.
+    # Rebuild the knowledge graph (graph-data.js, graph.json) and its README preview image from the new data.
     if graph_script.exists():
         sys.stdout.flush()
-        r = subprocess.run([sys.executable, str(graph_script)])
+        r = subprocess.run([sys.executable, str(graph_script), "preview"])
         if r.returncode:
             sys.exit(r.returncode)
 

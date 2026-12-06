@@ -3,26 +3,30 @@
 
 Nodes: the topics and subsections of the Reading list, every resource (with its
 exact URL), and shared concepts (methods, tools) and organizations that link
-resources across topics. Every edge carries a reason.
+resources across topics. Every edge carries a reason that quotes the matched text.
 
 Graphify (https://github.com/Graphify-Labs/graphify, PyPI package `graphifyy`)
-is used for Leiden community detection, the most connected nodes and the
-standard graphify-format docs/graph.json, which `graphify query/explain/path
---graph docs/graph.json` can read. Graphify is optional: without it the page
-still builds and communities fall back to the topics.
+computes the communities (Leiden when graspologic is installed, otherwise its
+seeded Louvain; the page and data say which one ran) and the most connected
+nodes. docs/graph.json is written in Graphify's graph.json schema, so Graphify's
+query, explain and path commands can read it. Graphify is optional: without it
+the graph still rebuilds and keeps the communities from the last Graphify run.
 
 Writes:
-    docs/graph-data.js   data for docs/graph.html (works from file:// and GitHub Pages)
-    docs/graph.json      graphify graph.json (only when graphify is available)
+    docs/graph-data.js                       data for docs/graph.html (file:// and GitHub Pages)
+    docs/graph.json                          the same graph in Graphify's schema
+    docs/graph-preview.json                  which graph data the preview image was rendered from
+    assets/reading-list/knowledge-graph.png  README preview (preview mode only)
 
 Usage (from the repository root, Python 3.9+, standard library only):
 
     python3 scripts/build-knowledge-graph.py            # rebuild graph data
-    python3 scripts/build-knowledge-graph.py --preview  # also render the README preview image
-    python3 scripts/build-knowledge-graph.py check      # verify graph data matches docs/data.json
+    python3 scripts/build-knowledge-graph.py preview    # rebuild and render the README preview image
+    python3 scripts/build-knowledge-graph.py check      # verify every generated file matches docs/data.json
 
-To use graphify from a separate environment, point GRAPHIFY_PYTHON at its interpreter, e.g.
-    GRAPHIFY_PYTHON=/path/to/venv/bin/python python3 scripts/build-knowledge-graph.py
+build-reading-list-site.py runs the preview mode, so one command refreshes everything. Rendering
+needs Chrome or Chromium (CHROME_PATH to point at it); set SKIP_GRAPH_PREVIEW=1 to skip the image.
+To use Graphify from a separate environment, set GRAPHIFY_PYTHON to its interpreter.
 """
 
 import argparse
@@ -43,9 +47,11 @@ DATA = DOCS / "data.json"
 OUT_JS = DOCS / "graph-data.js"
 OUT_GRAPHIFY = DOCS / "graph.json"
 PREVIEW = ROOT / "assets" / "reading-list" / "knowledge-graph.png"
+PREVIEW_STAMP = DOCS / "graph-preview.json"  # sha256 of the graph-data.js the preview was rendered from
 
 # Shared concepts. Each: (id, label, kind, explorer search term, regex). A resource links to a
-# concept when its title, note or Also link labels match the regex (case-insensitive).
+# concept when its title, note or Also link labels match the regex (case-insensitive unless the pattern
+# says otherwise, e.g. (?-i:ZeRO)). Concepts also link to topics and subsections whose names match.
 CONCEPTS = [
     # Methods
     ("pretraining", "Pretraining", "method", "pretrain", r"\bpre-?train"),
@@ -54,7 +60,7 @@ CONCEPTS = [
     ("synthetic-data", "Synthetic data", "method", "synthetic", r"synthetic"),
     ("tokenization", "Tokenization", "method", "tokeniz", r"tokeni[sz]"),
     ("attention", "Attention", "method", "attention", r"attention"),
-    ("parallelism", "Parallelism and sharding", "method", "parallel", r"parallelism|\bfsdp\b|\bzero\b|data, tensor|tensor parallel|pipeline parallel|pipeline-parallel|sharding"),
+    ("parallelism", "Parallelism and sharding", "method", "parallel", r"parallelism|\bfsdp\b|(?-i:\bZeRO\b)|data, tensor|tensor parallel|pipeline parallel|pipeline-parallel|sharding"),
     ("moe", "Mixture of Experts", "method", "moe", r"mixture of experts|\bmoe\b|expert[- ]parallel|balancing experts"),
     ("fine-tuning", "Fine-tuning and SFT", "method", "fine-tun", r"fine-?tun|\bsft\b"),
     ("lora", "LoRA", "method", "lora", r"\blora\b|qlora"),
@@ -76,7 +82,7 @@ CONCEPTS = [
     ("agents", "Agents", "method", "agent", r"\bagents?\b|\bagentic\b"),
     ("tool-use", "Tool use and MCP", "method", "tool", r"tool[- ]?(use|using|calling)|function calling|\bmcp\b|model context protocol"),
     ("rag", "RAG", "method", "rag", r"\brag\b|retrieval"),
-    ("harness", "Agent harnesses", "method", "harness", r"harness"),
+    ("harness", "Agent harnesses", "method", "harness", r"agent harness|harness engineering|harness²|evolve the harness|coding-agent harness"),
     ("small-models", "Small models", "method", "small", r"small language model|\bslms?\b|small models|tiny llms|small llms|smol"),
     ("multimodal", "Multimodal and vision", "method", "vision", r"multimodal|multi-modal|vision|image|\bvlms?\b|flow matching|video generation"),
     # Tools
@@ -112,22 +118,24 @@ ORGS = [
 ]
 
 GITHUB_REPO = "https://github.com/AliHashemi-ai/awesome-llm-engineering"
+JS_HEADER = "// Generated by scripts/build-knowledge-graph.py from docs/data.json. Do not edit.\n"
 
 
 def explorer(**params):
     return "index.html#" + urllib.parse.urlencode(params)
 
 
-def text_fields(e):
-    also = " ".join(a["label"] for a in e.get("also", []))
-    return {"title": e["title"], "note": e["description"], "Also link": also}
-
-
-def match_reason(fields, rx, label):
-    for where, text in fields.items():
-        if text and re.search(rx, text, re.I):
-            return f'{where.capitalize() if where != "Also link" else "An Also link"} mentions {label}'
+def first_match(fields, rx):
+    """(where, matched text) for the first field whose text matches rx, else None."""
+    for where, text in fields:
+        m = re.search(rx, text or "", re.I)
+        if m:
+            return where, m.group(0)
     return None
+
+
+def reason(where, word):
+    return f'{where} mentions "{word}"'
 
 
 def build(data):
@@ -138,8 +146,8 @@ def build(data):
     def node(**kw):
         nodes.append(kw)
 
-    def edge(s, t, kind, reason):
-        edges.append({"source": s, "target": t, "kind": kind, "reason": reason})
+    def edge(s, t, kind, why):
+        edges.append({"source": s, "target": t, "kind": kind, "reason": why})
 
     for i, s in enumerate(sections):
         node(id=f"topic:{s['slug']}", label=s["name"], kind="topic", topic=s["slug"], order=i,
@@ -159,71 +167,149 @@ def build(data):
         else:
             edge(f"topic:{e['section']}", rid, "lists", f"Listed under {topic_of[e['section']]['name']}")
 
-    # Concepts and organizations: keep those that link at least two resources.
+    def groups():
+        for s in sections:
+            yield f"topic:{s['slug']}", "Topic name", s["name"], s["slug"]
+            for sub in s["subsections"]:
+                yield f"sub:{s['slug']}/{sub['slug']}", "Subsection name", sub["name"], s["slug"]
+
+    # Concepts: keep those that link at least two resources.
     for cid, label, kind, term, rx in CONCEPTS:
         links = []
         for e in data["entries"]:
-            why = match_reason(text_fields(e), rx, label)
-            if why:
-                links.append((e, why))
-        if len(links) >= 2:
-            topics = sorted({e["section"] for e, _ in links})
-            node(id=f"concept:{cid}", label=label, kind=kind, topic=None, url=explorer(q=term),
-                 note=f"{'Tool' if kind == 'tool' else 'Method'} shared by {len(links)} resources across {len(topics)} topic{'s' if len(topics) != 1 else ''}.",
-                 spans=topics)
-            for e, why in links:
-                edge(f"concept:{cid}", f"res:{e['id']}", "mentions", why)
+            hit = first_match([("Title", e["title"]), ("Note", e["description"]),
+                               ("An Also link", " ".join(a["label"] for a in e.get("also", [])))], rx)
+            if hit:
+                links.append((e, reason(*hit)))
+        if len(links) < 2:
+            continue
+        topics = sorted({e["section"] for e, _ in links})
+        node(id=f"concept:{cid}", label=label, kind=kind, topic=None, url=explorer(q=term),
+             note=f"{'Tool' if kind == 'tool' else 'Method'} shared by {len(links)} resources across {len(topics)} topic{'s' if len(topics) != 1 else ''}.",
+             spans=topics)
+        for e, why in links:
+            edge(f"concept:{cid}", f"res:{e['id']}", "mentions", why)
+        for gid, where, name, _ in groups():
+            hit = first_match([(where, name)], rx)
+            if hit:
+                edge(f"concept:{cid}", gid, "names", reason(*hit))
+
+    # Organizations and labs: matched on the URL host, or a name in the title or note.
     for oid, label, term, host_rule, rx in ORGS:
         links = []
         for e in data["entries"]:
             parsed = urllib.parse.urlparse(e["url"])
             host = parsed.netloc.lower().removeprefix("www.")
             if host_rule(host, parsed.path):
-                links.append((e, f"Published on {host}"))
+                where = host
+                if host == "github.com":
+                    where += "/" + parsed.path.strip("/").split("/")[0]
+                links.append((e, f"Published on {where}"))
             else:
-                why = match_reason({"title": e["title"], "note": e["description"]}, rx, label)
-                if why:
-                    links.append((e, why))
-        if len(links) >= 2:
-            topics = sorted({e["section"] for e, _ in links})
-            node(id=f"org:{oid}", label=label, kind="org", topic=None, url=explorer(q=term),
-                 note=f"Organization behind or named in {len(links)} resources across {len(topics)} topic{'s' if len(topics) != 1 else ''}.",
-                 spans=topics)
-            for e, why in links:
-                edge(f"org:{oid}", f"res:{e['id']}", "by", why)
+                hit = first_match([("Title", e["title"]), ("Note", e["description"])], rx)
+                if hit:
+                    links.append((e, reason(*hit)))
+        if len(links) < 2:
+            continue
+        topics = sorted({e["section"] for e, _ in links})
+        node(id=f"org:{oid}", label=label, kind="org", topic=None, url=explorer(q=term),
+             note=f"Organization behind or named in {len(links)} resources across {len(topics)} topic{'s' if len(topics) != 1 else ''}.",
+             spans=topics)
+        for e, why in links:
+            edge(f"org:{oid}", f"res:{e['id']}", "by", why)
     return nodes, edges
 
 
-def graphify_analysis(nodes, edges):
-    """Leiden communities, top hubs and a graphify graph.json, if graphify can be imported."""
+def graphify_communities(nodes, edges):
+    """Communities and hubs from Graphify, or None when Graphify cannot be imported."""
     try:
         from graphify.build import build_from_json
         from graphify.cluster import cluster
         from graphify.analyze import god_nodes
-        from graphify.export import to_json
     except ImportError:
         return None
-    file_type = {"resource": "document", "topic": "concept", "subsection": "concept", "method": "concept", "tool": "concept", "org": "concept"}
+    try:
+        import graspologic_native  # noqa: F401
+        algorithm = "Leiden"
+    except ImportError:
+        try:
+            from graspologic.partition import leiden  # noqa: F401
+            algorithm = "Leiden"
+        except ImportError:
+            algorithm = "Louvain"
     extraction = {
-        "nodes": [{"id": n["id"], "label": n["label"], "file_type": file_type[n["kind"]], "source_file": "README.md",
-                   "kind": n["kind"], "url": n["url"], "topic": n["topic"]} for n in nodes],
-        "edges": [{"source": e["source"], "target": e["target"], "relation": e["kind"],
-                   "confidence": "EXTRACTED" if e["kind"] in ("contains", "lists", "by") else "INFERRED",
+        "nodes": [{"id": n["id"], "label": n["label"], "file_type": "document" if n["kind"] == "resource" else "concept",
+                   "source_file": "README.md"} for n in nodes],
+        "edges": [{"source": e["source"], "target": e["target"], "relation": e["kind"], "confidence": "EXTRACTED",
                    "source_file": "README.md", "context": e["reason"]} for e in edges],
     }
     G = build_from_json(extraction, dedup=False)
     with tempfile.TemporaryDirectory() as tmp:
         communities = cluster(G, cache_dir=tmp)
-    hubs = god_nodes(G, top_n=12)
-    comm_of = {nid: cid for cid, members in communities.items() for nid in members}
-    to_json(G, communities, str(OUT_GRAPHIFY), force=True)
-    # The graph is derived from docs/data.json, not from a commit: drop the commit stamp so rebuilds are stable.
-    g = json.loads(OUT_GRAPHIFY.read_text(encoding="utf-8"))
-    g.pop("built_at_commit", None)
-    OUT_GRAPHIFY.write_text(json.dumps(g, ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf-8")
     import importlib.metadata as md
-    return {"community": comm_of, "hubs": [h.get("id") or h.get("label") for h in hubs],
-            "version": md.version("graphifyy"), "communities": len(communities)}
+    return {"community": {nid: cid for cid, members in communities.items() for nid in members},
+            "meta": {"version": md.version("graphifyy"), "algorithm": algorithm, "communities": len(communities),
+                     "hubs": [h.get("id") or h.get("label") for h in god_nodes(G, top_n=12)]}}
+
+
+def read_js(path):
+    text = path.read_text(encoding="utf-8")
+    return json.loads(text[text.index("{"):text.rindex("}") + 1])
+
+
+def generate(data, previous):
+    """All generated content as strings: (graph-data.js, graph.json, summary)."""
+    nodes, edges = build(data)
+    analysis = previous.get("analysis")
+    degree = {n["id"]: 0 for n in nodes}
+    for e in edges:
+        degree[e["source"]] += 1
+        degree[e["target"]] += 1
+    topic_index = {s["slug"]: i for i, s in enumerate(data["sections"])}
+    old_comm = previous.get("community", {})
+    for n in nodes:
+        n["degree"] = degree[n["id"]]
+        if analysis:
+            n["community"] = analysis["community"].get(n["id"], -1)
+        elif n["id"] in old_comm:
+            n["community"] = old_comm[n["id"]]
+        else:
+            n["community"] = topic_index.get(n["topic"], -1) if n["topic"] else -1
+    concepts = [n for n in nodes if n["kind"] in ("method", "tool", "org")]
+    meta = {
+        "generated_from": "docs/data.json",
+        "repo": GITHUB_REPO,
+        "topics": [{"slug": s["slug"], "name": s["name"], "count": s["count"]} for s in data["sections"]],
+        "counts": {k: sum(1 for n in nodes if n["kind"] == k) for k in ("topic", "subsection", "resource", "method", "tool", "org")},
+        "edges": len(edges),
+        "concepts_total": len(concepts),
+        "cross_topic_concepts": sum(1 for n in concepts if len(n.get("spans", [])) > 1),
+        "graphify": analysis["meta"] if analysis else previous.get("meta"),
+    }
+    js = JS_HEADER + "window.GRAPH_DATA = " + json.dumps({"meta": meta, "nodes": nodes, "edges": edges},
+                                                        ensure_ascii=False, separators=(",", ":")) + ";\n"
+    gmeta = meta["graphify"] or {}
+    graphify_json = {
+        "directed": False, "multigraph": False,
+        "graph": {"schema_version": 1, "graphify_version": gmeta.get("version"), "community_algorithm": gmeta.get("algorithm")},
+        "nodes": sorted(({"id": n["id"], "label": n["label"], "community": n["community"],
+                          "file_type": "document" if n["kind"] == "resource" else "concept", "kind": n["kind"],
+                          "norm_label": n["label"].lower(), "source_file": "README.md", "topic": n["topic"], "url": n["url"]}
+                         for n in nodes), key=lambda x: x["id"]),
+        "links": sorted(({"source": e["source"], "target": e["target"], "relation": e["kind"],
+                          "confidence": "INFERRED" if e["kind"] in ("mentions", "names") else "EXTRACTED",
+                          "confidence_score": 0.55 if e["kind"] in ("mentions", "names") else 1.0,
+                          "context": e["reason"], "source_file": "README.md"} for e in edges),
+                        key=lambda x: (x["source"], x["target"], x["relation"])),
+        "hyperedges": [],
+    }
+    gj = json.dumps(graphify_json, ensure_ascii=False, separators=(",", ":")) + "\n"
+    return js, gj, meta
+
+
+def sha256(path):
+    import hashlib
+    return hashlib.sha256(path.read_bytes()).hexdigest()
 
 
 def find_chrome():
@@ -235,28 +321,33 @@ def find_chrome():
 
 
 def render_preview():
+    """Render the README image from docs/graph.html?preview=1. Returns an error message or None."""
     chrome = find_chrome()
     if not chrome:
-        print("preview: no Chrome or Chromium found, skipped (set CHROME_PATH)")
-        return False
+        return "no Chrome or Chromium found (set CHROME_PATH, or SKIP_GRAPH_PREVIEW=1 to skip the image)"
     PREVIEW.parent.mkdir(parents=True, exist_ok=True)
+    tmp_png = PREVIEW.with_suffix(".tmp.png")
+    if tmp_png.exists():
+        tmp_png.unlink()
     with tempfile.TemporaryDirectory() as profile:
         url = (DOCS / "graph.html").as_uri() + "?preview=1"
-        subprocess.run([chrome, "--headless=new", "--disable-gpu", "--hide-scrollbars", f"--user-data-dir={profile}",
-                        "--force-device-scale-factor=2", "--window-size=1200,640", "--virtual-time-budget=20000",
-                        f"--screenshot={PREVIEW}", url], capture_output=True, timeout=180)
-    ok = PREVIEW.exists() and PREVIEW.stat().st_mtime > time.time() - 300
-    print(f"preview: {'wrote' if ok else 'FAILED to write'} {PREVIEW.relative_to(ROOT)}")
-    return ok
+        r = subprocess.run([chrome, "--headless=new", "--disable-gpu", "--hide-scrollbars", f"--user-data-dir={profile}",
+                            "--force-device-scale-factor=2", "--window-size=1280,640", "--virtual-time-budget=20000",
+                            f"--screenshot={tmp_png}", url], capture_output=True, timeout=240)
+    if not tmp_png.exists() or tmp_png.stat().st_size < 20000:
+        return f"Chrome did not write a preview (exit {r.returncode})"
+    tmp_png.replace(PREVIEW)
+    PREVIEW_STAMP.write_text(json.dumps({"image": "assets/reading-list/knowledge-graph.png",
+                                         "graph_data_sha256": sha256(OUT_JS)}, indent=1) + "\n", encoding="utf-8")
+    return None
 
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
-    ap.add_argument("mode", nargs="?", choices=["build", "check"], default="build")
-    ap.add_argument("--preview", action="store_true", help="also render assets/reading-list/knowledge-graph.png")
+    ap.add_argument("mode", nargs="?", choices=["build", "preview", "check"], default="build")
     args = ap.parse_args()
 
-    if args.mode == "build" and os.environ.get("GRAPHIFY_PYTHON") and not os.environ.get("_GRAPH_REEXEC"):
+    if args.mode != "check" and os.environ.get("GRAPHIFY_PYTHON") and not os.environ.get("_GRAPH_REEXEC"):
         try:
             import graphify  # noqa: F401
         except ImportError:
@@ -264,64 +355,48 @@ def main():
             sys.exit(subprocess.run([os.environ["GRAPHIFY_PYTHON"], __file__] + sys.argv[1:], env=env).returncode)
 
     data = json.loads(DATA.read_text(encoding="utf-8"))
-    nodes, edges = build(data)
+    previous = {}
+    if OUT_JS.exists():
+        old = read_js(OUT_JS)
+        previous = {"community": {n["id"]: n.get("community", -1) for n in old["nodes"]}, "meta": old["meta"].get("graphify")}
 
     if args.mode == "check":
-        if not OUT_JS.exists():
-            sys.exit("error: docs/graph-data.js missing; run python3 scripts/build-knowledge-graph.py")
-        payload = OUT_JS.read_text(encoding="utf-8")
-        current = json.loads(payload[payload.index("{"):payload.rindex("}") + 1])
-        want = {(n["id"], n["url"]) for n in nodes}
-        have = {(n["id"], n["url"]) for n in current["nodes"]}
-        want_e = {(e["source"], e["target"], e["kind"]) for e in edges}
-        have_e = {(e["source"], e["target"], e["kind"]) for e in current["edges"]}
-        if want != have or want_e != have_e:
-            sys.exit("error: docs/graph-data.js is out of date; run python3 scripts/build-knowledge-graph.py")
-        print(f"graph check: {len(current['nodes'])} nodes, {len(current['edges'])} edges, in sync with docs/data.json")
+        js, gj, meta = generate(data, previous)
+        problems = []
+        if not OUT_JS.exists() or OUT_JS.read_text(encoding="utf-8") != js:
+            problems.append("docs/graph-data.js")
+        if not OUT_GRAPHIFY.exists() or OUT_GRAPHIFY.read_text(encoding="utf-8") != gj:
+            problems.append("docs/graph.json")
+        stamp = json.loads(PREVIEW_STAMP.read_text(encoding="utf-8")) if PREVIEW_STAMP.exists() else {}
+        if not PREVIEW.exists() or not OUT_JS.exists() or stamp.get("graph_data_sha256") != sha256(OUT_JS):
+            problems.append("assets/reading-list/knowledge-graph.png (rendered from an older graph)")
+        if problems:
+            sys.exit("error: out of date: " + ", ".join(problems) + "; run python3 scripts/build-reading-list-site.py")
+        print(f"graph check: {len(read_js(OUT_JS)['nodes'])} nodes, {meta['edges']} edges, graph-data.js, graph.json and preview in sync")
         return
 
-    analysis = graphify_analysis(nodes, edges)
-    previous = {}
-    if not analysis and OUT_JS.exists():
-        # Without graphify, keep the communities and graphify metadata from the last graphify build.
-        old = OUT_JS.read_text(encoding="utf-8")
-        old = json.loads(old[old.index("{"):old.rindex("}") + 1])
-        previous = {"community": {n["id"]: n.get("community", -1) for n in old["nodes"]}, "meta": old["meta"].get("graphify")}
-    degree = {n["id"]: 0 for n in nodes}
-    for e in edges:
-        degree[e["source"]] += 1
-        degree[e["target"]] += 1
-    topic_index = {s["slug"]: i for i, s in enumerate(data["sections"])}
-    for n in nodes:
-        n["degree"] = degree[n["id"]]
-        if analysis:
-            n["community"] = analysis["community"].get(n["id"], -1)
-        elif n["id"] in previous.get("community", {}):
-            n["community"] = previous["community"][n["id"]]
-        else:
-            n["community"] = topic_index.get(n["topic"], -1) if n["topic"] else -1
-    cross = sum(1 for n in nodes if n["kind"] in ("method", "tool", "org") and len(n.get("spans", [])) > 1)
-    meta = {
-        "generated_from": "docs/data.json",
-        "repo": GITHUB_REPO,
-        "topics": [{"slug": s["slug"], "name": s["name"], "count": s["count"]} for s in data["sections"]],
-        "counts": {k: sum(1 for n in nodes if n["kind"] == k) for k in ("topic", "subsection", "resource", "method", "tool", "org")},
-        "edges": len(edges),
-        "cross_topic_concepts": cross,
-        "graphify": ({"version": analysis["version"], "communities": analysis["communities"], "hubs": analysis["hubs"]}
-                     if analysis else previous.get("meta")),
-    }
-    payload = json.dumps({"meta": meta, "nodes": nodes, "edges": edges}, ensure_ascii=False, separators=(",", ":"))
-    OUT_JS.write_text("// Generated by scripts/build-knowledge-graph.py from docs/data.json. Do not edit.\n"
-                      f"window.GRAPH_DATA = {payload};\n", encoding="utf-8")
+    nodes, edges = build(data)
+    analysis = graphify_communities(nodes, edges)
+    if analysis:
+        previous["analysis"] = analysis
+    js, gj, meta = generate(data, previous)
+    OUT_JS.write_text(js, encoding="utf-8")
+    OUT_GRAPHIFY.write_text(gj, encoding="utf-8")
     c = meta["counts"]
-    print(f"graph: {len(nodes)} nodes ({c['topic']} topics, {c['subsection']} subsections, {c['resource']} resources, "
-          f"{c['method']} methods, {c['tool']} tools, {c['org']} organizations), {len(edges)} edges, "
-          f"{cross} cross-topic concepts")
-    print("graphify:", f"{analysis['version']}, {analysis['communities']} communities, wrote docs/graph.json" if analysis
-          else "not available, kept the communities from the last graphify build (docs/graph.json not updated)")
-    if args.preview:
-        render_preview()
+    print(f"graph: {sum(c.values())} nodes ({c['topic']} topics, {c['subsection']} subsections, {c['resource']} resources, "
+          f"{c['method']} methods, {c['tool']} tools, {c['org']} organizations), {meta['edges']} edges, "
+          f"{meta['cross_topic_concepts']} of {meta['concepts_total']} concepts span several topics")
+    g = meta["graphify"] or {}
+    print("graphify:", f"{g.get('version')}, {g.get('communities')} communities ({g.get('algorithm')})" if analysis
+          else f"not available, kept the communities from the last Graphify run ({g.get('version')}, {g.get('algorithm')})")
+    if args.mode == "preview":
+        if os.environ.get("SKIP_GRAPH_PREVIEW") == "1":
+            print("preview: skipped (SKIP_GRAPH_PREVIEW=1)")
+            return
+        err = render_preview()
+        if err:
+            sys.exit(f"error: preview failed: {err}")
+        print(f"preview: wrote {PREVIEW.relative_to(ROOT)}")
 
 
 if __name__ == "__main__":

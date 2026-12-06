@@ -22,8 +22,9 @@
 <canvas id="graph" aria-label="Knowledge graph of the reading list. Use the search box or the topic list to explore it with a keyboard."></canvas>
 
 <header class="topbar">
-  <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true"></span>Awesome LLM Engineering</a>
+  <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true"></span><span class="brand-text">Awesome LLM Engineering</span></a>
   <nav class="topnav" aria-label="Site">
+    <button type="button" id="toggle-panel" class="ghost only-narrow" aria-controls="controls" aria-expanded="false">Filters</button>
     <a href="index.html">Explorer</a>
     <a href="https://github.com/AliHashemi-ai/awesome-llm-engineering#reading-list">README</a>
     <button type="button" id="theme" class="ghost" aria-label="Colour theme: match system">Auto</button>
@@ -45,7 +46,7 @@
     <span class="label">Colour</span>
     <div class="segmented" id="colormode" role="group" aria-label="Colour nodes by">
       <button type="button" data-mode="topic" aria-pressed="true">Topic</button>
-      <button type="button" data-mode="community" aria-pressed="false" title="Communities detected by Graphify (Leiden)">Community</button>
+      <button type="button" data-mode="community" aria-pressed="false" title="Communities computed by Graphify">Community</button>
     </div>
   </div>
 
@@ -59,17 +60,18 @@
 
   <div class="chips-head"><span class="label">Topics</span><button type="button" class="link" id="all-topics">Show all</button></div>
   <div class="chips" id="chips" role="group" aria-label="Filter by topic"></div>
+  <p class="howto">Scroll to zoom and drag to pan. Click a node to focus its neighbourhood, click it again to open it. Press <kbd>/</kbd> to search.</p>
+  <p class="built" id="built"></p>
 </aside>
 
 <aside class="panel detail" id="detail" aria-live="polite" hidden></aside>
 
 <div class="legend panel" id="legend" aria-label="Legend"></div>
-<p class="hint" id="hint">Scroll to zoom, drag to pan. Click a node to focus its neighbourhood, click again to open it.</p>
 <div class="tooltip" id="tooltip" role="tooltip" hidden></div>
 
 <div class="preview-title" aria-hidden="true">
-  <strong>Awesome LLM Engineering</strong>
-  <span id="preview-sub">knowledge graph of the reading list</span>
+  <span class="pt-k">Knowledge graph</span>
+  <span id="preview-sub">of the reading list</span>
 </div>
 
 <noscript><p class="noscript">This graph needs JavaScript. Browse the full list in the <a href="index.html">explorer</a> or the <a href="https://github.com/AliHashemi-ai/awesome-llm-engineering#reading-list">README</a>.</p></noscript>

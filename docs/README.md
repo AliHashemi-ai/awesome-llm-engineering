@@ -24,10 +24,13 @@ Links such as `#topic=agents&type=video` or `#inference-and-serving` open a filt
 
 ## Knowledge graph
 
-`graph.html` shows the reading list as an interactive graph: topics, subsections, every resource, and the methods, tools and labs that link resources across topics. Every link carries a reason. It uses the vendored d3 v7.9.0 in `vendor/` (ISC license in `vendor/d3-LICENSE.txt`), so it works offline and from `file://`.
+`graph.html` shows the reading list as an interactive graph: topics, subsections, every resource, and the methods, tools and labs that link resources across topics. Every link says why it exists, quoting the words that matched. It uses the vendored d3 v7.9.0 in `vendor/` (ISC license in `vendor/d3-LICENSE.txt`), so it works offline and from `file://`.
 
-- `graph-data.js`: the graph, **generated** from `data.json` by `scripts/build-knowledge-graph.py` (also run by `build-reading-list-site.py`).
-- `graph.json`: the same graph in [Graphify](https://github.com/Graphify-Labs/graphify) format, with Leiden communities. Query it with `graphify explain "vLLM" --graph docs/graph.json`.
-- `../assets/reading-list/knowledge-graph.png`: the README preview, rendered from `graph.html?preview=1` with `python3 scripts/build-knowledge-graph.py --preview` (needs Chrome or Chromium).
+- `graph-data.js`: the graph, **generated** from `data.json` by `scripts/build-knowledge-graph.py`.
+- `graph.json`: the same graph in [Graphify](https://github.com/Graphify-Labs/graphify)'s graph.json schema, so Graphify's `query`, `explain` and `path` commands can read it.
+- `graph-preview.json`: which graph data the README preview image was rendered from.
+- `../assets/reading-list/knowledge-graph.png`: the README preview, rendered from `graph.html?preview=1` in headless Chrome.
 
-Graphify is optional for rebuilding. Install it in a virtual environment and point the script at it, for example `GRAPHIFY_PYTHON=.venv/bin/python python3 scripts/build-knowledge-graph.py`. Without it, the graph still rebuilds and keeps the communities from the last Graphify run.
+`python3 scripts/build-reading-list-site.py` rebuilds all of these, and its `check` mode fails when any of them is out of date. To rebuild only the graph, run `python3 scripts/build-knowledge-graph.py preview`. The image needs Chrome or Chromium; set `CHROME_PATH` to point at it, or `SKIP_GRAPH_PREVIEW=1` to skip it.
+
+Communities come from Graphify: Leiden when its `leiden` extra (graspologic) is installed, otherwise its seeded Louvain. The page and `graph.json` record which algorithm ran. Graphify is optional. To use it from a separate environment, set `GRAPHIFY_PYTHON` to that environment's Python. Without it, the graph still rebuilds and keeps the communities from the last Graphify run.

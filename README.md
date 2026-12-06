@@ -21,7 +21,7 @@
 
 <a href="https://github.com/AliHashemi-ai/awesome-llm-engineering/blob/main/docs/graph.html"><img src="assets/reading-list/knowledge-graph.png" alt="Knowledge graph of the reading list: 12 topics and 211 resources, linked by shared methods, tools and labs" width="100%"></a>
 
-**Knowledge graph:** an [interactive map](https://github.com/AliHashemi-ai/awesome-llm-engineering/blob/main/docs/graph.html) of how the topics connect through shared methods, tools and labs, built with [Graphify](https://github.com/Graphify-Labs/graphify) (open `docs/graph.html` locally to search, filter and explore).
+**Knowledge graph:** how the topics connect through shared methods, tools and labs, built with [Graphify](https://github.com/Graphify-Labs/graphify). To explore it, download the repository and open `docs/graph.html` in a browser; on GitHub the link above shows its [source](https://github.com/AliHashemi-ai/awesome-llm-engineering/blob/main/docs/graph.html).
 
 [Interactive explorer in docs/index.html](https://github.com/AliHashemi-ai/awesome-llm-engineering/blob/main/docs/index.html) provides search, topic filters and card or list views. Prepared for local preview; GitHub Pages publication is pending.
 
@@ -510,7 +510,7 @@ Suggestions and fixes are welcome.
 - **Suggest a resource or report a broken link:** [open an issue](https://github.com/AliHashemi-ai/awesome-llm-engineering/issues/new).
 - **Please include:** the link, the section it belongs in, one sentence on why it is useful, and whether it is free or paid.
 - **What gets in:** practical, high quality, publicly reachable, and with no timestamps in video links.
-- **Pull requests** are welcome too. Keep each one to a few related entries, and run `python3 scripts/build-reading-list-site.py` so the explorer data and the knowledge graph stay in sync (`python3 scripts/build-knowledge-graph.py --preview` also refreshes the graph image).
+- **Pull requests** are welcome too. Keep each one to a few related entries, and run `python3 scripts/build-reading-list-site.py`; it refreshes the explorer data, the knowledge graph and its preview image.
 
 If you find this list useful, a star helps others find it.
 
