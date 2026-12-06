@@ -17,7 +17,7 @@
 
 ## Reading list
 
-**210 resources · 12 topics · 50 videos · 13 playlists**
+**211 resources · 12 topics · 50 videos · 13 playlists**
 
 [Interactive explorer in docs/index.html](https://github.com/AliHashemi-ai/awesome-llm-engineering/blob/main/docs/index.html) provides search, topic filters and card or list views. Prepared for local preview; GitHub Pages publication is pending.
 
@@ -27,7 +27,7 @@ Selected talks, papers, courses, books, documentation and tools, grouped by topi
 <tr>
 <td width="33%"><a href="#courses-and-lectures"><strong>Courses and Lectures</strong></a><br><sub>30 resources</sub></td>
 <td width="33%"><a href="#foundations-and-architecture"><strong>Foundations and Architecture</strong></a><br><sub>4 resources</sub></td>
-<td width="33%"><a href="#data-and-synthetic-data"><strong>Data and Synthetic Data</strong></a><br><sub>7 resources</sub></td>
+<td width="33%"><a href="#data-and-synthetic-data"><strong>Data and Synthetic Data</strong></a><br><sub>8 resources</sub></td>
 </tr>
 <tr>
 <td width="33%"><a href="#evaluation-and-benchmarking"><strong>Evaluation and Benchmarking</strong></a><br><sub>28 resources</sub></td>
@@ -120,6 +120,7 @@ Selected talks, papers, courses, books, documentation and tools, grouped by topi
 | <a href="https://arxiv.org/abs/2604.16380"><img src="assets/reading-list/logos/arxiv.svg" alt="arXiv" title="arXiv" width="20" height="20"></a> | **[Data Mixing for Large Language Models Pretraining: A Survey and Outlook](https://arxiv.org/abs/2604.16380)** | Paper | Survey of static and dynamic domain-sampling strategies for pretraining. |
 | <a href="https://huggingface.co/spaces/HuggingFaceFW/finephrase"><img src="assets/reading-list/logos/huggingface.svg" alt="Hugging Face" title="Hugging Face" width="20" height="20"></a> | **[The Synthetic Data Playbook: Generating Trillions of the Finest Tokens](https://huggingface.co/spaces/HuggingFaceFW/finephrase)** | Guide | Playbook for turning web text into synthetic pretraining data, with the FinePhrase mix. |
 | <a href="https://huggingface.co/blog/WillHeld/utilimax-and-medu"><img src="assets/reading-list/logos/huggingface.svg" alt="Hugging Face" title="Hugging Face" width="20" height="20"></a> | **[Optimizing Pretraining Data Mixes with LLM-Estimated Utility](https://huggingface.co/blog/WillHeld/utilimax-and-medu)** | Blog | Balancing utility, diversity and scale in pretraining mixes using LLM-estimated source utility. |
+| <a href="https://github.com/NVIDIA-NeMo/Curator"><img src="assets/reading-list/logos/github.svg" alt="GitHub" title="GitHub" width="20" height="20"></a> | **[NVIDIA NeMo Curator](https://github.com/NVIDIA-NeMo/Curator)** | Repo | Scalable, GPU-accelerated toolkit for filtering and de-duplicating large text and multimodal training data. |
 
 ### Evaluation and Benchmarking
 
