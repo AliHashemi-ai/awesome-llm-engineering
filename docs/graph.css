@@ -97,15 +97,15 @@ a { color: inherit; }
 
 .controls { top: 4rem; left: 1.1rem; width: 320px; max-height: calc(100vh - 5.2rem); overflow: auto; padding: 1.05rem 1.1rem 1.1rem; }
 .controls h1 { font-family: var(--serif); font-weight: 500; font-size: 1.45rem; line-height: 1.15; margin: 0 0 0.3rem; letter-spacing: -0.01em; }
-.lede { margin: 0 0 0.8rem; color: var(--muted); font-size: 0.86rem; }
+.lede { margin: 0 0 0.65rem; color: var(--muted); font-size: 0.86rem; }
 .stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0; margin: 0 0 0.9rem; border-top: 2px solid var(--ink); }
-.stats div { padding: 0.45rem 0 0.35rem; border-bottom: 1px solid var(--rule); }
-.stats dd { margin: 0; font-family: var(--serif); font-size: 1.35rem; line-height: 1.1; }
+.stats div { padding: 0.32rem 0 0.24rem; border-bottom: 1px solid var(--rule); }
+.stats dd { margin: 0; font-family: var(--serif); font-size: 1.2rem; line-height: 1.1; }
 .stats dt { font-family: var(--mono); font-size: 0.62rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
 
 .label { font-family: var(--mono); font-size: 0.66rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
 
-.search { position: relative; margin-bottom: 0.8rem; }
+.search { position: relative; margin-bottom: 0.7rem; }
 .search input {
   width: 100%; font: inherit; color: var(--ink); background: var(--surface-solid); border: 1px solid var(--rule-strong); border-radius: 10px; padding: 0.5rem 0.7rem;
 }
@@ -117,18 +117,19 @@ a { color: inherit; }
 .results .off { font-style: normal; font-family: var(--mono); font-size: 0.6rem; letter-spacing: 0.05em; text-transform: uppercase; color: var(--accent); margin-left: 0.3rem; }
 .results .none { padding: 0.4rem 0.5rem; color: var(--muted); font-size: 0.82rem; }
 
-.row { display: flex; align-items: center; justify-content: space-between; gap: 0.6rem; margin: 0 0 0.6rem; }
+.rows { display: flex; justify-content: space-between; gap: 0.6rem; margin: 0 0 0.2rem; }
+.row { display: flex; flex-direction: column; align-items: flex-start; gap: 0.25rem; margin: 0; }
 .segmented { display: inline-flex; border: 1px solid var(--rule-strong); border-radius: 8px; overflow: hidden; }
 .segmented button { font: inherit; font-size: 0.8rem; color: var(--ink-2); background: transparent; border: 0; border-right: 1px solid var(--rule); padding: 0.3rem 0.65rem; cursor: pointer; }
 .segmented button:last-child { border-right: 0; }
 .segmented button[aria-pressed="true"] { background: var(--ink); color: var(--paper); }
 
-.chips-head { display: flex; justify-content: space-between; align-items: baseline; margin: 0.9rem 0 0.45rem; }
+.chips-head { display: flex; justify-content: space-between; align-items: baseline; margin: 0.75rem 0 0.4rem; }
 .link { font: inherit; font-size: 0.78rem; color: var(--accent); background: none; border: 0; padding: 0; cursor: pointer; text-decoration: underline; text-underline-offset: 0.2em; }
-.chips { display: flex; flex-wrap: wrap; gap: 0.35rem; }
+.chips { display: flex; flex-wrap: wrap; gap: 0.28rem; }
 .chip {
-  display: inline-flex; align-items: center; gap: 0.4rem; font: inherit; font-size: 0.78rem; line-height: 1.1; color: var(--ink-2);
-  background: var(--surface-solid); border: 1px solid var(--rule); border-radius: 999px; padding: 0.32rem 0.6rem; cursor: pointer; text-align: left;
+  display: inline-flex; align-items: center; gap: 0.4rem; font: inherit; font-size: 0.75rem; line-height: 1.1; color: var(--ink-2);
+  background: var(--surface-solid); border: 1px solid var(--rule); border-radius: 999px; padding: 0.22rem 0.52rem; cursor: pointer; text-align: left;
 }
 .chip .dot { width: 0.6rem; height: 0.6rem; border-radius: 50%; background: var(--c); flex: none; }
 .chip .n { font-family: var(--mono); font-size: 0.68rem; color: var(--muted); margin-left: 0.1rem; }
@@ -162,9 +163,9 @@ a { color: inherit; }
 .legend .item { display: inline-flex; align-items: center; gap: 0.35rem; }
 .legend svg { width: 14px; height: 14px; }
 
-.howto { margin: 0.95rem 0 0; padding-top: 0.75rem; border-top: 1px solid var(--rule); font-size: 0.78rem; color: var(--muted); }
+.howto { margin: 0.75rem 0 0; padding-top: 0.6rem; border-top: 1px solid var(--rule); font-size: 0.78rem; color: var(--muted); }
 .howto kbd { font-family: var(--mono); font-size: 0.72rem; border: 1px solid var(--rule-strong); border-bottom-width: 2px; border-radius: 4px; padding: 0 0.3rem; }
-.built { margin: 0.45rem 0 0; font-size: 0.74rem; color: var(--muted); }
+.built { color: var(--muted); }
 .built a { color: var(--ink-2); }
 .only-narrow { display: none; }
 

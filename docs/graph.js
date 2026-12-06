@@ -146,7 +146,12 @@
     return Math.abs(dx) >= Math.abs(dy) * 0.6 ? (dx >= 0 ? "right" : "left") : (dy < 0 ? "up" : "down");
   }
   function labelWidth(n) { ctx.font = labelFont(n); return ctx.measureText(shortLabel(n)).width; }
-  function shortLabel(n) { return n.label.length > 46 ? n.label.slice(0, 44) + "…" : n.label; }
+  function shortLabel(n, max) {
+    max = max || 46;
+    if (n.label.length <= max) return n.label;
+    var cut = n.label.slice(0, max - 1), sp = cut.lastIndexOf(" ");
+    return (sp > max * 0.6 ? cut.slice(0, sp) : cut).replace(/[\s,:;.&]+$/, "") + "…";
+  }
 
   /* Fit a set of nodes into the free frame, including the labels that will be drawn. */
   function fit(list, duration) {
@@ -173,7 +178,7 @@
       var ex = extent(k);
       k = Math.min(fw / Math.max(1, ex[1] - ex[0]), fh / Math.max(1, (by1 - by0) + 70 / k));
     }
-    k = Math.max(0.1, Math.min(k, whole ? 1.5 : 2.8));
+    k = Math.max(0.1, Math.min(k, whole ? 1.5 : 1.6));
     var ex2 = extent(k), gx0 = ex2[0], gx1 = ex2[1];
     var cx = (gx0 + gx1) / 2, cy = (ys[0] + ys[ys.length - 1]) / 2; // size on trimmed bounds, centre on the full extent
     var t = d3.zoomIdentity.translate((f.x0 + f.x1) / 2, (f.y0 + f.y1) / 2).scale(k).translate(-cx, -cy);
@@ -253,7 +258,7 @@
     var order = nodes.filter(visible).sort(function (a, b) { return (dimmed(b) - dimmed(a)) || (a.r - b.r); });
     order.forEach(function (n) {
       var dim = dimmed(n), col = colorOf(n);
-      ctx.globalAlpha = dim ? 0.12 : 1;
+      ctx.globalAlpha = dim ? 0.08 : 1;
       shape(n, n.x, n.y, n.r);
       if (n.kind === "subsection") {
         ctx.fillStyle = css["--surface-solid"]; ctx.fill();
@@ -274,66 +279,120 @@
     renderLabels(order, k);
   }
 
+  /* Labels. Priorities: the selected or hovered node, topics, the neighbours of a focused node, then the
+     biggest hubs ranked by degree, then the rest. Every visible node (dots, hexagons, hubs) is an obstacle,
+     and each label gets a soft halo in the page colour so edges do not run through the text. A label is
+     only ever placed next to its own node; if no spot is free it is dropped, never moved away. */
+  var HUBS = 18, labelled = [];
   function renderLabels(order, k) {
     ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
     ctx.textBaseline = "middle";
+    labelled = [];
+    var fr = frame(), small = fr.y1 - fr.y0 < 380 || fr.x1 - fr.x0 < 300;
+    var hubRank = {};
+    order.filter(function (n) { return isConnector(n) && !dimmed(n); })
+      .sort(function (a, b) { return b.degree - a.degree; })
+      .forEach(function (n, i) { hubRank[n.id] = i; });
+    var neighbours = selected ? nb[selected.id].map(function (m) { return byId[m.id]; }).filter(visible)
+      .sort(function (a, b) { return b.degree - a.degree; }) : [];
+    var nbRank = {};
+    neighbours.forEach(function (n, i) { nbRank[n.id] = i; });
+
     var cands = [];
     order.forEach(function (n) {
       if (dimmed(n)) return;
-      var show;
-      if (PREVIEW) show = n.kind === "topic" || (isConnector(n) && n.degree >= 8);
-      else show = n.kind === "topic" ||
-        (isConnector(n) && (n.degree >= 3 || k > 1.6) && (k > 0.6 || n.degree >= 10 || focusSet)) ||
-        (n.kind === "subsection" && (k > 1.15 || (focusSet && focusSet.has(n.id)))) ||
-        (n.kind === "resource" && (k > 2.3 || n === hovered || n === selected || (focusSet && focusSet.size < 45) || (matchSet && matchSet.size < 25 && matchSet.has(n.id))));
-      if (show) cands.push({ n: n, pr: (n === selected || n === hovered) ? 0 : n.kind === "topic" ? 1 : isConnector(n) ? 2 : n.kind === "subsection" ? 3 : 4 });
+      var pr = -1, must = false;
+      if (n === selected || n === hovered) { pr = 0; must = true; }
+      else if (n.kind === "topic") { pr = 1; must = !small; }
+      else if (selected && n.id in nbRank) { pr = 2; must = nbRank[n.id] < 40; }
+      else if (isConnector(n) && hubRank[n.id] < HUBS) { pr = 3; must = !small || hubRank[n.id] < 6; }
+      else if (PREVIEW) pr = -1;
+      else if (isConnector(n) && (n.degree >= 3 || k > 1.6) && k > 0.6) pr = 4;
+      else if (n.kind === "subsection" && k > 1.15) pr = 5;
+      else if (n.kind === "resource" && (k > 2.3 || (matchSet && matchSet.size < 25 && matchSet.has(n.id)))) pr = 6;
+      if (pr >= 0) cands.push({ n: n, pr: pr, must: must });
     });
     cands.sort(function (a, b) { return (a.pr - b.pr) || (b.n.degree - a.n.degree); });
-    var fr = frame(), lx0 = PREVIEW ? 8 : fr.x0 - 16, lx1 = PREVIEW ? W - 8 : (narrow() ? W - 8 : fr.x1 + 16);
-    // Occupied areas: big node discs first, so labels never sit on top of topics or hubs.
-    var placed = [];
-    order.forEach(function (n) {
-      if (n.kind === "topic" || (isConnector(n) && n.degree >= 6) || n === selected) {
-        var p = transform.apply([n.x, n.y]), rr = n.r * transform.k + 2;
-        placed.push([p[0] - rr, p[1] - rr, p[0] + rr, p[1] + rr, n.id]);
-      }
+
+    var lx0 = PREVIEW ? 8 : fr.x0 - 16, lx1 = PREVIEW ? W - 8 : (narrow() ? W - 8 : fr.x1 + 16);
+    var ly0 = PREVIEW ? 8 : (narrow() ? fr.y0 - 6 : 8), ly1 = PREVIEW ? H - 8 : (narrow() ? fr.y1 + 6 : H - 8);
+    // Obstacles: every visible node as a box on screen, with the big ones marked hard.
+    var discs = order.map(function (n) {
+      var p = transform.apply([n.x, n.y]), rr = n.r * transform.k * (n.kind === "org" ? 1.2 : n.kind === "method" ? 1.3 : 1) + 1.5;
+      return { id: n.id, x0: p[0] - rr, y0: p[1] - rr, x1: p[0] + rr, y1: p[1] + rr,
+               hard: n.kind === "topic" || n === selected || (isConnector(n) && n.degree >= 6), w: dimmed(n) ? 0.15 : 1 };
     });
-    // Topic names also try to keep off the smaller dots: of the free spots, the one covering the fewest wins.
-    var dots = order.filter(function (n) { return n.kind !== "topic"; }).map(function (n) { return transform.apply([n.x, n.y]); });
-    function dotsUnder(bx) {
+    var placed = [];
+    function hit(a, b) { return a[0] < b[2] && a[2] > b[0] && a[1] < b[3] && a[3] > b[1]; }
+    function cost(bx, self, must) {
+      if (bx[0] < lx0 || bx[2] > lx1 || bx[1] < ly0 || bx[3] > ly1) return Infinity;
+      if (placed.some(function (o) { return hit(bx, o); })) return Infinity;
       var c = 0;
-      dots.forEach(function (d) { if (d[0] > bx[0] - 3 && d[0] < bx[2] + 3 && d[1] > bx[1] - 3 && d[1] < bx[3] + 3) c++; });
+      for (var i = 0; i < discs.length; i++) {
+        var d = discs[i];
+        if (d.id === self || !hit(bx, [d.x0, d.y0, d.x1, d.y1])) continue;
+        if (d.hard && d.w === 1) { if (!must) return Infinity; c += 8; continue; } // required labels may graze a hub
+        c += d.w;
+      }
       return c;
     }
     cands.forEach(function (c) {
-      var n = c.n, p = transform.apply([n.x, n.y]), txt = shortLabel(n);
+      var n = c.n, p = transform.apply([n.x, n.y]), txt = shortLabel(n, small && n.kind !== "topic" ? 26 : 46);
       ctx.font = labelFont(n);
-      var fs = parseFloat(ctx.font.match(/(\d+(?:\.\d+)?)px/)[1]), w = ctx.measureText(txt).width, rr = n.r * transform.k, h = fs * 0.66;
-      var right = [p[0] + rr + 5, p[1]], left = [p[0] - rr - 5 - w, p[1]], up = [p[0] - w / 2, p[1] - rr - h - 3], down = [p[0] - w / 2, p[1] + rr + h + 3];
-      var spots = [right, left, up, down];
+      var fs = parseFloat(ctx.font.match(/(\d+(?:\.\d+)?)px/)[1]), w = ctx.measureText(txt).width, h = fs * 0.62 + 2;
+      var rr = n.r * transform.k * (n.kind === "method" ? 1.3 : n.kind === "org" ? 1.2 : 1);
+      function spot(dx, dy, g) { // dx, dy: direction; g: gap from the node edge
+        var x = dx > 0 ? p[0] + rr + g : dx < 0 ? p[0] - rr - g - w : p[0] - w / 2;
+        var y = dy > 0 ? p[1] + rr + g + h : dy < 0 ? p[1] - rr - g - h : p[1];
+        if (dx && dy) y = p[1] + dy * (rr * 0.7 + h);
+        return [x, y];
+      }
+      var dirs = [[1, 0], [-1, 0], [0, -1], [0, 1], [1, -1], [1, 1], [-1, -1], [-1, 1]];
       if (n.kind === "topic") {
-        // Put the topic name on the side facing away from its own cluster.
-        spots = { right: [right, up, down, left], left: [left, up, down, right], up: [up, right, left, down], down: [down, right, left, up] }[n.side || "right"];
+        var face = { right: [1, 0], left: [-1, 0], up: [0, -1], down: [0, 1] }[n.side || "right"];
+        dirs = [face].concat(dirs.filter(function (d) { return d[0] !== face[0] || d[1] !== face[1]; }));
+        if (small || narrow()) dirs = dirs.slice(0, 4);
       }
-      var box = null, x = 0, y = 0, best = Infinity;
-      for (var si = 0; si < spots.length && best > 0; si++) {
-        var bx = [spots[si][0] - 2, spots[si][1] - h, spots[si][0] + w + 2, spots[si][1] + h];
-        if (bx[2] > lx1 || bx[0] < lx0 || bx[1] < 8 || bx[3] > H - 8) continue;
-        var clash = placed.some(function (o) { return o[4] !== n.id && bx[0] < o[2] && bx[2] > o[0] && bx[1] < o[3] && bx[3] > o[1]; });
-        if (clash) continue;
-        var cost = n.kind === "topic" ? dotsUnder(bx) : 0;
-        if (cost < best) { best = cost; box = bx; x = spots[si][0]; y = spots[si][1]; }
+      // Topic names always sit right next to their node: on phones in one of four spots, on desktop up to a small gap.
+      var anchoredTopic = n.kind === "topic";
+      var roomy = c.must && !anchoredTopic && (!small || c.pr <= 2);
+      var gaps = anchoredTopic ? (small || narrow() ? [5] : [5, 12]) : !roomy ? [5] : c.pr <= 2 ? [5, 14, 26] : [5, 12];
+      // Stacked spots: up to five lines for the selected node and its neighbours, one line for hubs.
+      var stack = !roomy ? [] : c.pr <= 2 ? [1, -1, 2, -2, 3, -3, 4, -4, 5, -5] : [1, -1];
+      var best = null, bc = Infinity;
+      gaps.forEach(function (g) {
+        dirs.forEach(function (d, i) {
+          if (bc === 0) return;
+          var s0 = spot(d[0], d[1], g), bx = [s0[0] - 4, s0[1] - h, s0[0] + w + 4, s0[1] + h];
+          var cc = cost(bx, n.id, c.must) + i * 0.01 + (g > 5 ? g / 10 : 0);
+          if (cc < bc) { bc = cc; best = { x: s0[0], y: s0[1], bx: bx }; }
+        });
+      });
+      // Crowded neighbourhoods: required labels may also stack in lines just above or below their side spots.
+      if (stack.length && bc >= 1) {
+        stack.forEach(function (j) {
+          [1, -1].forEach(function (dx) {
+            if (bc < 1) return;
+            var s0 = spot(dx, 0, 5), y = s0[1] + j * (2 * h + 1), bx = [s0[0] - 4, y - h, s0[0] + w + 4, y + h];
+            var cc = cost(bx, n.id, true) + 0.3 * Math.abs(j);
+            if (cc < bc) { bc = cc; best = { x: s0[0], y: y, bx: bx }; }
+          });
+        });
       }
-      if (!box) {
-        // Topic names are forced in only when there is room; in a small frame (the mobile sheet open)
-        // the topic chips name them instead, so overlapping names are dropped.
-        if (c.pr > 1 || (c.pr === 1 && (fr.y1 - fr.y0 < 380 || fr.x1 - fr.x0 < 300))) return;
-        x = Math.max(lx0 + 2, Math.min(spots[0][0], lx1 - w - 2)); y = spots[0][1]; box = [x - 2, y - h, x + w + 2, y + h];
-      }
-      placed.push(box);
-      ctx.lineJoin = "round"; ctx.lineWidth = 3.5; ctx.strokeStyle = css["--paper"]; ctx.strokeText(txt, x, y);
-      ctx.fillStyle = n.kind === "topic" ? css["--ink"] : css["--ink-2"]; ctx.fillText(txt, x, y);
+      // Optional labels need a clean spot; required ones accept a few small dots under their halo.
+      if (!best || bc === Infinity || (!c.must && bc >= 1)) return;
+      placed.push(best.bx);
+      labelled.push(n.id);
+      ctx.fillStyle = rgba(css["--paper"], n.kind === "topic" ? 0.82 : 0.78);
+      roundRect(best.bx[0], best.bx[1] + 1, best.bx[2] - best.bx[0], best.bx[3] - best.bx[1] - 2, Math.min(7, h));
+      ctx.fill();
+      ctx.lineJoin = "round"; ctx.lineWidth = 3; ctx.strokeStyle = css["--paper"]; ctx.strokeText(txt, best.x, best.y);
+      ctx.fillStyle = n.kind === "topic" ? css["--ink"] : css["--ink-2"]; ctx.fillText(txt, best.x, best.y);
     });
+  }
+  function roundRect(x, y, w, h, r) {
+    ctx.beginPath(); ctx.moveTo(x + r, y); ctx.arcTo(x + w, y, x + w, y + h, r); ctx.arcTo(x + w, y + h, x, y + h, r);
+    ctx.arcTo(x, y + h, x, y, r); ctx.arcTo(x, y, x + w, y, r); ctx.closePath();
   }
 
   /* Hit testing, hover, click */
@@ -348,11 +407,12 @@
   }
   var tip = document.getElementById("tooltip");
   function hideTooltip() { tip.hidden = true; }
+  function plural(n, one, many) { return n + " " + (n === 1 ? one : many); }
   function crumbs(n) {
     if (n.kind === "resource") return [n.type, topicName[n.topic]].filter(Boolean).join(" · ") + (n.paid ? " · paid" : "");
     if (n.kind === "subsection") return "Subsection · " + topicName[n.topic];
     if (n.kind === "topic") return "Topic";
-    return KIND_LABEL[n.kind] + " · " + nb[n.id].filter(function (m) { return byId[m.id].kind === "resource"; }).length + " resources";
+    return KIND_LABEL[n.kind] + " · " + plural(nb[n.id].filter(function (m) { return byId[m.id].kind === "resource"; }).length, "resource", "resources");
   }
   function esc(s) { return String(s).replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); }
   canvas.addEventListener("mousemove", function (ev) {
@@ -381,9 +441,19 @@
   }
 
   /* Selection and detail panel */
-  var detail = document.getElementById("detail");
+  var detail = document.getElementById("detail"), controlsEl = document.getElementById("controls");
+  function setFilters(open) {
+    var btn = document.getElementById("toggle-panel");
+    controlsEl.classList.toggle("open", open);
+    btn.setAttribute("aria-expanded", open ? "true" : "false");
+    btn.textContent = open ? "Hide filters" : "Filters";
+  }
   function select(n, opts) {
     if (n) ensureVisible(n);
+    if (n && narrow()) { // on a phone, the details panel replaces the Filters sheet and the result list
+      if (controlsEl.classList.contains("open")) setFilters(false);
+      results.hidden = true; q.blur();
+    }
     selected = n;
     focusSet = n ? new Set([n.id].concat(nb[n.id].map(function (m) { return m.id; }))) : null;
     hideTooltip();
@@ -409,7 +479,7 @@
     var html = '<button type="button" class="close" aria-label="Close details">×</button>' +
       '<div class="kind" style="--c:' + colorOf(n) + '"><span class="dot"></span>' + esc(KIND_LABEL[n.kind]) + "</div>" +
       "<h2>" + esc(n.label) + "</h2>" +
-      '<div class="meta">' + esc(crumbs(n)) + (n.spans ? " · " + n.spans.length + " topics" : "") + "</div>" +
+      '<div class="meta">' + esc(crumbs(n)) + (n.spans ? " · " + plural(n.spans.length, "topic", "topics") : "") + "</div>" +
       (n.note ? "<p>" + esc(n.note) + "</p>" : "") +
       '<a class="open" href="' + esc(n.url) + '" target="_blank" rel="noopener noreferrer">' + (n.kind === "resource" ? "Open resource" : "Open in the explorer") + " ↗</a>";
     order.forEach(function (g) {
@@ -506,11 +576,10 @@
     if (selected && !visible(selected)) select(null);
     draw();
   });
-  var controlsEl = document.getElementById("controls");
   document.getElementById("toggle-panel").addEventListener("click", function () {
-    var open = controlsEl.classList.toggle("open");
-    this.setAttribute("aria-expanded", open ? "true" : "false");
-    this.textContent = open ? "Hide filters" : "Filters";
+    var open = !controlsEl.classList.contains("open");
+    if (open && selected) select(null); // opening Filters closes the details panel
+    setFilters(open);
     setTimeout(function () { fit(selected ? nodes.filter(function (o) { return focusSet.has(o.id); }) : null, 300); }, 30);
   });
 
@@ -601,6 +670,10 @@
                        y0: Math.min.apply(null, sx.map(function (p) { return p[1]; })), y1: Math.max.apply(null, sx.map(function (p) { return p[1]; })) },
              outside: sx.filter(function (p) { return p[0] < 0 || p[0] > W || p[1] < 0 || p[1] > H; }).length,
              selected: selected && selected.id, activeTopics: Array.from(activeTopics).length,
+             labelled: labelled.slice(),
+             hubs: nodes.filter(function (n) { return isConnector(n) && visible(n); }).sort(function (a, b) { return b.degree - a.degree; })
+               .slice(0, HUBS).map(function (n) { return n.id; }),
+             neighbours: selected ? nb[selected.id].map(function (m) { return m.id; }) : [],
              extremes: vis.map(function (n, i) { return [n.label, n.kind, Math.round(sx[i][0]), Math.round(sx[i][1])]; })
                .sort(function (a, b) { return b[3] - a[3]; }).filter(function (r, i, arr) { return i < 3 || i >= arr.length - 3; }) };
   };

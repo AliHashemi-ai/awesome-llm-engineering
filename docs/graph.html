@@ -38,10 +38,11 @@
 
   <div class="search">
     <label for="q" class="visually-hidden">Search the graph</label>
-    <input id="q" type="search" placeholder="Search nodes, for example vLLM or RLHF" autocomplete="off" spellcheck="false">
+    <input id="q" type="search" placeholder="Search, e.g. vLLM" autocomplete="off" spellcheck="false">
     <ul class="results" id="results" role="listbox" aria-label="Search results" hidden></ul>
   </div>
 
+  <div class="rows">
   <div class="row">
     <span class="label">Colour</span>
     <div class="segmented" id="colormode" role="group" aria-label="Colour nodes by">
@@ -57,11 +58,11 @@
       <button type="button" data-kind="org" aria-pressed="true">Labs</button>
     </div>
   </div>
+  </div>
 
   <div class="chips-head"><span class="label">Topics</span><button type="button" class="link" id="all-topics">Show all</button></div>
   <div class="chips" id="chips" role="group" aria-label="Filter by topic"></div>
-  <p class="howto">Scroll to zoom and drag to pan. Click a node to focus its neighbourhood, click it again to open it. Press <kbd>/</kbd> to search.</p>
-  <p class="built" id="built"></p>
+  <p class="howto">Scroll to zoom, drag to pan. Click a node to focus it, click again to open it. Press <kbd>/</kbd> to search. <span class="built" id="built"></span></p>
 </aside>
 
 <aside class="panel detail" id="detail" aria-live="polite" hidden></aside>

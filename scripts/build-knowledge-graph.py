@@ -56,7 +56,7 @@ CONCEPTS = [
     # Methods
     ("pretraining", "Pretraining", "method", "pretrain", r"\bpre-?train"),
     ("scaling-laws", "Scaling laws", "method", "scaling", r"scaling[- ]laws?|compute-optimal|chinchilla|scaling experiments"),
-    ("data-curation", "Data curation", "method", "curat", r"curat|de-?duplicat|data mix|pretraining data|fineweb"),
+    ("data-curation", "Data curation", "method", "curat", r"\bcurat|\bde-?duplicat|data mix|pretraining data|fineweb"),
     ("synthetic-data", "Synthetic data", "method", "synthetic", r"synthetic"),
     ("tokenization", "Tokenization", "method", "tokeniz", r"tokeni[sz]"),
     ("attention", "Attention", "method", "attention", r"attention"),
@@ -75,7 +75,7 @@ CONCEPTS = [
     ("pruning", "Pruning and compression", "method", "prun", r"prun|compress"),
     ("kv-cache", "KV cache and batching", "method", "kv cache", r"kv[- ]cache|pagedattention|continuous batching|batching"),
     ("speculative", "Speculative decoding", "method", "speculative", r"speculative"),
-    ("serving", "Inference serving", "method", "serving", r"serving|\bserve\b|inference engine|disaggregated|prefill"),
+    ("serving", "Inference serving", "method", "serving", r"\bserving|\bserve\b|inference engine|disaggregated|prefill"),
     ("gpus", "GPUs and kernels", "method", "gpu", r"\bgpus?\b|kernel|accelerator|roofline|blackwell|mi300x|nvl72|hardware"),
     ("evaluation", "Evaluation and benchmarks", "method", "eval", r"\bevals?\b|evaluat|benchmark|leaderboard"),
     ("llm-judge", "LLM-as-a-judge", "method", "judge", r"judge"),
@@ -128,9 +128,16 @@ def explorer(**params):
 def first_match(fields, rx):
     """(where, matched text) for the first field whose text matches rx, else None."""
     for where, text in fields:
-        m = re.search(rx, text or "", re.I)
+        text = text or ""
+        m = re.search(rx, text, re.I)
         if m:
-            return where, m.group(0)
+            # Quote the whole word, not the stem the pattern matched ("curat" -> "curation").
+            a, z = m.start(), m.end()
+            while a > 0 and (text[a - 1].isalnum() or text[a - 1] == "_"):
+                a -= 1
+            while z < len(text) and (text[z].isalnum() or text[z] == "_"):
+                z += 1
+            return where, text[a:z]
     return None
 
 
