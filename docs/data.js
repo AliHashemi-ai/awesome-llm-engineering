@@ -42,21 +42,16 @@ window.READING_LIST = {
    "count": 30
   },
   {
-   "name": "Foundations and Pretraining",
-   "slug": "foundations-and-pretraining",
+   "name": "Foundations and Architecture",
+   "slug": "foundations-and-architecture",
    "subsections": [
-    {
-     "name": "Training recipes and pipelines",
-     "slug": "training-recipes-and-pipelines",
-     "count": 6
-    },
     {
      "name": "Architecture and scaling laws",
      "slug": "architecture-and-scaling-laws",
      "count": 4
     }
    ],
-   "count": 10
+   "count": 4
   },
   {
    "name": "Data and Synthetic Data",
@@ -92,13 +87,13 @@ window.READING_LIST = {
    "count": 28
   },
   {
-   "name": "Distributed Training and Systems",
-   "slug": "distributed-training-and-systems",
+   "name": "Training and Distributed Systems",
+   "slug": "training-and-distributed-systems",
    "subsections": [
     {
-     "name": "Distributed training",
-     "slug": "distributed-training",
-     "count": 13
+     "name": "Training recipes and distributed training",
+     "slug": "training-recipes-and-distributed-training",
+     "count": 19
     },
     {
      "name": "Mixture of Experts",
@@ -111,7 +106,7 @@ window.READING_LIST = {
      "count": 2
     }
    ],
-   "count": 17
+   "count": 23
   },
   {
    "name": "Post-training (SFT, RLHF, RL)",
@@ -789,115 +784,13 @@ window.READING_LIST = {
   },
   {
    "id": 31,
-   "title": "Everything I Learned Training Frontier Small Models",
-   "url": "https://www.youtube.com/watch?v=fLUtUkqYHnQ",
-   "author": "",
-   "description": "Data and post-training choices behind training small frontier models.",
-   "also": [],
-   "paid": false,
-   "section": "foundations-and-pretraining",
-   "subsection": "training-recipes-and-pipelines",
-   "type": "video",
-   "label": "Video",
-   "youtubeId": "fLUtUkqYHnQ",
-   "host": "youtube.com",
-   "logo": "assets/reading-list/logos/youtube.svg",
-   "source": "YouTube"
-  },
-  {
-   "id": 32,
-   "title": "Give Me 35 Minutes, I'll Make LLM Pre-training Click Forever",
-   "url": "https://www.youtube.com/watch?v=qLEBXkHb_w4",
-   "author": "",
-   "description": "Short, focused overview of LLM pretraining.",
-   "also": [],
-   "paid": false,
-   "section": "foundations-and-pretraining",
-   "subsection": "training-recipes-and-pipelines",
-   "type": "video",
-   "label": "Video",
-   "youtubeId": "qLEBXkHb_w4",
-   "host": "youtube.com",
-   "logo": "assets/reading-list/logos/youtube.svg",
-   "source": "YouTube"
-  },
-  {
-   "id": 33,
-   "title": "Techniques for Efficient and Reproducible Foundation Model Pre-Training",
-   "url": "https://www.youtube.com/watch?v=vHCVNr0uX_k",
-   "author": "",
-   "description": "A pretraining workflow: data curation, mixture and ordering, and architecture iteration.",
-   "also": [],
-   "paid": false,
-   "section": "foundations-and-pretraining",
-   "subsection": "training-recipes-and-pipelines",
-   "type": "video",
-   "label": "Video",
-   "youtubeId": "vHCVNr0uX_k",
-   "host": "youtube.com",
-   "logo": "assets/reading-list/logos/youtube.svg",
-   "source": "YouTube"
-  },
-  {
-   "id": 34,
-   "title": "Understanding the end-to-end LLM training and inference pipeline",
-   "url": "https://www.youtube.com/watch?v=V2L6hufE2X4",
-   "author": "",
-   "description": "End-to-end pipeline from pretraining, SFT and RLHF to deployment, cost and GPU choice.",
-   "also": [],
-   "paid": false,
-   "section": "foundations-and-pretraining",
-   "subsection": "training-recipes-and-pipelines",
-   "type": "video",
-   "label": "Video",
-   "youtubeId": "V2L6hufE2X4",
-   "host": "youtube.com",
-   "logo": "assets/reading-list/logos/youtube.svg",
-   "source": "YouTube"
-  },
-  {
-   "id": 35,
-   "title": "The Smol Training Playbook",
-   "url": "https://huggingface.co/spaces/HuggingFaceTB/smol-training-playbook",
-   "author": "",
-   "description": "Playbook for training small LLMs end to end.",
-   "also": [],
-   "paid": false,
-   "section": "foundations-and-pretraining",
-   "subsection": "training-recipes-and-pipelines",
-   "type": "other",
-   "label": "Guide",
-   "youtubeId": null,
-   "host": "huggingface.co",
-   "logo": "assets/reading-list/logos/huggingface.svg",
-   "source": "Hugging Face"
-  },
-  {
-   "id": 36,
-   "title": "Mastering LLM Techniques: Training",
-   "url": "https://developer.nvidia.com/blog/mastering-llm-techniques-training/",
-   "author": "",
-   "description": "Transformer training building blocks: tokenization, self-attention, FlashAttention and grouped-query attention.",
-   "also": [],
-   "paid": false,
-   "section": "foundations-and-pretraining",
-   "subsection": "training-recipes-and-pipelines",
-   "type": "other",
-   "label": "Blog",
-   "youtubeId": null,
-   "host": "developer.nvidia.com",
-   "logo": "assets/reading-list/logos/nvidia.svg",
-   "source": "NVIDIA"
-  },
-  {
-   "id": 37,
    "title": "Give Me 2 Hours, I'll Make LLM Architectures Click Forever",
    "url": "https://www.youtube.com/watch?v=CRHeytFA65g",
    "author": "",
    "description": "How decoder-only Transformers are built: attention variants, embeddings and modern LLM blocks.",
    "also": [],
    "paid": false,
-   "section": "foundations-and-pretraining",
+   "section": "foundations-and-architecture",
    "subsection": "architecture-and-scaling-laws",
    "type": "video",
    "label": "Video",
@@ -907,14 +800,14 @@ window.READING_LIST = {
    "source": "YouTube"
   },
   {
-   "id": 38,
+   "id": 32,
    "title": "Training Compute-Optimal Large Language Models (Chinchilla)",
    "url": "https://arxiv.org/abs/2203.15556",
    "author": "",
    "description": "Classic scaling-laws paper on compute-optimal pretraining.",
    "also": [],
    "paid": false,
-   "section": "foundations-and-pretraining",
+   "section": "foundations-and-architecture",
    "subsection": "architecture-and-scaling-laws",
    "type": "paper",
    "label": "Paper",
@@ -924,14 +817,14 @@ window.READING_LIST = {
    "source": "arXiv"
   },
   {
-   "id": 39,
+   "id": 33,
    "title": "How to Loop Your Transformer: Loop Scaling, Specialization, and Parallel Inference",
    "url": "https://arxiv.org/abs/2610.40325",
    "author": "",
    "description": "When looping Transformer layers helps, with loop-specific adapters and parallel decoding.",
    "also": [],
    "paid": false,
-   "section": "foundations-and-pretraining",
+   "section": "foundations-and-architecture",
    "subsection": "architecture-and-scaling-laws",
    "type": "paper",
    "label": "Paper",
@@ -941,14 +834,14 @@ window.READING_LIST = {
    "source": "arXiv"
   },
   {
-   "id": 40,
+   "id": 34,
    "title": "NVIDIA NeMo Accelerates LLM Innovation with Hybrid State Space Model Support",
    "url": "https://developer.nvidia.com/blog/nvidia-nemo-accelerates-llm-innovation-with-hybrid-state-space-model-support/",
    "author": "",
    "description": "Pretraining and fine-tuning hybrid state space models with NeMo and Megatron-Core.",
    "also": [],
    "paid": false,
-   "section": "foundations-and-pretraining",
+   "section": "foundations-and-architecture",
    "subsection": "architecture-and-scaling-laws",
    "type": "other",
    "label": "Blog",
@@ -958,7 +851,7 @@ window.READING_LIST = {
    "source": "NVIDIA"
   },
   {
-   "id": 41,
+   "id": 35,
    "title": "What Makes Good Synthetic Pretraining Data",
    "url": "https://www.youtube.com/watch?v=Nk2HpRb1Vl4",
    "author": "",
@@ -981,7 +874,7 @@ window.READING_LIST = {
    "source": "YouTube"
   },
   {
-   "id": 42,
+   "id": 36,
    "title": "Building Synthetic Data Pipelines for Open Research and Scalable AI Development",
    "url": "https://www.youtube.com/watch?v=s_o0myJzh30",
    "author": "",
@@ -998,7 +891,7 @@ window.READING_LIST = {
    "source": "YouTube"
   },
   {
-   "id": 43,
+   "id": 37,
    "title": "How to Curate Text Data for LLM Pretraining with NVIDIA NeMo Curator",
    "url": "https://www.youtube.com/watch?v=3N-z1FgWbxw",
    "author": "",
@@ -1015,7 +908,7 @@ window.READING_LIST = {
    "source": "YouTube"
   },
   {
-   "id": 44,
+   "id": 38,
    "title": "How to Create an LLM Dataset: FineWeb Overview",
    "url": "https://www.youtube.com/watch?v=vB9pHTZKoGQ",
    "author": "",
@@ -1032,7 +925,7 @@ window.READING_LIST = {
    "source": "YouTube"
   },
   {
-   "id": 45,
+   "id": 39,
    "title": "Data Mixing for Large Language Models Pretraining: A Survey and Outlook",
    "url": "https://arxiv.org/abs/2604.16380",
    "author": "",
@@ -1049,7 +942,7 @@ window.READING_LIST = {
    "source": "arXiv"
   },
   {
-   "id": 46,
+   "id": 40,
    "title": "The Synthetic Data Playbook: Generating Trillions of the Finest Tokens",
    "url": "https://huggingface.co/spaces/HuggingFaceFW/finephrase",
    "author": "",
@@ -1066,7 +959,7 @@ window.READING_LIST = {
    "source": "Hugging Face"
   },
   {
-   "id": 47,
+   "id": 41,
    "title": "Optimizing Pretraining Data Mixes with LLM-Estimated Utility",
    "url": "https://huggingface.co/blog/WillHeld/utilimax-and-medu",
    "author": "",
@@ -1083,7 +976,7 @@ window.READING_LIST = {
    "source": "Hugging Face"
   },
   {
-   "id": 48,
+   "id": 42,
    "title": "Stanford CME295: Transformers and Large Language Models (Autumn 2025 lecture playlist)",
    "url": "https://www.youtube.com/playlist?list=PLoROMvodv4rOCXd21gf0CF4xr35yINeOy",
    "author": "",
@@ -1116,7 +1009,7 @@ window.READING_LIST = {
    "source": "YouTube"
   },
   {
-   "id": 49,
+   "id": 43,
    "title": "Build your own LLM Workshop (playlist)",
    "url": "https://www.youtube.com/playlist?list=PLweJS2YZCfkeXXdfCKGaxAhm2w8p0u1z6",
    "author": "",
@@ -1133,7 +1026,7 @@ window.READING_LIST = {
    "source": "YouTube"
   },
   {
-   "id": 50,
+   "id": 44,
    "title": "LLM Evaluation Needs a Real Science",
    "url": "https://www.youtube.com/watch?v=Fk7ro8YtUNA",
    "author": "",
@@ -1150,7 +1043,7 @@ window.READING_LIST = {
    "source": "YouTube"
   },
   {
-   "id": 51,
+   "id": 45,
    "title": "How to Benchmark Frontier LLM?",
    "url": "https://www.youtube.com/watch?v=CGjuKIppZSs",
    "author": "",
@@ -1167,7 +1060,7 @@ window.READING_LIST = {
    "source": "YouTube"
   },
   {
-   "id": 52,
+   "id": 46,
    "title": "Give Me 45 Minutes, I'll Make LLM Evaluation Click Forever",
    "url": "https://www.youtube.com/watch?v=5NCmJA8VoAE",
    "author": "",
@@ -1184,7 +1077,7 @@ window.READING_LIST = {
    "source": "YouTube"
   },
   {
-   "id": 53,
+   "id": 47,
    "title": "Building Closed-Loop Evals for a Multimodal Agent at Scale",
    "url": "https://www.youtube.com/watch?v=31GUkCBD-Uc",
    "author": "",
@@ -1201,7 +1094,7 @@ window.READING_LIST = {
    "source": "YouTube"
   },
   {
-   "id": 54,
+   "id": 48,
    "title": "Complete Beginner's Course on AI Evaluations in 50 Minutes",
    "url": "https://www.youtube.com/watch?v=TL527yTpxlk",
    "author": "",
@@ -1218,7 +1111,7 @@ window.READING_LIST = {
    "source": "YouTube"
   },
   {
-   "id": 55,
+   "id": 49,
    "title": "Evaluating LLM-based Applications",
    "url": "https://www.youtube.com/watch?v=2CIIQ5KZWUM",
    "author": "",
@@ -1235,7 +1128,7 @@ window.READING_LIST = {
    "source": "YouTube"
   },
   {
-   "id": 56,
+   "id": 50,
    "title": "The essentials of evaluating LLM systems",
    "url": "https://www.youtube.com/watch?v=pu4Yc1BQu6o",
    "author": "",
@@ -1252,7 +1145,7 @@ window.READING_LIST = {
    "source": "YouTube"
   },
   {
-   "id": 57,
+   "id": 51,
    "title": "Mitigating LLM Hallucinations with a Metrics-First Evaluation Framework",
    "url": "https://www.youtube.com/watch?v=u1pNrsR1txA",
    "author": "",
@@ -1269,7 +1162,7 @@ window.READING_LIST = {
    "source": "YouTube"
   },
   {
-   "id": 58,
+   "id": 52,
    "title": "Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena",
    "url": "https://arxiv.org/abs/2306.05685",
    "author": "",
@@ -1286,7 +1179,7 @@ window.READING_LIST = {
    "source": "arXiv"
   },
   {
-   "id": 59,
+   "id": 53,
    "title": "Detecting Data Contamination in LLMs via In-Context Learning (CoDeC)",
    "url": "https://arxiv.org/abs/2510.27055",
    "author": "",
@@ -1303,7 +1196,7 @@ window.READING_LIST = {
    "source": "arXiv"
   },
   {
-   "id": 60,
+   "id": 54,
    "title": "Why benchmarking is hard",
    "url": "https://epoch.ai/gradient-updates/why-benchmarking-is-hard",
    "author": "",
@@ -1320,7 +1213,7 @@ window.READING_LIST = {
    "source": null
   },
   {
-   "id": 61,
+   "id": 55,
    "title": "Building strong safety evaluations",
    "url": "https://www.anthropic.com/research/building-strong-safety-evaluations",
    "author": "",
@@ -1337,7 +1230,7 @@ window.READING_LIST = {
    "source": "Anthropic"
   },
   {
-   "id": 62,
+   "id": 56,
    "title": "Scaling FineWeb to 1000+ languages, Step 1: finding signal in 100s of evaluation tasks",
    "url": "https://huggingface.co/spaces/HuggingFaceFW/blogpost-fine-tasks",
    "author": "",
@@ -1354,7 +1247,7 @@ window.READING_LIST = {
    "source": "Hugging Face"
   },
   {
-   "id": 63,
+   "id": 57,
    "title": "AI Evals: Everything You Need to Know",
    "url": "https://hamel.dev/blog/posts/evals-faq/",
    "author": "",
@@ -1371,7 +1264,7 @@ window.READING_LIST = {
    "source": null
   },
   {
-   "id": 64,
+   "id": 58,
    "title": "Evaluation Guidebook",
    "url": "https://huggingface.co/spaces/OpenEvals/evaluation-guidebook",
    "author": "",
@@ -1388,7 +1281,7 @@ window.READING_LIST = {
    "source": "Hugging Face"
   },
   {
-   "id": 65,
+   "id": 59,
    "title": "AI Evals For Engineers & PMs (paid)",
    "url": "https://maven.com/parlance-labs/evals",
    "author": "",
@@ -1405,7 +1298,7 @@ window.READING_LIST = {
    "source": null
   },
   {
-   "id": 66,
+   "id": 60,
    "title": "From Vibes to Production: Evaluating and Shipping AI Agents That Work 101",
    "url": "https://www.youtube.com/watch?v=qZj7sqmidqA",
    "author": "",
@@ -1422,7 +1315,7 @@ window.READING_LIST = {
    "source": "YouTube"
   },
   {
-   "id": 67,
+   "id": 61,
    "title": "Benchtalks #1: Alex Shaw (Terminal-Bench, Harbor): Building the benchmark factory",
    "url": "https://www.youtube.com/watch?v=UCn5gG0haCI",
    "author": "",
@@ -1439,7 +1332,7 @@ window.READING_LIST = {
    "source": "YouTube"
   },
   {
-   "id": 68,
+   "id": 62,
    "title": "The Art & Science of Benchmarking Agents",
    "url": "https://www.youtube.com/watch?v=iNkFlCiij0U",
    "author": "",
@@ -1456,7 +1349,7 @@ window.READING_LIST = {
    "source": "YouTube"
   },
   {
-   "id": 69,
+   "id": 63,
    "title": "Agentic Evaluations Workshop",
    "url": "https://www.youtube.com/watch?v=UxMZfbWI3LY",
    "author": "",
@@ -1473,7 +1366,7 @@ window.READING_LIST = {
    "source": "YouTube"
   },
   {
-   "id": 70,
+   "id": 64,
    "title": "Demystifying evals for AI agents",
    "url": "https://www.anthropic.com/research/demystifying-evals-for-ai-agents",
    "author": "",
@@ -1490,7 +1383,7 @@ window.READING_LIST = {
    "source": "Anthropic"
   },
   {
-   "id": 71,
+   "id": 65,
    "title": "Humanity's First Exam: Measuring the Reliability Floor of LLMs",
    "url": "https://storage.googleapis.com/deepmind-media/papers/hfe_tech_paper.pdf",
    "author": "",
@@ -1513,7 +1406,7 @@ window.READING_LIST = {
    "source": "Google DeepMind"
   },
   {
-   "id": 72,
+   "id": 66,
    "title": "Learnings from Auditing Public Evaluations",
    "url": "https://www.primeintellect.ai/blog/auditing-public-evaluations",
    "author": "",
@@ -1530,7 +1423,7 @@ window.READING_LIST = {
    "source": null
   },
   {
-   "id": 73,
+   "id": 67,
    "title": "Intelligence Benchmarking (methodology)",
    "url": "https://artificialanalysis.ai/methodology/intelligence-benchmarking",
    "author": "",
@@ -1547,7 +1440,7 @@ window.READING_LIST = {
    "source": null
   },
   {
-   "id": 74,
+   "id": 68,
    "title": "Berkeley Function Calling Leaderboard (BFCL) V4",
    "url": "https://gorilla.cs.berkeley.edu/leaderboard.html",
    "author": "",
@@ -1570,7 +1463,7 @@ window.READING_LIST = {
    "source": null
   },
   {
-   "id": 75,
+   "id": 69,
    "title": "Terminal-Bench 2",
    "url": "https://github.com/harbor-framework/terminal-bench-2",
    "author": "",
@@ -1593,15 +1486,83 @@ window.READING_LIST = {
    "source": "GitHub"
   },
   {
-   "id": 76,
+   "id": 70,
+   "title": "Everything I Learned Training Frontier Small Models",
+   "url": "https://www.youtube.com/watch?v=fLUtUkqYHnQ",
+   "author": "",
+   "description": "Data and post-training choices behind training small frontier models.",
+   "also": [],
+   "paid": false,
+   "section": "training-and-distributed-systems",
+   "subsection": "training-recipes-and-distributed-training",
+   "type": "video",
+   "label": "Video",
+   "youtubeId": "fLUtUkqYHnQ",
+   "host": "youtube.com",
+   "logo": "assets/reading-list/logos/youtube.svg",
+   "source": "YouTube"
+  },
+  {
+   "id": 71,
+   "title": "Give Me 35 Minutes, I'll Make LLM Pre-training Click Forever",
+   "url": "https://www.youtube.com/watch?v=qLEBXkHb_w4",
+   "author": "",
+   "description": "Short, focused overview of LLM pretraining.",
+   "also": [],
+   "paid": false,
+   "section": "training-and-distributed-systems",
+   "subsection": "training-recipes-and-distributed-training",
+   "type": "video",
+   "label": "Video",
+   "youtubeId": "qLEBXkHb_w4",
+   "host": "youtube.com",
+   "logo": "assets/reading-list/logos/youtube.svg",
+   "source": "YouTube"
+  },
+  {
+   "id": 72,
+   "title": "Techniques for Efficient and Reproducible Foundation Model Pre-Training",
+   "url": "https://www.youtube.com/watch?v=vHCVNr0uX_k",
+   "author": "",
+   "description": "A pretraining workflow: data curation, mixture and ordering, and architecture iteration.",
+   "also": [],
+   "paid": false,
+   "section": "training-and-distributed-systems",
+   "subsection": "training-recipes-and-distributed-training",
+   "type": "video",
+   "label": "Video",
+   "youtubeId": "vHCVNr0uX_k",
+   "host": "youtube.com",
+   "logo": "assets/reading-list/logos/youtube.svg",
+   "source": "YouTube"
+  },
+  {
+   "id": 73,
+   "title": "Understanding the end-to-end LLM training and inference pipeline",
+   "url": "https://www.youtube.com/watch?v=V2L6hufE2X4",
+   "author": "",
+   "description": "End-to-end pipeline from pretraining, SFT and RLHF to deployment, cost and GPU choice.",
+   "also": [],
+   "paid": false,
+   "section": "training-and-distributed-systems",
+   "subsection": "training-recipes-and-distributed-training",
+   "type": "video",
+   "label": "Video",
+   "youtubeId": "V2L6hufE2X4",
+   "host": "youtube.com",
+   "logo": "assets/reading-list/logos/youtube.svg",
+   "source": "YouTube"
+  },
+  {
+   "id": 74,
    "title": "Distributed LLM Training Explained: Data, Tensor and Pipeline Parallelism",
    "url": "https://www.youtube.com/watch?v=dHAEc9dmsF4",
    "author": "",
    "description": "Training a 70B model on 512 GPUs: ZeRO, FSDP and what fails on long runs.",
    "also": [],
    "paid": false,
-   "section": "distributed-training-and-systems",
-   "subsection": "distributed-training",
+   "section": "training-and-distributed-systems",
+   "subsection": "training-recipes-and-distributed-training",
    "type": "video",
    "label": "Video",
    "youtubeId": "dHAEc9dmsF4",
@@ -1610,15 +1571,15 @@ window.READING_LIST = {
    "source": "YouTube"
   },
   {
-   "id": 77,
+   "id": 75,
    "title": "Give Me 1 Hour, I'll Make LLM Training Engines Click Forever",
    "url": "https://www.youtube.com/watch?v=lrEL8y8oy7c",
    "author": "",
    "description": "How large-scale training stacks are put together.",
    "also": [],
    "paid": false,
-   "section": "distributed-training-and-systems",
-   "subsection": "distributed-training",
+   "section": "training-and-distributed-systems",
+   "subsection": "training-recipes-and-distributed-training",
    "type": "video",
    "label": "Video",
    "youtubeId": "lrEL8y8oy7c",
@@ -1627,15 +1588,15 @@ window.READING_LIST = {
    "source": "YouTube"
   },
   {
-   "id": 78,
+   "id": 76,
    "title": "Efficient Large-Scale Language Model Training on GPU Clusters Using Megatron-LM",
    "url": "https://www.youtube.com/watch?v=gHaNUcS1_O4",
    "author": "",
    "description": "Talk on the Megatron-LM paper for training on GPU clusters.",
    "also": [],
    "paid": false,
-   "section": "distributed-training-and-systems",
-   "subsection": "distributed-training",
+   "section": "training-and-distributed-systems",
+   "subsection": "training-recipes-and-distributed-training",
    "type": "video",
    "label": "Video",
    "youtubeId": "gHaNUcS1_O4",
@@ -1644,15 +1605,15 @@ window.READING_LIST = {
    "source": "YouTube"
   },
   {
-   "id": 79,
+   "id": 77,
    "title": "The Engineering Behind Training a 2 Trillion Parameter LLM",
    "url": "https://www.youtube.com/watch?v=yn4GGAtZ7QE",
    "author": "",
    "description": "The engineering of very large-scale LLM training.",
    "also": [],
    "paid": false,
-   "section": "distributed-training-and-systems",
-   "subsection": "distributed-training",
+   "section": "training-and-distributed-systems",
+   "subsection": "training-recipes-and-distributed-training",
    "type": "video",
    "label": "Video",
    "youtubeId": "yn4GGAtZ7QE",
@@ -1661,15 +1622,15 @@ window.READING_LIST = {
    "source": "YouTube"
   },
   {
-   "id": 80,
+   "id": 78,
    "title": "DeepSpeed: All the tricks to scale to gigantic models",
    "url": "https://www.youtube.com/watch?v=pDGI668pNg0",
    "author": "",
    "description": "DeepSpeed's methods for scaling training, including ZeRO.",
    "also": [],
    "paid": false,
-   "section": "distributed-training-and-systems",
-   "subsection": "distributed-training",
+   "section": "training-and-distributed-systems",
+   "subsection": "training-recipes-and-distributed-training",
    "type": "video",
    "label": "Video",
    "youtubeId": "pDGI668pNg0",
@@ -1678,15 +1639,49 @@ window.READING_LIST = {
    "source": "YouTube"
   },
   {
-   "id": 81,
+   "id": 79,
    "title": "Efficient Large-Scale Language Model Training on GPU Clusters Using Megatron-LM",
    "url": "https://arxiv.org/abs/2104.04473",
    "author": "",
    "description": "The standard paper on data, tensor and pipeline parallelism for LLM pretraining.",
    "also": [],
    "paid": false,
-   "section": "distributed-training-and-systems",
-   "subsection": "distributed-training",
+   "section": "training-and-distributed-systems",
+   "subsection": "training-recipes-and-distributed-training",
+   "type": "paper",
+   "label": "Paper",
+   "youtubeId": null,
+   "host": "arxiv.org",
+   "logo": "assets/reading-list/logos/arxiv.svg",
+   "source": "arXiv"
+  },
+  {
+   "id": 80,
+   "title": "Megatron-LM: Training Multi-Billion Parameter Language Models Using Model Parallelism",
+   "url": "https://arxiv.org/abs/1909.08053",
+   "author": "",
+   "description": "The 2019 paper that introduced Megatron-style intra-layer model parallelism.",
+   "also": [],
+   "paid": false,
+   "section": "training-and-distributed-systems",
+   "subsection": "training-recipes-and-distributed-training",
+   "type": "paper",
+   "label": "Paper",
+   "youtubeId": null,
+   "host": "arxiv.org",
+   "logo": "assets/reading-list/logos/arxiv.svg",
+   "source": "arXiv"
+  },
+  {
+   "id": 81,
+   "title": "PipeDream: Fast and Efficient Pipeline Parallel DNN Training",
+   "url": "https://arxiv.org/abs/1806.03377",
+   "author": "",
+   "description": "Pipeline-parallel training paper with the 1F1B schedule later used for large LLMs.",
+   "also": [],
+   "paid": false,
+   "section": "training-and-distributed-systems",
+   "subsection": "training-recipes-and-distributed-training",
    "type": "paper",
    "label": "Paper",
    "youtubeId": null,
@@ -1696,31 +1691,31 @@ window.READING_LIST = {
   },
   {
    "id": 82,
-   "title": "Megatron-LM: Training Multi-Billion Parameter Language Models Using Model Parallelism",
-   "url": "https://arxiv.org/abs/1909.08053",
+   "title": "Sequence Parallelism: Long Sequence Training from System Perspective",
+   "url": "https://aclanthology.org/2023.acl-long.134/",
    "author": "",
-   "description": "The 2019 paper that introduced Megatron-style intra-layer model parallelism.",
+   "description": "Sequence (ring) parallelism for long-context training.",
    "also": [],
    "paid": false,
-   "section": "distributed-training-and-systems",
-   "subsection": "distributed-training",
+   "section": "training-and-distributed-systems",
+   "subsection": "training-recipes-and-distributed-training",
    "type": "paper",
    "label": "Paper",
    "youtubeId": null,
-   "host": "arxiv.org",
-   "logo": "assets/reading-list/logos/arxiv.svg",
-   "source": "arXiv"
+   "host": "aclanthology.org",
+   "logo": "assets/reading-list/icons/paper.svg",
+   "source": null
   },
   {
    "id": 83,
-   "title": "PipeDream: Fast and Efficient Pipeline Parallel DNN Training",
-   "url": "https://arxiv.org/abs/1806.03377",
+   "title": "Training Foundation Models on a Full-Stack AMD Platform: Compute, Networking, and System Design",
+   "url": "https://arxiv.org/abs/2511.17127",
    "author": "",
-   "description": "Pipeline-parallel training paper with the 1F1B schedule later used for large LLMs.",
+   "description": "Case study of large MoE pretraining on MI300X GPUs: collectives, sizing and operations.",
    "also": [],
    "paid": false,
-   "section": "distributed-training-and-systems",
-   "subsection": "distributed-training",
+   "section": "training-and-distributed-systems",
+   "subsection": "training-recipes-and-distributed-training",
    "type": "paper",
    "label": "Paper",
    "youtubeId": null,
@@ -1730,37 +1725,37 @@ window.READING_LIST = {
   },
   {
    "id": 84,
-   "title": "Sequence Parallelism: Long Sequence Training from System Perspective",
-   "url": "https://aclanthology.org/2023.acl-long.134/",
+   "title": "The Smol Training Playbook",
+   "url": "https://huggingface.co/spaces/HuggingFaceTB/smol-training-playbook",
    "author": "",
-   "description": "Sequence (ring) parallelism for long-context training.",
+   "description": "Playbook for training small LLMs end to end.",
    "also": [],
    "paid": false,
-   "section": "distributed-training-and-systems",
-   "subsection": "distributed-training",
-   "type": "paper",
-   "label": "Paper",
+   "section": "training-and-distributed-systems",
+   "subsection": "training-recipes-and-distributed-training",
+   "type": "other",
+   "label": "Guide",
    "youtubeId": null,
-   "host": "aclanthology.org",
-   "logo": "assets/reading-list/icons/paper.svg",
-   "source": null
+   "host": "huggingface.co",
+   "logo": "assets/reading-list/logos/huggingface.svg",
+   "source": "Hugging Face"
   },
   {
    "id": 85,
-   "title": "Training Foundation Models on a Full-Stack AMD Platform: Compute, Networking, and System Design",
-   "url": "https://arxiv.org/abs/2511.17127",
+   "title": "Mastering LLM Techniques: Training",
+   "url": "https://developer.nvidia.com/blog/mastering-llm-techniques-training/",
    "author": "",
-   "description": "Case study of large MoE pretraining on MI300X GPUs: collectives, sizing and operations.",
+   "description": "Transformer training building blocks: tokenization, self-attention, FlashAttention and grouped-query attention.",
    "also": [],
    "paid": false,
-   "section": "distributed-training-and-systems",
-   "subsection": "distributed-training",
-   "type": "paper",
-   "label": "Paper",
+   "section": "training-and-distributed-systems",
+   "subsection": "training-recipes-and-distributed-training",
+   "type": "other",
+   "label": "Blog",
    "youtubeId": null,
-   "host": "arxiv.org",
-   "logo": "assets/reading-list/logos/arxiv.svg",
-   "source": "arXiv"
+   "host": "developer.nvidia.com",
+   "logo": "assets/reading-list/logos/nvidia.svg",
+   "source": "NVIDIA"
   },
   {
    "id": 86,
@@ -1796,8 +1791,8 @@ window.READING_LIST = {
     }
    ],
    "paid": false,
-   "section": "distributed-training-and-systems",
-   "subsection": "distributed-training",
+   "section": "training-and-distributed-systems",
+   "subsection": "training-recipes-and-distributed-training",
    "type": "other",
    "label": "Guide",
    "youtubeId": null,
@@ -1813,8 +1808,8 @@ window.READING_LIST = {
    "description": "How Alpa plans parallelism and Ray runs it across a GPU cluster.",
    "also": [],
    "paid": false,
-   "section": "distributed-training-and-systems",
-   "subsection": "distributed-training",
+   "section": "training-and-distributed-systems",
+   "subsection": "training-recipes-and-distributed-training",
    "type": "other",
    "label": "Blog",
    "youtubeId": null,
@@ -1830,8 +1825,8 @@ window.READING_LIST = {
    "description": "Practitioner account of large-scale training failures and coordination.",
    "also": [],
    "paid": false,
-   "section": "distributed-training-and-systems",
-   "subsection": "distributed-training",
+   "section": "training-and-distributed-systems",
+   "subsection": "training-recipes-and-distributed-training",
    "type": "other",
    "label": "Blog",
    "youtubeId": null,
@@ -1847,7 +1842,7 @@ window.READING_LIST = {
    "description": "Sparse expert routing, load balancing and Switch Transformers; read before the handbook below.",
    "also": [],
    "paid": false,
-   "section": "distributed-training-and-systems",
+   "section": "training-and-distributed-systems",
    "subsection": "mixture-of-experts",
    "type": "other",
    "label": "Blog",
@@ -1870,7 +1865,7 @@ window.READING_LIST = {
     }
    ],
    "paid": false,
-   "section": "distributed-training-and-systems",
+   "section": "training-and-distributed-systems",
    "subsection": "mixture-of-experts",
    "type": "other",
    "label": "Guide",
@@ -1887,7 +1882,7 @@ window.READING_LIST = {
    "description": "Systems book on LLM training and inference: accelerators, rooflines, communication and parallelism.",
    "also": [],
    "paid": false,
-   "section": "distributed-training-and-systems",
+   "section": "training-and-distributed-systems",
    "subsection": "gpus-and-hardware",
    "type": "book",
    "label": "Book",
@@ -1904,7 +1899,7 @@ window.READING_LIST = {
    "description": "The GPU chapter: architecture, networking and collectives.",
    "also": [],
    "paid": false,
-   "section": "distributed-training-and-systems",
+   "section": "training-and-distributed-systems",
    "subsection": "gpus-and-hardware",
    "type": "book",
    "label": "Book",

@@ -26,12 +26,12 @@ Selected talks, papers, courses, books, documentation and tools, grouped by topi
 <table>
 <tr>
 <td width="33%"><a href="#courses-and-lectures"><strong>Courses and Lectures</strong></a><br><sub>30 resources</sub></td>
-<td width="33%"><a href="#foundations-and-pretraining"><strong>Foundations and Pretraining</strong></a><br><sub>10 resources</sub></td>
+<td width="33%"><a href="#foundations-and-architecture"><strong>Foundations and Architecture</strong></a><br><sub>4 resources</sub></td>
 <td width="33%"><a href="#data-and-synthetic-data"><strong>Data and Synthetic Data</strong></a><br><sub>7 resources</sub></td>
 </tr>
 <tr>
 <td width="33%"><a href="#evaluation-and-benchmarking"><strong>Evaluation and Benchmarking</strong></a><br><sub>28 resources</sub></td>
-<td width="33%"><a href="#distributed-training-and-systems"><strong>Distributed Training and Systems</strong></a><br><sub>17 resources</sub></td>
+<td width="33%"><a href="#training-and-distributed-systems"><strong>Training and Distributed Systems</strong></a><br><sub>23 resources</sub></td>
 <td width="33%"><a href="#post-training-sft-rlhf-rl"><strong>Post-training (SFT, RLHF, RL)</strong></a><br><sub>11 resources</sub></td>
 </tr>
 <tr>
@@ -98,18 +98,7 @@ Selected talks, papers, courses, books, documentation and tools, grouped by topi
 | <a href="https://www.youtube.com/playlist?list=PLPRcF5HR02_U"><img src="assets/reading-list/logos/youtube.svg" alt="YouTube" title="YouTube" width="20" height="20"></a> | **[Stanford CS329Z: Engineering AI Agents (lecture playlist)](https://www.youtube.com/playlist?list=PLPRcF5HR02_U)** | Playlist | Full Autumn 2026 lectures: tool use, MCP, frameworks, multi-agent systems, optimization and agent evaluation. |
 | <a href="https://huggingface.co/learn/agents-course/en/unit0/introduction"><img src="assets/reading-list/logos/huggingface.svg" alt="Hugging Face" title="Hugging Face" width="20" height="20"></a> | **[Hugging Face AI Agents Course](https://huggingface.co/learn/agents-course/en/unit0/introduction)** | Course | Free course on building and evaluating agents. |
 
-### Foundations and Pretraining
-
-#### Training recipes and pipelines
-
-| Source | Resource | Type | Note |
-|:-:|:---|:---|:---|
-| <a href="https://www.youtube.com/watch?v=fLUtUkqYHnQ"><img src="assets/reading-list/logos/youtube.svg" alt="YouTube" title="YouTube" width="20" height="20"></a> | **[Everything I Learned Training Frontier Small Models](https://www.youtube.com/watch?v=fLUtUkqYHnQ)** | Video | Data and post-training choices behind training small frontier models. |
-| <a href="https://www.youtube.com/watch?v=qLEBXkHb_w4"><img src="assets/reading-list/logos/youtube.svg" alt="YouTube" title="YouTube" width="20" height="20"></a> | **[Give Me 35 Minutes, I'll Make LLM Pre-training Click Forever](https://www.youtube.com/watch?v=qLEBXkHb_w4)** | Video | Short, focused overview of LLM pretraining. |
-| <a href="https://www.youtube.com/watch?v=vHCVNr0uX_k"><img src="assets/reading-list/logos/youtube.svg" alt="YouTube" title="YouTube" width="20" height="20"></a> | **[Techniques for Efficient and Reproducible Foundation Model Pre-Training](https://www.youtube.com/watch?v=vHCVNr0uX_k)** | Video | A pretraining workflow: data curation, mixture and ordering, and architecture iteration. |
-| <a href="https://www.youtube.com/watch?v=V2L6hufE2X4"><img src="assets/reading-list/logos/youtube.svg" alt="YouTube" title="YouTube" width="20" height="20"></a> | **[Understanding the end-to-end LLM training and inference pipeline](https://www.youtube.com/watch?v=V2L6hufE2X4)** | Video | End-to-end pipeline from pretraining, SFT and RLHF to deployment, cost and GPU choice. |
-| <a href="https://huggingface.co/spaces/HuggingFaceTB/smol-training-playbook"><img src="assets/reading-list/logos/huggingface.svg" alt="Hugging Face" title="Hugging Face" width="20" height="20"></a> | **[The Smol Training Playbook](https://huggingface.co/spaces/HuggingFaceTB/smol-training-playbook)** | Guide | Playbook for training small LLMs end to end. |
-| <a href="https://developer.nvidia.com/blog/mastering-llm-techniques-training/"><img src="assets/reading-list/logos/nvidia.svg" alt="NVIDIA" title="NVIDIA" width="20" height="20"></a> | **[Mastering LLM Techniques: Training](https://developer.nvidia.com/blog/mastering-llm-techniques-training/)** | Blog | Transformer training building blocks: tokenization, self-attention, FlashAttention and grouped-query attention. |
+### Foundations and Architecture
 
 #### Architecture and scaling laws
 
@@ -182,12 +171,16 @@ Selected talks, papers, courses, books, documentation and tools, grouped by topi
 | <a href="https://gorilla.cs.berkeley.edu/leaderboard.html"><img src="assets/reading-list/icons/article.svg" alt="Article" title="Article" width="20" height="20"></a> | **[Berkeley Function Calling Leaderboard (BFCL) V4](https://gorilla.cs.berkeley.edu/leaderboard.html)**<br>Also: [Gorilla repository](https://github.com/ShishirPatil/gorilla). | Leaderboard | Leaderboard and harness for tool and function calling. |
 | <a href="https://github.com/harbor-framework/terminal-bench-2"><img src="assets/reading-list/logos/github.svg" alt="GitHub" title="GitHub" width="20" height="20"></a> | **[Terminal-Bench 2](https://github.com/harbor-framework/terminal-bench-2)**<br>Also: [Terminal-Bench 1](https://github.com/harbor-framework/terminal-bench-1). | Repo | Second major version of the Terminal-Bench agent benchmark. |
 
-### Distributed Training and Systems
+### Training and Distributed Systems
 
-#### Distributed training
+#### Training recipes and distributed training
 
 | Source | Resource | Type | Note |
 |:-:|:---|:---|:---|
+| <a href="https://www.youtube.com/watch?v=fLUtUkqYHnQ"><img src="assets/reading-list/logos/youtube.svg" alt="YouTube" title="YouTube" width="20" height="20"></a> | **[Everything I Learned Training Frontier Small Models](https://www.youtube.com/watch?v=fLUtUkqYHnQ)** | Video | Data and post-training choices behind training small frontier models. |
+| <a href="https://www.youtube.com/watch?v=qLEBXkHb_w4"><img src="assets/reading-list/logos/youtube.svg" alt="YouTube" title="YouTube" width="20" height="20"></a> | **[Give Me 35 Minutes, I'll Make LLM Pre-training Click Forever](https://www.youtube.com/watch?v=qLEBXkHb_w4)** | Video | Short, focused overview of LLM pretraining. |
+| <a href="https://www.youtube.com/watch?v=vHCVNr0uX_k"><img src="assets/reading-list/logos/youtube.svg" alt="YouTube" title="YouTube" width="20" height="20"></a> | **[Techniques for Efficient and Reproducible Foundation Model Pre-Training](https://www.youtube.com/watch?v=vHCVNr0uX_k)** | Video | A pretraining workflow: data curation, mixture and ordering, and architecture iteration. |
+| <a href="https://www.youtube.com/watch?v=V2L6hufE2X4"><img src="assets/reading-list/logos/youtube.svg" alt="YouTube" title="YouTube" width="20" height="20"></a> | **[Understanding the end-to-end LLM training and inference pipeline](https://www.youtube.com/watch?v=V2L6hufE2X4)** | Video | End-to-end pipeline from pretraining, SFT and RLHF to deployment, cost and GPU choice. |
 | <a href="https://www.youtube.com/watch?v=dHAEc9dmsF4"><img src="assets/reading-list/logos/youtube.svg" alt="YouTube" title="YouTube" width="20" height="20"></a> | **[Distributed LLM Training Explained: Data, Tensor and Pipeline Parallelism](https://www.youtube.com/watch?v=dHAEc9dmsF4)** | Video | Training a 70B model on 512 GPUs: ZeRO, FSDP and what fails on long runs. |
 | <a href="https://www.youtube.com/watch?v=lrEL8y8oy7c"><img src="assets/reading-list/logos/youtube.svg" alt="YouTube" title="YouTube" width="20" height="20"></a> | **[Give Me 1 Hour, I'll Make LLM Training Engines Click Forever](https://www.youtube.com/watch?v=lrEL8y8oy7c)** | Video | How large-scale training stacks are put together. |
 | <a href="https://www.youtube.com/watch?v=gHaNUcS1_O4"><img src="assets/reading-list/logos/youtube.svg" alt="YouTube" title="YouTube" width="20" height="20"></a> | **[Efficient Large-Scale Language Model Training on GPU Clusters Using Megatron-LM](https://www.youtube.com/watch?v=gHaNUcS1_O4)** | Video | Talk on the Megatron-LM paper for training on GPU clusters. |
@@ -198,6 +191,8 @@ Selected talks, papers, courses, books, documentation and tools, grouped by topi
 | <a href="https://arxiv.org/abs/1806.03377"><img src="assets/reading-list/logos/arxiv.svg" alt="arXiv" title="arXiv" width="20" height="20"></a> | **[PipeDream: Fast and Efficient Pipeline Parallel DNN Training](https://arxiv.org/abs/1806.03377)** | Paper | Pipeline-parallel training paper with the 1F1B schedule later used for large LLMs. |
 | <a href="https://aclanthology.org/2023.acl-long.134/"><img src="assets/reading-list/icons/paper.svg" alt="Paper" title="Paper" width="20" height="20"></a> | **[Sequence Parallelism: Long Sequence Training from System Perspective](https://aclanthology.org/2023.acl-long.134/)** | Paper | Sequence (ring) parallelism for long-context training. |
 | <a href="https://arxiv.org/abs/2511.17127"><img src="assets/reading-list/logos/arxiv.svg" alt="arXiv" title="arXiv" width="20" height="20"></a> | **[Training Foundation Models on a Full-Stack AMD Platform: Compute, Networking, and System Design](https://arxiv.org/abs/2511.17127)** | Paper | Case study of large MoE pretraining on MI300X GPUs: collectives, sizing and operations. |
+| <a href="https://huggingface.co/spaces/HuggingFaceTB/smol-training-playbook"><img src="assets/reading-list/logos/huggingface.svg" alt="Hugging Face" title="Hugging Face" width="20" height="20"></a> | **[The Smol Training Playbook](https://huggingface.co/spaces/HuggingFaceTB/smol-training-playbook)** | Guide | Playbook for training small LLMs end to end. |
+| <a href="https://developer.nvidia.com/blog/mastering-llm-techniques-training/"><img src="assets/reading-list/logos/nvidia.svg" alt="NVIDIA" title="NVIDIA" width="20" height="20"></a> | **[Mastering LLM Techniques: Training](https://developer.nvidia.com/blog/mastering-llm-techniques-training/)** | Blog | Transformer training building blocks: tokenization, self-attention, FlashAttention and grouped-query attention. |
 | <a href="https://huggingface.co/spaces/nanotron/ultrascale-playbook"><img src="assets/reading-list/logos/huggingface.svg" alt="Hugging Face" title="Hugging Face" width="20" height="20"></a> | **[The Ultra-Scale Playbook: Training LLMs on GPU Clusters](https://huggingface.co/spaces/nanotron/ultrascale-playbook)**<br>Also: [walkthrough](https://www.youtube.com/watch?v=og8Y6z2xC0I), [talk](https://www.youtube.com/watch?v=_Ig6_gAgFaQ), [PyTorch Foundation talk](https://www.youtube.com/watch?v=8XXfOj-IUdY), [GPU MODE lecture](https://www.youtube.com/watch?v=1E8GDR8QXKw), [Stanford CS25 talk, adds MoE](https://www.youtube.com/watch?v=I5BKi32IEa8). | Guide | Guide from 4,000+ scaling experiments: data, tensor, pipeline, context and expert parallelism, ZeRO, kernels. |
 | <a href="https://developer.nvidia.com/blog/efficiently-scale-llm-training-across-a-large-gpu-cluster-with-alpa-and-ray/"><img src="assets/reading-list/logos/nvidia.svg" alt="NVIDIA" title="NVIDIA" width="20" height="20"></a> | **[Efficiently Scale LLM Training Across a Large GPU Cluster with Alpa and Ray](https://developer.nvidia.com/blog/efficiently-scale-llm-training-across-a-large-gpu-cluster-with-alpa-and-ray/)** | Blog | How Alpa plans parallelism and Ray runs it across a GPU cluster. |
 | <a href="https://wrightfunctions.com/articles/training-on-16000-gpus/"><img src="assets/reading-list/icons/article.svg" alt="Article" title="Article" width="20" height="20"></a> | **[How Do You Train One Model on 16,000 GPUs?](https://wrightfunctions.com/articles/training-on-16000-gpus/)** | Blog | Practitioner account of large-scale training failures and coordination. |
