@@ -510,25 +510,20 @@
 
   window.addEventListener("hashchange", function () { readHash(); update(); });
 
-  /* Theme: auto, light, dark */
+  /* Theme: dark (default) or light, the same setting as alihashemi-ai.github.io (localStorage "theme"). */
 
   var themeBtn = document.getElementById("theme-toggle");
-  var themeLabel = document.getElementById("theme-label");
-  var THEME_NAMES = { auto: "Auto", light: "Light", dark: "Dark" };
   function applyTheme(mode) {
-    if (mode === "light" || mode === "dark") document.documentElement.setAttribute("data-theme", mode);
-    else document.documentElement.removeAttribute("data-theme");
+    document.documentElement.setAttribute("data-theme", mode);
     themeBtn.setAttribute("data-mode", mode);
-    themeLabel.textContent = THEME_NAMES[mode];
-    themeBtn.setAttribute("aria-label", "Colour theme: " + (mode === "auto" ? "match system" : mode) + ". Click to change.");
+    themeBtn.setAttribute("aria-label", "Switch to " + (mode === "light" ? "dark" : "light") + " theme");
   }
-  var savedTheme = "auto";
-  try { savedTheme = localStorage.getItem("rl-theme") || "auto"; } catch (e) {}
+  var savedTheme = "dark";
+  try { savedTheme = localStorage.getItem("theme") === "light" ? "light" : "dark"; } catch (e) {}
   applyTheme(savedTheme);
   themeBtn.addEventListener("click", function () {
-    var order = ["auto", "light", "dark"];
-    var next = order[(order.indexOf(themeBtn.getAttribute("data-mode")) + 1) % order.length];
-    try { if (next === "auto") localStorage.removeItem("rl-theme"); else localStorage.setItem("rl-theme", next); } catch (e) {}
+    var next = themeBtn.getAttribute("data-mode") === "light" ? "dark" : "light";
+    try { localStorage.setItem("theme", next); } catch (e) {}
     applyTheme(next);
   });
 

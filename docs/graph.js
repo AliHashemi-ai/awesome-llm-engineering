@@ -697,24 +697,22 @@
     setTimeout(function () { fit(selected ? nodes.filter(function (o) { return focusSet.has(o.id); }) : null, 300); }, 30);
   });
 
-  /* Theme toggle, shared with the explorer (localStorage rl-theme) */
+  /* Theme: dark (default) or light, the same setting as alihashemi-ai.github.io and the explorer (localStorage "theme"). */
   var themeBtn = document.getElementById("theme");
   function applyTheme(mode) {
-    if (mode === "light" || mode === "dark") document.documentElement.setAttribute("data-theme", mode);
-    else document.documentElement.removeAttribute("data-theme");
-    themeBtn.textContent = { auto: "Auto", light: "Light", dark: "Dark" }[mode];
-    themeBtn.setAttribute("aria-label", "Colour theme: " + (mode === "auto" ? "match system" : mode) + ". Click to change.");
+    document.documentElement.setAttribute("data-theme", mode);
+    themeBtn.setAttribute("aria-label", "Switch to " + (mode === "light" ? "dark" : "light") + " theme");
     readTheme(); renderLegend(); if (selected) renderDetail(selected); draw();
   }
-  var mode0 = "auto";
-  try { mode0 = localStorage.getItem("rl-theme") || "auto"; } catch (e) {}
+  var mode0 = "dark";
+  try { mode0 = localStorage.getItem("theme") === "light" ? "light" : "dark"; } catch (e) {}
   themeBtn.addEventListener("click", function () {
-    var order = ["auto", "light", "dark"], cur = document.documentElement.getAttribute("data-theme") || "auto";
-    var next = order[(order.indexOf(cur) + 1) % 3];
-    try { if (next === "auto") localStorage.removeItem("rl-theme"); else localStorage.setItem("rl-theme", next); } catch (e) {}
+    var next = document.documentElement.getAttribute("data-theme") === "light" ? "dark" : "light";
+    try { localStorage.setItem("theme", next); } catch (e) {}
     applyTheme(next);
   });
-  window.matchMedia("(prefers-color-scheme: dark)").addEventListener("change", function () { readTheme(); renderLegend(); draw(); });
+  // Labels use the brand web fonts (Fraunces, Inter): measure and draw again once they have loaded.
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(function () { draw(); if (PREVIEW) render(); });
 
   /* Stats, intro, legend */
   var c = D.meta.counts, g = D.meta.graphify || {};
@@ -726,7 +724,7 @@
     " methods, tools and labs connect resources in more than one topic. Every link says why it exists.";
   var commBtn = document.querySelector('#colormode button[data-mode="community"]');
   if (g.algorithm) commBtn.title = "Communities computed by Graphify " + (g.version || "") + " (" + g.algorithm + ")";
-  document.getElementById("built").innerHTML = 'Built from the README with <a href="https://github.com/Graphify-Labs/graphify">Graphify</a>' +
+  document.getElementById("built").innerHTML = 'Curated by <a href="https://alihashemi-ai.github.io/">Ali Hashemi</a>, Ph.D.; built from the README with <a href="https://github.com/Graphify-Labs/graphify">Graphify</a>' +
     (g.algorithm ? " (" + esc(g.algorithm) + " communities)" : "") + ".";
   document.getElementById("preview-sub").textContent = c.resource + " resources · " + c.topic + " topics · " + (c.method + c.tool) + " methods and tools · " + c.org + " labs";
 

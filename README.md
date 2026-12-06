@@ -824,7 +824,9 @@ Articles include:
 
 ### About
 
-I am **Ali Hashemi**, Ph.D. (TU Berlin), an AI/ML researcher working on LLM evaluation, benchmarking, model compression and efficient inference.
+I am **Ali Hashemi**, Ph.D. (TU Berlin, 2022), a Senior LLM Researcher and Tech Lead. I make LLMs measurable, smaller and ready to ship.
+
+I lead LLM evals, from benchmarks and LLM-as-judge to rigorous release gates, and work on LLM compression, healing with SFT and distillation, then RL (RLHF, GRPO). Before that I was a Machine Learning Research Scientist at BIFOLD in Berlin. I have published 10+ papers, including NeurIPS.
 
 This list collects resources I have read, watched or used, covering data, training, evaluation, inference and systems for LLMs. Each one is chosen for practical depth. Within every subsection, free resources come first and paid ones are labelled (paid).
 
