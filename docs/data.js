@@ -213,10 +213,10 @@ window.READING_LIST = {
     {
      "name": "Published books (paid)",
      "slug": "published-books-paid",
-     "count": 19
+     "count": 22
     }
    ],
-   "count": 23
+   "count": 26
   },
   {
    "name": "Tools and Libraries",
@@ -3524,6 +3524,57 @@ window.READING_LIST = {
   },
   {
    "id": 179,
+   "title": "AI-Native Software Engineering (paid)",
+   "url": "https://www.oreilly.com/library/view/ai-native-software-engineering/0642572352530/",
+   "author": "",
+   "description": "Building production software with AI agents, context engineering and spec-driven development.",
+   "also": [],
+   "paid": true,
+   "section": "books",
+   "subsection": "published-books-paid",
+   "type": "book",
+   "label": "Book",
+   "youtubeId": null,
+   "host": "oreilly.com",
+   "logo": "assets/reading-list/logos/oreilly.svg",
+   "source": "O'Reilly"
+  },
+  {
+   "id": 180,
+   "title": "Distributed AI Systems (paid)",
+   "url": "https://distaisys.com/",
+   "author": "",
+   "description": "Code-first guide to distributed training, inference and production serving.",
+   "also": [],
+   "paid": true,
+   "section": "books",
+   "subsection": "published-books-paid",
+   "type": "book",
+   "label": "Book",
+   "youtubeId": null,
+   "host": "distaisys.com",
+   "logo": "assets/reading-list/icons/book.svg",
+   "source": null
+  },
+  {
+   "id": 181,
+   "title": "Building LLMs for Production (paid)",
+   "url": "https://towardsai.com/academy/building-llms-for-production/",
+   "author": "",
+   "description": "Ebook on prompting, RAG, fine-tuning, agents and deployment, also taught as an interactive course.",
+   "also": [],
+   "paid": true,
+   "section": "books",
+   "subsection": "published-books-paid",
+   "type": "book",
+   "label": "Book",
+   "youtubeId": null,
+   "host": "towardsai.com",
+   "logo": "assets/reading-list/icons/book.svg",
+   "source": null
+  },
+  {
+   "id": 182,
    "title": "lm-evaluation-harness",
    "url": "https://github.com/EleutherAI/lm-evaluation-harness",
    "author": "",
@@ -3540,7 +3591,7 @@ window.READING_LIST = {
    "source": "GitHub"
   },
   {
-   "id": 180,
+   "id": 183,
    "title": "Harbor",
    "url": "https://github.com/harbor-framework/harbor",
    "author": "",
@@ -3563,7 +3614,7 @@ window.READING_LIST = {
    "source": "GitHub"
   },
   {
-   "id": 181,
+   "id": 184,
    "title": "Terminal-Bench 1",
    "url": "https://github.com/harbor-framework/terminal-bench-1",
    "author": "",
@@ -3586,7 +3637,7 @@ window.READING_LIST = {
    "source": "GitHub"
   },
   {
-   "id": 182,
+   "id": 185,
    "title": "NVIDIA NeMo Skills",
    "url": "https://github.com/NVIDIA-NeMo/Skills",
    "author": "",
@@ -3609,7 +3660,7 @@ window.READING_LIST = {
    "source": "GitHub"
   },
   {
-   "id": 183,
+   "id": 186,
    "title": "NeMo Evaluator",
    "url": "https://github.com/NVIDIA-NeMo/Evaluator",
    "author": "",
@@ -3626,7 +3677,7 @@ window.READING_LIST = {
    "source": "GitHub"
   },
   {
-   "id": 184,
+   "id": 187,
    "title": "AutoFA: Towards Targeted AI Improvement",
    "url": "https://github.com/NVIDIA/AutoFA",
    "author": "",
@@ -3649,7 +3700,7 @@ window.READING_LIST = {
    "source": "GitHub"
   },
   {
-   "id": 185,
+   "id": 188,
    "title": "EvalScope",
    "url": "https://github.com/modelscope/evalscope",
    "author": "",
@@ -3672,7 +3723,7 @@ window.READING_LIST = {
    "source": "GitHub"
   },
   {
-   "id": 186,
+   "id": 189,
    "title": "DeepEval",
    "url": "https://github.com/confident-ai/deepeval",
    "author": "",
@@ -3689,7 +3740,7 @@ window.READING_LIST = {
    "source": "GitHub"
   },
   {
-   "id": 187,
+   "id": 190,
    "title": "eval-author",
    "url": "https://github.com/NVIDIA-NeMo/eval-author",
    "author": "",
@@ -3706,7 +3757,7 @@ window.READING_LIST = {
    "source": "GitHub"
   },
   {
-   "id": 188,
+   "id": 191,
    "title": "Profiling in PyTorch (Part 1): A Beginner's Guide to torch.profiler",
    "url": "https://huggingface.co/blog/torch-profiler",
    "author": "",
@@ -3723,7 +3774,7 @@ window.READING_LIST = {
    "source": "Hugging Face"
   },
   {
-   "id": 189,
+   "id": 192,
    "title": "Accelerate documentation",
    "url": "https://huggingface.co/docs/accelerate/en/index",
    "author": "",
@@ -3740,7 +3791,7 @@ window.READING_LIST = {
    "source": "Hugging Face"
   },
   {
-   "id": 190,
+   "id": 193,
    "title": "PyTorch Distributed Overview",
    "url": "https://docs.pytorch.org/tutorials/beginner/dist_overview.html",
    "author": "",
@@ -3757,7 +3808,7 @@ window.READING_LIST = {
    "source": "PyTorch"
   },
   {
-   "id": 191,
+   "id": 194,
    "title": "Megatron-LM",
    "url": "https://github.com/NVIDIA/Megatron-LM",
    "author": "",
@@ -3780,7 +3831,7 @@ window.READING_LIST = {
    "source": "GitHub"
   },
   {
-   "id": 192,
+   "id": 195,
    "title": "TransformerEngine",
    "url": "https://github.com/NVIDIA/TransformerEngine",
    "author": "",
@@ -3797,7 +3848,7 @@ window.READING_LIST = {
    "source": "GitHub"
   },
   {
-   "id": 193,
+   "id": 196,
    "title": "DeepEP",
    "url": "https://github.com/deepseek-ai/DeepEP",
    "author": "",
@@ -3814,7 +3865,7 @@ window.READING_LIST = {
    "source": "GitHub"
   },
   {
-   "id": 194,
+   "id": 197,
    "title": "verl",
    "url": "https://github.com/verl-project/verl",
    "author": "",
@@ -3831,7 +3882,7 @@ window.READING_LIST = {
    "source": "GitHub"
   },
   {
-   "id": 195,
+   "id": 198,
    "title": "NVIDIA Model Optimizer",
    "url": "https://github.com/NVIDIA/Model-Optimizer",
    "author": "",
@@ -3854,7 +3905,7 @@ window.READING_LIST = {
    "source": "GitHub"
   },
   {
-   "id": 196,
+   "id": 199,
    "title": "Megatron-Bridge",
    "url": "https://github.com/NVIDIA-NeMo/Megatron-Bridge",
    "author": "",
@@ -3871,7 +3922,7 @@ window.READING_LIST = {
    "source": "GitHub"
   },
   {
-   "id": 197,
+   "id": 200,
    "title": "Automodel",
    "url": "https://github.com/NVIDIA-NeMo/Automodel",
    "author": "",
@@ -3888,7 +3939,7 @@ window.READING_LIST = {
    "source": "GitHub"
   },
   {
-   "id": 198,
+   "id": 201,
    "title": "Datasets documentation",
    "url": "https://huggingface.co/docs/datasets/en/index",
    "author": "",
@@ -3905,7 +3956,7 @@ window.READING_LIST = {
    "source": "Hugging Face"
   },
   {
-   "id": 199,
+   "id": 202,
    "title": "Chat templates",
    "url": "https://huggingface.co/docs/transformers/en/chat_templating",
    "author": "",
@@ -3922,7 +3973,7 @@ window.READING_LIST = {
    "source": "Hugging Face"
   },
   {
-   "id": 200,
+   "id": 203,
    "title": "mesanu",
    "url": "https://www.youtube.com/@mesanu1/videos",
    "author": "",
@@ -3939,7 +3990,7 @@ window.READING_LIST = {
    "source": "YouTube"
   },
   {
-   "id": 201,
+   "id": 204,
    "title": "hu-po",
    "url": "https://www.youtube.com/@hu-po/streams",
    "author": "",
@@ -3956,7 +4007,7 @@ window.READING_LIST = {
    "source": "YouTube"
   },
   {
-   "id": 202,
+   "id": 205,
    "title": "Department of Evals",
    "url": "https://departmentofevals.substack.com/about",
    "author": "",
@@ -3973,12 +4024,33 @@ window.READING_LIST = {
    "source": "Substack"
   },
   {
-   "id": 203,
+   "id": 206,
    "title": "Thinking Machines Lab research blog (Connectionism)",
    "url": "https://thinkingmachines.ai/blog/",
    "author": "",
    "description": "Research blog with posts on 4-bit training, on-policy distillation, LoRA and modular manifolds.",
-   "also": [],
+   "also": [
+    {
+     "label": "Defeating Nondeterminism in LLM Inference",
+     "url": "https://thinkingmachines.ai/blog/defeating-nondeterminism-in-llm-inference/",
+     "paid": false
+    },
+    {
+     "label": "On-Policy Distillation",
+     "url": "https://thinkingmachines.ai/blog/on-policy-distillation/",
+     "paid": false
+    },
+    {
+     "label": "Modular Manifolds",
+     "url": "https://thinkingmachines.ai/blog/modular-manifolds/",
+     "paid": false
+    },
+    {
+     "label": "End-to-End 4-Bit Training",
+     "url": "https://thinkingmachines.ai/blog/end-to-end-4-bit-training/",
+     "paid": false
+    }
+   ],
    "paid": false,
    "section": "channels-and-newsletters",
    "subsection": "ai-labs",
@@ -3990,12 +4062,33 @@ window.READING_LIST = {
    "source": null
   },
   {
-   "id": 204,
+   "id": 207,
    "title": "Aleph Alpha blog",
    "url": "https://aleph-alpha.com/blog/",
    "author": "",
    "description": "Research and engineering posts on sparse attention, adaptive reasoning, RL environments and tokenizers.",
-   "also": [],
+   "also": [
+    {
+     "label": "YASA sparse attention",
+     "url": "https://aleph-alpha.com/en/blog/sparse-attention-in-bienenelfe-1-1/",
+     "paid": false
+    },
+    {
+     "label": "Balancing Experts at Two Scales",
+     "url": "https://aleph-alpha.com/en/blog/balancing-experts-at-two-scales/",
+     "paid": false
+    },
+    {
+     "label": "Mind the Tokenizer",
+     "url": "https://aleph-alpha.com/en/blog/mind-the-tokenizer/",
+     "paid": false
+    },
+    {
+     "label": "RL environments are an infra problem",
+     "url": "https://aleph-alpha.com/en/blog/why-rl-environments-have-always-been-an-infra-problem/",
+     "paid": false
+    }
+   ],
    "paid": false,
    "section": "channels-and-newsletters",
    "subsection": "ai-labs",
@@ -4007,12 +4100,33 @@ window.READING_LIST = {
    "source": null
   },
   {
-   "id": 205,
+   "id": 208,
    "title": "Sakana AI research publications",
    "url": "https://pub.sakana.ai/",
    "author": "",
    "description": "Interactive research publications, including LLM-guided algorithm discovery and the Continuous Thought Machine.",
-   "also": [],
+   "also": [
+    {
+     "label": "Continuous Thought Machines",
+     "url": "https://pub.sakana.ai/ctm/",
+     "paid": false
+    },
+    {
+     "label": "DroPE context extension",
+     "url": "https://pub.sakana.ai/DroPE/",
+     "paid": false
+    },
+    {
+     "label": "Transformer²",
+     "url": "https://sakana.ai/transformer-squared/",
+     "paid": false
+    },
+    {
+     "label": "Evolutionary Model Merge",
+     "url": "https://sakana.ai/evolutionary-model-merge/",
+     "paid": false
+    }
+   ],
    "paid": false,
    "section": "channels-and-newsletters",
    "subsection": "ai-labs",
@@ -4024,12 +4138,33 @@ window.READING_LIST = {
    "source": null
   },
   {
-   "id": 206,
+   "id": 209,
    "title": "Black Forest Labs research",
    "url": "https://bfl.ai/research",
    "author": "",
    "description": "Research papers and technical reports on FLUX models, flow matching and latent space analysis.",
-   "also": [],
+   "also": [
+    {
+     "label": "FLUNG language flow model",
+     "url": "https://bfl.ai/research/flung",
+     "paid": false
+    },
+    {
+     "label": "Self-Supervised Flow Matching",
+     "url": "https://bfl.ai/research/self-flow",
+     "paid": false
+    },
+    {
+     "label": "FLUX.2 latent space analysis",
+     "url": "https://bfl.ai/research/representation-comparison",
+     "paid": false
+    },
+    {
+     "label": "FLUX.1 Kontext paper",
+     "url": "https://arxiv.org/abs/2506.15742",
+     "paid": false
+    }
+   ],
    "paid": false,
    "section": "channels-and-newsletters",
    "subsection": "ai-labs",
@@ -4041,12 +4176,33 @@ window.READING_LIST = {
    "source": null
   },
   {
-   "id": 207,
+   "id": 210,
    "title": "Poolside research",
    "url": "https://poolside.ai/research",
    "author": "",
    "description": "The Model Factory platform for training, evaluation, RL from code execution and data mixing.",
-   "also": [],
+   "also": [
+    {
+     "label": "Titan distributed training",
+     "url": "https://poolside.ai/blog/titan-the-model-factory-s-furnace",
+     "paid": false
+    },
+    {
+     "label": "Code execution environment",
+     "url": "https://poolside.ai/blog/designing-a-world-class-code-execution-environment",
+     "paid": false
+    },
+    {
+     "label": "Benchmark hacking",
+     "url": "https://poolside.ai/blog/through-the-looking-glass",
+     "paid": false
+    },
+    {
+     "label": "Laguna XS.2 and M.1 deep dive",
+     "url": "https://poolside.ai/blog/laguna-a-deeper-dive",
+     "paid": false
+    }
+   ],
    "paid": false,
    "section": "channels-and-newsletters",
    "subsection": "ai-labs",

@@ -17,7 +17,7 @@
 
 ## Reading list
 
-**207 resources · 12 topics · 50 videos · 13 playlists**
+**210 resources · 12 topics · 50 videos · 13 playlists**
 
 [Interactive explorer in docs/index.html](https://github.com/AliHashemi-ai/awesome-llm-engineering/blob/main/docs/index.html) provides search, topic filters and card or list views. Prepared for local preview; GitHub Pages publication is pending.
 
@@ -40,7 +40,7 @@ Selected talks, papers, courses, books, documentation and tools, grouped by topi
 <td width="33%"><a href="#agents"><strong>Agents</strong></a><br><sub>13 resources</sub></td>
 </tr>
 <tr>
-<td width="33%"><a href="#books"><strong>Books</strong></a><br><sub>23 resources</sub></td>
+<td width="33%"><a href="#books"><strong>Books</strong></a><br><sub>26 resources</sub></td>
 <td width="33%"><a href="#tools-and-libraries"><strong>Tools and Libraries</strong></a><br><sub>21 resources</sub></td>
 <td width="33%"><a href="#channels-and-newsletters"><strong>Channels and Newsletters</strong></a><br><sub>8 resources</sub></td>
 </tr>
@@ -381,6 +381,9 @@ Selected talks, papers, courses, books, documentation and tools, grouped by topi
 | <a href="https://www.manning.com/books/build-an-ai-agent-from-scratch"><img src="assets/reading-list/logos/manning.svg" alt="Manning" title="Manning" width="20" height="20"></a> | **[Build an AI Agent (From Scratch) (paid)](https://www.manning.com/books/build-an-ai-agent-from-scratch)**<br>Also: [code](https://github.com/shangrilar/ai-agent-from-scratch). | Book | Building LLM-directed agent loops with structured outputs, tool calling and context engineering. |
 | <a href="https://www.manning.com/books/build-a-reasoning-model-from-scratch"><img src="assets/reading-list/logos/manning.svg" alt="Manning" title="Manning" width="20" height="20"></a> | **[Build a Reasoning Model (From Scratch) (paid)](https://www.manning.com/books/build-a-reasoning-model-from-scratch)**<br>Also: [code](https://github.com/rasbt/reasoning-from-scratch). | Book | Builds reasoning methods step by step: evaluation, inference-time scaling, reinforcement learning and distillation. |
 | <a href="https://www.packtpub.com/en-us/product/building-agentic-ai-systems-9781801079273"><img src="assets/reading-list/logos/packt.svg" alt="Packt" title="Packt" width="20" height="20"></a> | **[Building Agentic AI Systems (paid)](https://www.packtpub.com/en-us/product/building-agentic-ai-systems-9781801079273)**<br>Also: [code](https://github.com/PacktPublishing/Building-Agentic-AI-Systems). | Book | Designing autonomous AI agents with reflection, tool use, planning, collaboration, trust and safety. |
+| <a href="https://www.oreilly.com/library/view/ai-native-software-engineering/0642572352530/"><img src="assets/reading-list/logos/oreilly.svg" alt="O'Reilly" title="O'Reilly" width="20" height="20"></a> | **[AI-Native Software Engineering (paid)](https://www.oreilly.com/library/view/ai-native-software-engineering/0642572352530/)** | Book | Building production software with AI agents, context engineering and spec-driven development. |
+| <a href="https://distaisys.com/"><img src="assets/reading-list/icons/book.svg" alt="Book" title="Book" width="20" height="20"></a> | **[Distributed AI Systems (paid)](https://distaisys.com/)** | Book | Code-first guide to distributed training, inference and production serving. |
+| <a href="https://towardsai.com/academy/building-llms-for-production/"><img src="assets/reading-list/icons/book.svg" alt="Book" title="Book" width="20" height="20"></a> | **[Building LLMs for Production (paid)](https://towardsai.com/academy/building-llms-for-production/)** | Book | Ebook on prompting, RAG, fine-tuning, agents and deployment, also taught as an interactive course. |
 
 ### Tools and Libraries
 
@@ -432,11 +435,11 @@ Selected talks, papers, courses, books, documentation and tools, grouped by topi
 
 | Source | Resource | Type | Note |
 |:-:|:---|:---|:---|
-| <a href="https://thinkingmachines.ai/blog/"><img src="assets/reading-list/icons/article.svg" alt="Article" title="Article" width="20" height="20"></a> | **[Thinking Machines Lab research blog (Connectionism)](https://thinkingmachines.ai/blog/)** | Blog | Research blog with posts on 4-bit training, on-policy distillation, LoRA and modular manifolds. |
-| <a href="https://aleph-alpha.com/blog/"><img src="assets/reading-list/icons/article.svg" alt="Article" title="Article" width="20" height="20"></a> | **[Aleph Alpha blog](https://aleph-alpha.com/blog/)** | Blog | Research and engineering posts on sparse attention, adaptive reasoning, RL environments and tokenizers. |
-| <a href="https://pub.sakana.ai/"><img src="assets/reading-list/icons/article.svg" alt="Article" title="Article" width="20" height="20"></a> | **[Sakana AI research publications](https://pub.sakana.ai/)** | Research | Interactive research publications, including LLM-guided algorithm discovery and the Continuous Thought Machine. |
-| <a href="https://bfl.ai/research"><img src="assets/reading-list/icons/article.svg" alt="Article" title="Article" width="20" height="20"></a> | **[Black Forest Labs research](https://bfl.ai/research)** | Research | Research papers and technical reports on FLUX models, flow matching and latent space analysis. |
-| <a href="https://poolside.ai/research"><img src="assets/reading-list/icons/article.svg" alt="Article" title="Article" width="20" height="20"></a> | **[Poolside research](https://poolside.ai/research)** | Research | The Model Factory platform for training, evaluation, RL from code execution and data mixing. |
+| <a href="https://thinkingmachines.ai/blog/"><img src="assets/reading-list/icons/article.svg" alt="Article" title="Article" width="20" height="20"></a> | **[Thinking Machines Lab research blog (Connectionism)](https://thinkingmachines.ai/blog/)**<br>Also: [Defeating Nondeterminism in LLM Inference](https://thinkingmachines.ai/blog/defeating-nondeterminism-in-llm-inference/), [On-Policy Distillation](https://thinkingmachines.ai/blog/on-policy-distillation/), [Modular Manifolds](https://thinkingmachines.ai/blog/modular-manifolds/), [End-to-End 4-Bit Training](https://thinkingmachines.ai/blog/end-to-end-4-bit-training/). | Blog | Research blog with posts on 4-bit training, on-policy distillation, LoRA and modular manifolds. |
+| <a href="https://aleph-alpha.com/blog/"><img src="assets/reading-list/icons/article.svg" alt="Article" title="Article" width="20" height="20"></a> | **[Aleph Alpha blog](https://aleph-alpha.com/blog/)**<br>Also: [YASA sparse attention](https://aleph-alpha.com/en/blog/sparse-attention-in-bienenelfe-1-1/), [Balancing Experts at Two Scales](https://aleph-alpha.com/en/blog/balancing-experts-at-two-scales/), [Mind the Tokenizer](https://aleph-alpha.com/en/blog/mind-the-tokenizer/), [RL environments are an infra problem](https://aleph-alpha.com/en/blog/why-rl-environments-have-always-been-an-infra-problem/). | Blog | Research and engineering posts on sparse attention, adaptive reasoning, RL environments and tokenizers. |
+| <a href="https://pub.sakana.ai/"><img src="assets/reading-list/icons/article.svg" alt="Article" title="Article" width="20" height="20"></a> | **[Sakana AI research publications](https://pub.sakana.ai/)**<br>Also: [Continuous Thought Machines](https://pub.sakana.ai/ctm/), [DroPE context extension](https://pub.sakana.ai/DroPE/), [Transformer²](https://sakana.ai/transformer-squared/), [Evolutionary Model Merge](https://sakana.ai/evolutionary-model-merge/). | Research | Interactive research publications, including LLM-guided algorithm discovery and the Continuous Thought Machine. |
+| <a href="https://bfl.ai/research"><img src="assets/reading-list/icons/article.svg" alt="Article" title="Article" width="20" height="20"></a> | **[Black Forest Labs research](https://bfl.ai/research)**<br>Also: [FLUNG language flow model](https://bfl.ai/research/flung), [Self-Supervised Flow Matching](https://bfl.ai/research/self-flow), [FLUX.2 latent space analysis](https://bfl.ai/research/representation-comparison), [FLUX.1 Kontext paper](https://arxiv.org/abs/2506.15742). | Research | Research papers and technical reports on FLUX models, flow matching and latent space analysis. |
+| <a href="https://poolside.ai/research"><img src="assets/reading-list/icons/article.svg" alt="Article" title="Article" width="20" height="20"></a> | **[Poolside research](https://poolside.ai/research)**<br>Also: [Titan distributed training](https://poolside.ai/blog/titan-the-model-factory-s-furnace), [Code execution environment](https://poolside.ai/blog/designing-a-world-class-code-execution-environment), [Benchmark hacking](https://poolside.ai/blog/through-the-looking-glass), [Laguna XS.2 and M.1 deep dive](https://poolside.ai/blog/laguna-a-deeper-dive). | Research | The Model Factory platform for training, evaluation, RL from code execution and data mixing. |
 
 ## My notes
 
@@ -506,7 +509,7 @@ Suggestions and fixes are welcome.
 
 - **Suggest a resource or report a broken link:** [open an issue](https://github.com/AliHashemi-ai/awesome-llm-engineering/issues/new).
 - **Please include:** the link, the section it belongs in, one sentence on why it is useful, and whether it is free or paid.
-- **What gets in:** practical, high quality, publicly reachable, and linked without timestamps (no `t=` in video links).
+- **What gets in:** practical, high quality, publicly reachable, and with no timestamps in video links.
 - **Pull requests** are welcome too. Keep each one to a few related entries, and run `python3 scripts/build-reading-list-site.py` so the explorer data stays in sync.
 
 If you find this list useful, a star helps others find it.
