@@ -12,7 +12,7 @@ python3 scripts/build-reading-list-site.py          # writes docs/data.json and 
 python3 scripts/build-reading-list-site.py check    # verify only
 ```
 
-The script reads one table per subsection with the columns Source (logo), Resource, Type and Note. It recomputes each row's source logo, Type word and position (free before paid, then courses and playlists, videos, papers, blogs and guides, docs, repos, books) and rebuilds every row to confirm the exact title, URL, note and Also links.
+The script reads one table per subsection with the columns Source (logo), Resource, Type and Note. It recomputes each row's source logo, Type word and position (free before paid, then courses and playlists, videos, papers, blogs and guides, docs and datasets, repos, books) and rebuilds every row to confirm the exact title, URL, note and Also links.
 
 The price control follows the literal `(paid)` labels in the README. Unmarked entries have no such label. Availability and pricing are set by each source.
 

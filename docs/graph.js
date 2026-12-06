@@ -66,14 +66,25 @@
   var nTopics = D.meta.topics.length;
   // Shape the layout to the free screen area: the topic ellipse gets the same aspect ratio
   // (a little wider, since labels extend to the right), with a constant area.
-  var fw0 = PREVIEW ? window.innerWidth - 72 : window.innerWidth > 760 ? window.innerWidth - 410 : window.innerWidth - 48;
-  var fh0 = PREVIEW ? window.innerHeight - 128 : window.innerWidth > 760 ? window.innerHeight - 120 : window.innerHeight - 150;
-  var ratio = Math.max(0.5, Math.min(3.2, 1.25 * fw0 / Math.max(200, fh0)));
-  var RX = Math.sqrt(232000 * ratio), RY = Math.sqrt(232000 / ratio);
-  function anchor(slug) {
-    var a = -Math.PI / 2 + (topicIndex[slug] / nTopics) * Math.PI * 2;
-    return { x: Math.cos(a) * RX, y: Math.sin(a) * RY };
-  }
+  // The preview image is always rendered at 1280x640 (scripts/build-knowledge-graph.py); headless Chrome
+  // may report another window size while the page loads, so the preview uses the fixed size.
+  var fw0 = PREVIEW ? 1280 - 72 : window.innerWidth > 760 ? window.innerWidth - 410 : window.innerWidth - 48;
+  var fh0 = PREVIEW ? 640 - 128 : window.innerWidth > 760 ? window.innerHeight - 120 : window.innerHeight - 150;
+  var ratio = Math.max(0.5, Math.min(3.2, 0.95 * fw0 / Math.max(200, fh0)));
+  // The ellipse grows with the number of topic nodes, and each topic gets an arc in
+  // proportion to its size, so large neighbouring clusters do not run into each other.
+  var topicSize = {}, inTopics = 0;
+  nodes.forEach(function (n) { if (n.topic) { topicSize[n.topic] = (topicSize[n.topic] || 0) + 1; inTopics++; } });
+  var area = 232000 * Math.max(1, inTopics / 255);
+  var RX = Math.sqrt(area * ratio), RY = Math.sqrt(area / ratio);
+  var anchors = {}, weights = D.meta.topics.map(function (t) { return Math.sqrt(topicSize[t.slug] || 1) + 4; });
+  var wsum = weights.reduce(function (x, y) { return x + y; }, 0), acc = 0;
+  D.meta.topics.forEach(function (t, i) {
+    var a = -Math.PI / 2 + ((acc + weights[i] / 2) / wsum) * Math.PI * 2;
+    acc += weights[i];
+    anchors[t.slug] = { x: Math.cos(a) * RX, y: Math.sin(a) * RY };
+  });
+  function anchor(slug) { return anchors[slug]; }
   nodes.forEach(function (n, i) {
     if (n.topic) {
       var a = anchor(n.topic), j = (i * 2.399963) % (Math.PI * 2), rr = 18 + (i % 7) * 8;
@@ -287,6 +298,13 @@
         placed.push([p[0] - rr, p[1] - rr, p[0] + rr, p[1] + rr, n.id]);
       }
     });
+    // Topic names also try to keep off the smaller dots: of the free spots, the one covering the fewest wins.
+    var dots = order.filter(function (n) { return n.kind !== "topic"; }).map(function (n) { return transform.apply([n.x, n.y]); });
+    function dotsUnder(bx) {
+      var c = 0;
+      dots.forEach(function (d) { if (d[0] > bx[0] - 3 && d[0] < bx[2] + 3 && d[1] > bx[1] - 3 && d[1] < bx[3] + 3) c++; });
+      return c;
+    }
     cands.forEach(function (c) {
       var n = c.n, p = transform.apply([n.x, n.y]), txt = shortLabel(n);
       ctx.font = labelFont(n);
@@ -297,15 +315,19 @@
         // Put the topic name on the side facing away from its own cluster.
         spots = { right: [right, up, down, left], left: [left, up, down, right], up: [up, right, left, down], down: [down, right, left, up] }[n.side || "right"];
       }
-      var box = null, x = 0, y = 0;
-      for (var si = 0; si < spots.length && !box; si++) {
+      var box = null, x = 0, y = 0, best = Infinity;
+      for (var si = 0; si < spots.length && best > 0; si++) {
         var bx = [spots[si][0] - 2, spots[si][1] - h, spots[si][0] + w + 2, spots[si][1] + h];
         if (bx[2] > lx1 || bx[0] < lx0 || bx[1] < 8 || bx[3] > H - 8) continue;
         var clash = placed.some(function (o) { return o[4] !== n.id && bx[0] < o[2] && bx[2] > o[0] && bx[1] < o[3] && bx[3] > o[1]; });
-        if (!clash) { box = bx; x = spots[si][0]; y = spots[si][1]; }
+        if (clash) continue;
+        var cost = n.kind === "topic" ? dotsUnder(bx) : 0;
+        if (cost < best) { best = cost; box = bx; x = spots[si][0]; y = spots[si][1]; }
       }
       if (!box) {
-        if (c.pr > 1) return;
+        // Topic names are forced in only when there is room; in a small frame (the mobile sheet open)
+        // the topic chips name them instead, so overlapping names are dropped.
+        if (c.pr > 1 || (c.pr === 1 && (fr.y1 - fr.y0 < 380 || fr.x1 - fr.x0 < 300))) return;
         x = Math.max(lx0 + 2, Math.min(spots[0][0], lx1 - w - 2)); y = spots[0][1]; box = [x - 2, y - h, x + w + 2, y + h];
       }
       placed.push(box);
@@ -558,14 +580,16 @@
   var resizeTimer = 0;
   window.addEventListener("resize", function () {
     resize(); clearTimeout(resizeTimer);
+    if (PREVIEW) { fit(null, 0); render(); return; } // headless Chrome resizes the window after load
     resizeTimer = setTimeout(function () { fit(selected ? nodes.filter(function (o) { return focusSet.has(o.id); }) : null, 0); }, 120);
   });
 
-  sim.tick(REDUCED ? 450 : 220);
+  var STILL = REDUCED || PREVIEW; // the preview image is rendered from a settled layout, without animation
+  sim.tick(STILL ? 450 : 220);
   nodes.forEach(function (n) { if (n.kind === "topic") n.side = topicSide(n); });
-  if (!REDUCED) sim.alpha(0.2).on("tick", draw).restart();
+  if (!STILL) sim.alpha(0.2).on("tick", draw).restart();
   fit(null, 0);
-  if (!REDUCED) sim.on("end", function () { nodes.forEach(function (n) { if (n.kind === "topic") n.side = topicSide(n); }); if (!selected) fit(null, 500); });
+  if (!STILL) sim.on("end", function () { nodes.forEach(function (n) { if (n.kind === "topic") n.side = topicSide(n); }); if (!selected) fit(null, 500); });
 
   var m = /node=([^&]+)/.exec(location.hash);
   if (m && byId[decodeURIComponent(m[1])]) select(byId[decodeURIComponent(m[1])]);
@@ -576,6 +600,8 @@
              screen: { x0: Math.min.apply(null, sx.map(function (p) { return p[0]; })), x1: Math.max.apply(null, sx.map(function (p) { return p[0]; })),
                        y0: Math.min.apply(null, sx.map(function (p) { return p[1]; })), y1: Math.max.apply(null, sx.map(function (p) { return p[1]; })) },
              outside: sx.filter(function (p) { return p[0] < 0 || p[0] > W || p[1] < 0 || p[1] > H; }).length,
-             selected: selected && selected.id, activeTopics: Array.from(activeTopics).length };
+             selected: selected && selected.id, activeTopics: Array.from(activeTopics).length,
+             extremes: vis.map(function (n, i) { return [n.label, n.kind, Math.round(sx[i][0]), Math.round(sx[i][1])]; })
+               .sort(function (a, b) { return b[3] - a[3]; }).filter(function (r, i, arr) { return i < 3 || i >= arr.length - 3; }) };
   };
 })();

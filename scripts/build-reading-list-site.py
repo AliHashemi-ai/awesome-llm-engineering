@@ -89,6 +89,8 @@ SOURCE_LOGOS = [
     ("packt", "Packt", lambda h, p: h == "packtpub.com"),
     ("substack", "Substack", lambda h, p: h.endswith(".substack.com")),
     ("zenodo", "Zenodo", lambda h, p: h == "zenodo.org"),
+    ("meta", "Meta", lambda h, p: h in ("engineering.fb.com", "ai.meta.com")),
+    ("lightning", "Lightning AI", lambda h, p: h == "lightning.ai"),
 ]
 # Fallback type icons (assets/reading-list/icons/<slug>.svg) by explorer type.
 FALLBACK_ICONS = {
@@ -103,7 +105,7 @@ TYPE_GROUPS = [
     ("Video", "Podcast", "Channel"),
     ("Paper",),
     ("Blog", "Research", "Guide", "Tutorial", "Leaderboard", "Shared task", "Project", "Newsletter"),
-    ("Docs",),
+    ("Docs", "Dataset"),
     ("Repo",),
     ("Book",),
 ]
@@ -171,6 +173,8 @@ def infer_type(url, title, section, subsection=None):
     if "/scaling-book/" in path:
         return "book"
     if host.startswith("docs.") or path.startswith("/docs/"):
+        return "documentation" if "/devlogs/" not in path else "other"
+    if host == "inspect.aisi.org.uk" or (host == "www.deepspeed.ai" and path.startswith("/tutorials")):
         return "documentation"
     if host == "www.deeplearning.ai" and path.startswith("/courses/"):
         return "course"
@@ -212,14 +216,16 @@ def type_label(url, title, section, entry_type, note, subsection=None):
         return simple[entry_type]
     if re.search(r"\b(Playbook|Handbook|Guidebook|Guide)\b", title):
         return "Guide"
-    if "leaderboard" in note.lower() or "leaderboard" in path.lower():
+    if "leaderboard" in note.lower() or ("leaderboard" in path.lower() and "/blog/" not in path):
         return "Leaderboard"
     if host == "zenodo.org" and "textbook" in note.lower():
         return "Book"
     if host == "www2.statmt.org":
         return "Shared task"
+    if host == "huggingface.co" and path.startswith("/datasets/"):
+        return "Dataset"
     if host.endswith(".github.io"):
-        return "Project"
+        return "Blog" if path.startswith("/posts/") else "Project"
     if host == "fast.ai":
         return "Tutorial"
     if host == "the-information-bottleneck.com":
