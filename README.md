@@ -19,6 +19,10 @@
 
 **211 resources · 12 topics · 50 videos · 13 playlists**
 
+<a href="https://github.com/AliHashemi-ai/awesome-llm-engineering/blob/main/docs/graph.html"><img src="assets/reading-list/knowledge-graph.png" alt="Knowledge graph of the reading list: 12 topics and 211 resources, linked by shared methods, tools and labs" width="100%"></a>
+
+**Knowledge graph:** an [interactive map](https://github.com/AliHashemi-ai/awesome-llm-engineering/blob/main/docs/graph.html) of how the topics connect through shared methods, tools and labs, built with [Graphify](https://github.com/Graphify-Labs/graphify) (open `docs/graph.html` locally to search, filter and explore).
+
 [Interactive explorer in docs/index.html](https://github.com/AliHashemi-ai/awesome-llm-engineering/blob/main/docs/index.html) provides search, topic filters and card or list views. Prepared for local preview; GitHub Pages publication is pending.
 
 Selected talks, papers, courses, books, documentation and tools, grouped by topic. Each entry shows the logo of its source (or a type icon when the source is not a well-known publisher), the linked title, its type and a short note. Full lecture series link to their YouTube playlist. Within each subsection, free resources come first and paid ones are marked (paid); then courses and playlists, videos, papers, blogs and guides, docs, repositories and books. Titles follow the source pages; some are shortened for readability. All credit belongs to the original authors. Logos come from [Simple Icons](https://simpleicons.org) (CC0) or are simple monograms; brands belong to their owners.
@@ -506,7 +510,7 @@ Suggestions and fixes are welcome.
 - **Suggest a resource or report a broken link:** [open an issue](https://github.com/AliHashemi-ai/awesome-llm-engineering/issues/new).
 - **Please include:** the link, the section it belongs in, one sentence on why it is useful, and whether it is free or paid.
 - **What gets in:** practical, high quality, publicly reachable, and with no timestamps in video links.
-- **Pull requests** are welcome too. Keep each one to a few related entries, and run `python3 scripts/build-reading-list-site.py` so the explorer data stays in sync.
+- **Pull requests** are welcome too. Keep each one to a few related entries, and run `python3 scripts/build-reading-list-site.py` so the explorer data and the knowledge graph stay in sync (`python3 scripts/build-knowledge-graph.py --preview` also refreshes the graph image).
 
 If you find this list useful, a star helps others find it.
 

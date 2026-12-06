@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Knowledge graph · Awesome LLM Engineering</title>
+<meta name="description" content="An interactive knowledge graph of the Awesome LLM Engineering reading list: topics, resources, shared methods, tools and labs, and how they connect.">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23b3402a'/%3E%3Ccircle cx='10' cy='11' r='3.2' fill='%23f4efe4'/%3E%3Ccircle cx='22' cy='9' r='2.4' fill='%23f4efe4'/%3E%3Ccircle cx='17' cy='22' r='3.6' fill='%23f4efe4'/%3E%3Cpath d='M10 11L22 9M10 11L17 22M22 9L17 22' stroke='%23f4efe4' stroke-width='1.4'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="graph.css">
+<script>
+  (function () {
+    try {
+      var t = localStorage.getItem("rl-theme");
+      if (t === "light" || t === "dark") document.documentElement.setAttribute("data-theme", t);
+    } catch (e) {}
+    if (/[?&]preview=1/.test(location.search)) document.documentElement.classList.add("is-preview");
+  })();
+</script>
+</head>
+<body>
+<canvas id="graph" aria-label="Knowledge graph of the reading list. Use the search box or the topic list to explore it with a keyboard."></canvas>
+
+<header class="topbar">
+  <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true"></span>Awesome LLM Engineering</a>
+  <nav class="topnav" aria-label="Site">
+    <a href="index.html">Explorer</a>
+    <a href="https://github.com/AliHashemi-ai/awesome-llm-engineering#reading-list">README</a>
+    <button type="button" id="theme" class="ghost" aria-label="Colour theme: match system">Auto</button>
+  </nav>
+</header>
+
+<aside class="panel controls" id="controls" aria-label="Graph controls">
+  <h1>The reading list as a graph</h1>
+  <p class="lede" id="lede">Topics, resources and the methods, tools and labs that connect them.</p>
+  <dl class="stats" id="stats"></dl>
+
+  <div class="search">
+    <label for="q" class="visually-hidden">Search the graph</label>
+    <input id="q" type="search" placeholder="Search nodes, for example vLLM or RLHF" autocomplete="off" spellcheck="false">
+    <ul class="results" id="results" role="listbox" aria-label="Search results" hidden></ul>
+  </div>
+
+  <div class="row">
+    <span class="label">Colour</span>
+    <div class="segmented" id="colormode" role="group" aria-label="Colour nodes by">
+      <button type="button" data-mode="topic" aria-pressed="true">Topic</button>
+      <button type="button" data-mode="community" aria-pressed="false" title="Communities detected by Graphify (Leiden)">Community</button>
+    </div>
+  </div>
+
+  <div class="row">
+    <span class="label">Show</span>
+    <div class="segmented" id="kinds" role="group" aria-label="Node kinds">
+      <button type="button" data-kind="concept" aria-pressed="true">Concepts</button>
+      <button type="button" data-kind="org" aria-pressed="true">Labs</button>
+    </div>
+  </div>
+
+  <div class="chips-head"><span class="label">Topics</span><button type="button" class="link" id="all-topics">Show all</button></div>
+  <div class="chips" id="chips" role="group" aria-label="Filter by topic"></div>
+</aside>
+
+<aside class="panel detail" id="detail" aria-live="polite" hidden></aside>
+
+<div class="legend panel" id="legend" aria-label="Legend"></div>
+<p class="hint" id="hint">Scroll to zoom, drag to pan. Click a node to focus its neighbourhood, click again to open it.</p>
+<div class="tooltip" id="tooltip" role="tooltip" hidden></div>
+
+<div class="preview-title" aria-hidden="true">
+  <strong>Awesome LLM Engineering</strong>
+  <span id="preview-sub">knowledge graph of the reading list</span>
+</div>
+
+<noscript><p class="noscript">This graph needs JavaScript. Browse the full list in the <a href="index.html">explorer</a> or the <a href="https://github.com/AliHashemi-ai/awesome-llm-engineering#reading-list">README</a>.</p></noscript>
+
+<script src="vendor/d3.v7.9.0.min.js"></script>
+<script src="graph-data.js"></script>
+<script src="graph.js"></script>
+</body>
+</html>

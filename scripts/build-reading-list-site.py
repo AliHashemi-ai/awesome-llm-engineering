@@ -33,6 +33,7 @@ Usage (from the repository root, Python 3.9+, standard library only):
 import argparse
 import json
 import re
+import subprocess
 import sys
 from pathlib import Path
 from urllib.parse import parse_qs, urlparse
@@ -379,8 +380,14 @@ def main():
     print("types: " + ", ".join(f"{k} {v}" for k, v in counts.items()))
     print(f"source logos: {sum(1 for e in entries if e['source'])}, type icon fallbacks: {sum(1 for e in entries if not e['source'])}")
 
+    graph_script = ROOT / "scripts" / "build-knowledge-graph.py"
     if args.mode == "check":
         print("check only, nothing written")
+        if graph_script.exists():
+            sys.stdout.flush()
+            r = subprocess.run([sys.executable, str(graph_script), "check"])
+            if r.returncode:
+                sys.exit(r.returncode)
         return
 
     DOCS.mkdir(exist_ok=True)
@@ -392,6 +399,12 @@ def main():
         encoding="utf-8",
     )
     print("wrote docs/data.json and docs/data.js")
+    # Rebuild the knowledge graph (docs/graph-data.js) from the new data.
+    if graph_script.exists():
+        sys.stdout.flush()
+        r = subprocess.run([sys.executable, str(graph_script)])
+        if r.returncode:
+            sys.exit(r.returncode)
 
 
 if __name__ == "__main__":
