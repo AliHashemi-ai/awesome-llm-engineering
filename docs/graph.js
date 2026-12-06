@@ -256,7 +256,11 @@
     });
 
     var order = nodes.filter(visible).sort(function (a, b) { return (dimmed(b) - dimmed(a)) || (a.r - b.r); });
-    order.forEach(function (n) {
+    order.forEach(function (n) { drawNode(n, k); });
+    ctx.globalAlpha = 1;
+    renderLabels(order, k);
+  }
+  function drawNode(n, k) {
       var dim = dimmed(n), col = colorOf(n);
       ctx.globalAlpha = dim ? 0.08 : 1;
       shape(n, n.x, n.y, n.r);
@@ -274,20 +278,22 @@
         shape(n, n.x, n.y, n.r + 3.5 / Math.max(k, 0.5));
         ctx.lineWidth = 2 / Math.max(k, 0.5); ctx.strokeStyle = css["--ink"]; ctx.stroke();
       }
-    });
-    ctx.globalAlpha = 1;
-    renderLabels(order, k);
+      ctx.globalAlpha = 1;
   }
 
   /* Labels. Priorities: the selected or hovered node, topics, the neighbours of a focused node, then the
-     biggest hubs ranked by degree, then the rest. Every visible node (dots, hexagons, hubs) is an obstacle,
-     and each label gets a soft halo in the page colour so edges do not run through the text. A label is
-     only ever placed next to its own node; if no spot is free it is dropped, never moved away. */
-  var HUBS = 18, labelled = [];
+     biggest hubs ranked by degree, then the rest. Topic, method, tool and lab glyphs are hard obstacles: no
+     label box may ever cover one (dimmed or not). Resource and subsection dots are soft obstacles. A label
+     first tries the eight spots right next to its node; a required label that finds none may move out to a
+     ring of spots further away and is then joined to its node by a thin leader line, so it is never ambiguous.
+     Drawing order: leader lines, halos, node glyphs again (so no glyph is ever hidden by a halo), then text. */
+  var HUBS = 18, labelled = [], labelBoxes = [], glyphBoxes = [], columns = [];
+  function glyphRadius(n) { return n.r * (n.kind === "method" ? 1.25 : n.kind === "org" ? 1.15 : n.kind === "tool" ? 1.02 : 1); }
+  function isHard(n) { return n.kind === "topic" || isConnector(n) || n === selected; }
   function renderLabels(order, k) {
     ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
     ctx.textBaseline = "middle";
-    labelled = [];
+    labelled = []; labelBoxes = []; glyphBoxes = []; columns = [];
     var fr = frame(), small = fr.y1 - fr.y0 < 380 || fr.x1 - fr.x0 < 300;
     var hubRank = {};
     order.filter(function (n) { return isConnector(n) && !dimmed(n); })
@@ -305,7 +311,7 @@
       if (n === selected || n === hovered) { pr = 0; must = true; }
       else if (n.kind === "topic") { pr = 1; must = !small; }
       else if (selected && n.id in nbRank) { pr = 2; must = nbRank[n.id] < 40; }
-      else if (isConnector(n) && hubRank[n.id] < HUBS) { pr = 3; must = !small || hubRank[n.id] < 6; }
+      else if (isConnector(n) && hubRank[n.id] < HUBS) { pr = 3; must = !(small || narrow()) || hubRank[n.id] < 6; } // phones guarantee the top 6
       else if (PREVIEW) pr = -1;
       else if (isConnector(n) && (n.degree >= 3 || k > 1.6) && k > 0.6) pr = 4;
       else if (n.kind === "subsection" && k > 1.15) pr = 5;
@@ -313,34 +319,103 @@
       if (pr >= 0) cands.push({ n: n, pr: pr, must: must });
     });
     cands.sort(function (a, b) { return (a.pr - b.pr) || (b.n.degree - a.n.degree); });
+    // Required labels whose node sits almost on top of another labelled node (a tight cluster of dots) go
+    // straight to the ring spots, so each gets a visible leader line to exactly one dot.
+    var cpos = cands.map(function (c) { return transform.apply([c.n.x, c.n.y]); });
+    cands.forEach(function (c, i) {
+      c.clustered = c.must && c.n.kind !== "topic" && c.n !== selected && cands.some(function (o, j) {
+        var near = c.pr === 2 && cands[j].pr === 2 ? 26 : 16; // focus neighbours: dots closer than a label line are a cluster
+        return j !== i && Math.abs(cpos[j][0] - cpos[i][0]) < near && Math.abs(cpos[j][1] - cpos[i][1]) < near;
+      });
+    });
+
+    // Tight clusters of focus neighbours are labelled as a column beside the cluster (see placeColumn).
+    var groupOf = {}, groups = [];
+    cands.forEach(function (c, i) {
+      if (!c.clustered || c.pr !== 2) return;
+      var gi = groups.findIndex(function (g) { return g.some(function (j) { return Math.abs(cpos[j][0] - cpos[i][0]) < 26 && Math.abs(cpos[j][1] - cpos[i][1]) < 26; }); });
+      if (gi < 0) { groups.push([i]); gi = groups.length - 1; } else groups[gi].push(i);
+      groupOf[i] = gi;
+    });
+    var groupDone = {};
 
     var lx0 = PREVIEW ? 8 : fr.x0 - 16, lx1 = PREVIEW ? W - 8 : (narrow() ? W - 8 : fr.x1 + 16);
-    var ly0 = PREVIEW ? 8 : (narrow() ? fr.y0 - 6 : 8), ly1 = PREVIEW ? H - 8 : (narrow() ? fr.y1 + 6 : H - 8);
-    // Obstacles: every visible node as a box on screen, with the big ones marked hard.
+    var ly0 = PREVIEW ? 8 : (narrow() ? fr.y0 : 8), ly1 = PREVIEW ? H - 8 : (narrow() ? fr.y1 : H - 8);
     var discs = order.map(function (n) {
-      var p = transform.apply([n.x, n.y]), rr = n.r * transform.k * (n.kind === "org" ? 1.2 : n.kind === "method" ? 1.3 : 1) + 1.5;
-      return { id: n.id, x0: p[0] - rr, y0: p[1] - rr, x1: p[0] + rr, y1: p[1] + rr,
-               hard: n.kind === "topic" || n === selected || (isConnector(n) && n.degree >= 6), w: dimmed(n) ? 0.15 : 1 };
+      // In focus view the faded background (8% opacity) is a soft obstacle; everything drawn at full strength is hard.
+      var p = transform.apply([n.x, n.y]), hard = isHard(n) && !dimmed(n), g = glyphRadius(n) * transform.k;
+      if (hard) glyphBoxes.push({ id: n.id, kind: n.kind, box: [p[0] - g, p[1] - g, p[0] + g, p[1] + g] });
+      var rr = g + (hard ? 2.5 : 1.5);
+      return { id: n.id, x0: p[0] - rr, y0: p[1] - rr, x1: p[0] + rr, y1: p[1] + rr, hard: hard, w: dimmed(n) ? 0.15 : 1 };
     });
-    var placed = [];
+    var placed = [], todo = [], leaders = []; // leaders: sample points along placed leader lines
     function hit(a, b) { return a[0] < b[2] && a[2] > b[0] && a[1] < b[3] && a[3] > b[1]; }
-    function cost(bx, self, must) {
+    function cost(bx, self) {
       if (bx[0] < lx0 || bx[2] > lx1 || bx[1] < ly0 || bx[3] > ly1) return Infinity;
       if (placed.some(function (o) { return hit(bx, o); })) return Infinity;
       var c = 0;
       for (var i = 0; i < discs.length; i++) {
         var d = discs[i];
-        if (d.id === self || !hit(bx, [d.x0, d.y0, d.x1, d.y1])) continue;
-        if (d.hard && d.w === 1) { if (!must) return Infinity; c += 8; continue; } // required labels may graze a hub
+        if (d.id === self) continue;
+        if (!hit(bx, [d.x0, d.y0, d.x1, d.y1])) {
+          // A label hugging another hub or lab would read as that node's label: keep a clear gap.
+          if (d.hard && d.w === 1 && hit(bx, [d.x0 - 7, d.y0 - 5, d.x1 + 7, d.y1 + 5])) c += 2.5;
+          continue;
+        }
+        if (d.hard) return Infinity; // never cover a topic, method, tool or lab glyph
         c += d.w;
       }
       return c;
     }
-    cands.forEach(function (c) {
+    function commit(n, txt, font, x, y, bx, lead, p, rr) {
+      placed.push(bx);
+      labelled.push(n.id);
+      labelBoxes.push({ id: n.id, box: bx, lead: lead });
+      if (lead) {
+        var bm = (bx[1] + bx[3]) / 2, lx = p[0] <= bx[0] ? bx[0] : p[0] >= bx[2] ? bx[2] : p[0];
+        var ly = lx === p[0] ? (p[1] < bm ? bx[1] : bx[3]) : bm;
+        for (var tt = 0.1; tt < 0.95; tt += 0.08) leaders.push([p[0] + (lx - p[0]) * tt, p[1] + (ly - p[1]) * tt]);
+      }
+      todo.push({ n: n, txt: txt, font: font, x: x, y: y, bx: bx, lead: lead, p: p, rr: rr });
+    }
+    // A column of labels beside a cluster: rows sorted by the dots' height so leader lines do not cross,
+    // on the side with more room, pushed out until every row is clear of glyphs, labels and the frame edge.
+    function placeColumn(idx) {
+      var rows = idx.map(function (i) {
+        var n = cands[i].n, txt = shortLabel(n, small ? 26 : 46);
+        ctx.font = labelFont(n);
+        var fs = parseFloat(ctx.font.match(/(\d+(?:\.\d+)?)px/)[1]);
+        return { n: n, txt: txt, font: ctx.font, w: ctx.measureText(txt).width, h: fs * 0.62 + 2, p: cpos[i], rr: glyphRadius(n) * transform.k };
+      }).sort(function (a, b) { return a.p[1] - b.p[1]; });
+      var minx = Math.min.apply(null, rows.map(function (r) { return r.p[0]; })), maxx = Math.max.apply(null, rows.map(function (r) { return r.p[0]; }));
+      var cy = rows.reduce(function (t, r) { return t + r.p[1]; }, 0) / rows.length, step = 2 * rows[0].h + 3;
+      var sides = (lx1 - maxx) >= (minx - lx0) ? [1, -1] : [-1, 1];
+      for (var si = 0; si < 2; si++) {
+        for (var off = 26; off <= 130; off += 14) {
+          for (var shift = 0; shift <= 3; shift++) {
+            var y0 = cy - (rows.length - 1) * step / 2 + [0, -step, step, -2 * step][shift], ok = true, out = [];
+            for (var r = 0; r < rows.length && ok; r++) {
+              var R = rows[r], x = sides[si] > 0 ? maxx + off : minx - off - R.w, y = y0 + r * step;
+              var bx = [x - 4, y - R.h, x + R.w + 4, y + R.h];
+              if (cost(bx, R.n.id) === Infinity || out.some(function (o) { return o.bx[1] < bx[3] && o.bx[3] > bx[1]; })) ok = false;
+              else out.push({ R: R, x: x, y: y, bx: bx });
+            }
+            if (ok) { out.forEach(function (o) { commit(o.R.n, o.R.txt, o.R.font, o.x, o.y, o.bx, true, o.R.p, o.R.rr); }); return true; }
+          }
+        }
+      }
+      return false;
+    }
+    cands.forEach(function (c, ci) {
+      if (ci in groupOf && groups[groupOf[ci]].length > 1) {
+        var gk = groupOf[ci];
+        if (!(gk in groupDone)) { groupDone[gk] = placeColumn(groups[gk]); columns.push({ size: groups[gk].length, placed: groupDone[gk] }); }
+        if (groupDone[gk]) return; // placed with its column; otherwise fall through to single placement
+      }
       var n = c.n, p = transform.apply([n.x, n.y]), txt = shortLabel(n, small && n.kind !== "topic" ? 26 : 46);
       ctx.font = labelFont(n);
-      var fs = parseFloat(ctx.font.match(/(\d+(?:\.\d+)?)px/)[1]), w = ctx.measureText(txt).width, h = fs * 0.62 + 2;
-      var rr = n.r * transform.k * (n.kind === "method" ? 1.3 : n.kind === "org" ? 1.2 : 1);
+      var font = ctx.font, fs = parseFloat(font.match(/(\d+(?:\.\d+)?)px/)[1]), w = ctx.measureText(txt).width, h = fs * 0.62 + 2;
+      var rr = glyphRadius(n) * transform.k;
       function spot(dx, dy, g) { // dx, dy: direction; g: gap from the node edge
         var x = dx > 0 ? p[0] + rr + g : dx < 0 ? p[0] - rr - g - w : p[0] - w / 2;
         var y = dy > 0 ? p[1] + rr + g + h : dy < 0 ? p[1] - rr - g - h : p[1];
@@ -348,46 +423,85 @@
         return [x, y];
       }
       var dirs = [[1, 0], [-1, 0], [0, -1], [0, 1], [1, -1], [1, 1], [-1, -1], [-1, 1]];
-      if (n.kind === "topic") {
+      var anchoredTopic = n.kind === "topic";
+      if (anchoredTopic) {
         var face = { right: [1, 0], left: [-1, 0], up: [0, -1], down: [0, 1] }[n.side || "right"];
         dirs = [face].concat(dirs.filter(function (d) { return d[0] !== face[0] || d[1] !== face[1]; }));
         if (small || narrow()) dirs = dirs.slice(0, 4);
       }
-      // Topic names always sit right next to their node: on phones in one of four spots, on desktop up to a small gap.
-      var anchoredTopic = n.kind === "topic";
-      var roomy = c.must && !anchoredTopic && (!small || c.pr <= 2);
-      var gaps = anchoredTopic ? (small || narrow() ? [5] : [5, 12]) : !roomy ? [5] : c.pr <= 2 ? [5, 14, 26] : [5, 12];
-      // Stacked spots: up to five lines for the selected node and its neighbours, one line for hubs.
-      var stack = !roomy ? [] : c.pr <= 2 ? [1, -1, 2, -2, 3, -3, 4, -4, 5, -5] : [1, -1];
       var best = null, bc = Infinity;
-      gaps.forEach(function (g) {
-        dirs.forEach(function (d, i) {
-          if (bc === 0) return;
-          var s0 = spot(d[0], d[1], g), bx = [s0[0] - 4, s0[1] - h, s0[0] + w + 4, s0[1] + h];
-          var cc = cost(bx, n.id, c.must) + i * 0.01 + (g > 5 ? g / 10 : 0);
-          if (cc < bc) { bc = cc; best = { x: s0[0], y: s0[1], bx: bx }; }
-        });
-      });
-      // Crowded neighbourhoods: required labels may also stack in lines just above or below their side spots.
-      if (stack.length && bc >= 1) {
-        stack.forEach(function (j) {
-          [1, -1].forEach(function (dx) {
-            if (bc < 1) return;
-            var s0 = spot(dx, 0, 5), y = s0[1] + j * (2 * h + 1), bx = [s0[0] - 4, y - h, s0[0] + w + 4, y + h];
-            var cc = cost(bx, n.id, true) + 0.3 * Math.abs(j);
-            if (cc < bc) { bc = cc; best = { x: s0[0], y: y, bx: bx }; }
-          });
+      function crossesLabels(bx) { // does a leader from the node to this box run under a placed label?
+        var mid = (bx[1] + bx[3]) / 2, ex = p[0] <= bx[0] ? bx[0] : p[0] >= bx[2] ? bx[2] : p[0], ey = ex === p[0] ? (p[1] < mid ? bx[1] : bx[3]) : mid;
+        for (var t = 0.15; t < 0.95; t += 0.1) {
+          var sx = p[0] + (ex - p[0]) * t, sy = p[1] + (ey - p[1]) * t;
+          if (placed.some(function (o) { return sx > o[0] && sx < o[2] && sy > o[1] && sy < o[3]; })) return true;
+        }
+        return false;
+      }
+      function consider(x, y, extra, lead) {
+        var bx = [x - 4, y - h, x + w + 4, y + h], cc = cost(bx, n.id) + extra;
+        if (lead && cc < bc && crossesLabels(bx)) cc += 20;
+        if (cc < bc && leaders.some(function (q) { return q[0] > bx[0] && q[0] < bx[2] && q[1] > bx[1] && q[1] < bx[3]; })) cc += 20; // would cover a leader
+        if (cc < bc) { bc = cc; best = { x: x, y: y, bx: bx, lead: lead }; }
+      }
+      // 1. Right next to the node (topic names on phones only here: they are dropped rather than moved).
+      if (!c.clustered) dirs.forEach(function (d, i) { if (bc > 0) { var s0 = spot(d[0], d[1], 5); consider(s0[0], s0[1], i * 0.01, false); } });
+      if (!c.clustered && !(anchoredTopic && (small || narrow())) && bc >= 1) {
+        dirs.forEach(function (d, i) { if (bc >= 1) { var s0 = spot(d[0], d[1], 12); consider(s0[0], s0[1], 0.6 + i * 0.01, false); } });
+      }
+      // 2. Required labels: rings of spots further out, joined to the node by a leader line.
+      if (c.must && (c.clustered || bc >= (anchoredTopic ? 8 : 4)) && !(anchoredTopic && (small || narrow()))) {
+        var rings = anchoredTopic ? [22, 34] : [20, 32, 46, 62, 80, 100, 130, 160, 200];
+        // A leader line is a last resort: an adjacent spot over a few small dots still wins.
+        var base = c.clustered ? 0 : anchoredTopic ? 8 : 4;
+        rings.forEach(function (g, gi) {
+          for (var a = 0; a < 24 && bc >= base + 1.5 * gi; a++) {
+            var ang = -Math.PI / 2 + a * Math.PI / 12, ux = Math.cos(ang), uy = Math.sin(ang);
+            var cx = p[0] + ux * (rr + g), cy = p[1] + uy * (rr + g);
+            // the label box touches the ring point with its nearest edge or corner
+            var x = ux > 0.3 ? cx : ux < -0.3 ? cx - w : cx - w / 2, y = uy > 0.3 ? cy + h : uy < -0.3 ? cy - h : cy;
+            consider(x, y, base + 1.5 * gi + a * 0.001, true);
+          }
         });
       }
-      // Optional labels need a clean spot; required ones accept a few small dots under their halo.
-      if (!best || bc === Infinity || (!c.must && bc >= 1)) return;
-      placed.push(best.bx);
-      labelled.push(n.id);
-      ctx.fillStyle = rgba(css["--paper"], n.kind === "topic" ? 0.82 : 0.78);
-      roundRect(best.bx[0], best.bx[1] + 1, best.bx[2] - best.bx[0], best.bx[3] - best.bx[1] - 2, Math.min(7, h));
+      // Optional labels need a clean spot; required ones may sit over a few small dots (redrawn above the halo).
+      if (!best || bc === Infinity || (!c.must && bc >= (c.pr === 3 ? 2 : 1))) return;
+      commit(n, txt, font, best.x, best.y, best.bx, best.lead, p, rr);
+    });
+
+    // Leader lines, from the glyph edge to the nearest point of the label box.
+    todo.forEach(function (t) {
+      if (!t.lead) return;
+      var mid = (t.bx[1] + t.bx[3]) / 2, inside = t.p[0] > t.bx[0] && t.p[0] < t.bx[2];
+      var qx = inside ? t.p[0] : (t.p[0] <= t.bx[0] ? t.bx[0] : t.bx[2]);
+      var qy = inside ? (t.p[1] < mid ? t.bx[1] : t.bx[3]) : mid;
+      var dx = qx - t.p[0], dy = qy - t.p[1], d = Math.sqrt(dx * dx + dy * dy) || 1;
+      ctx.beginPath(); ctx.moveTo(t.p[0] + dx / d * (t.rr + 1.5), t.p[1] + dy / d * (t.rr + 1.5)); ctx.lineTo(qx, qy);
+      ctx.lineWidth = 1.1; ctx.strokeStyle = rgba(css["--ink-2"].charAt(0) === "#" ? css["--ink-2"] : "#3d3930", 0.7); ctx.stroke();
+      ctx.beginPath(); ctx.arc(t.p[0] + dx / d * (t.rr + 1.5), t.p[1] + dy / d * (t.rr + 1.5), 1.3, 0, Math.PI * 2);
+      ctx.fillStyle = css["--ink-2"]; ctx.fill();
+    });
+    // Halos.
+    todo.forEach(function (t) {
+      ctx.fillStyle = rgba(css["--paper"], t.n.kind === "topic" ? 0.82 : 0.78);
+      roundRect(t.bx[0], t.bx[1] + 1, t.bx[2] - t.bx[0], t.bx[3] - t.bx[1] - 2, Math.min(7, (t.bx[3] - t.bx[1]) / 2));
       ctx.fill();
-      ctx.lineJoin = "round"; ctx.lineWidth = 3; ctx.strokeStyle = css["--paper"]; ctx.strokeText(txt, best.x, best.y);
-      ctx.fillStyle = n.kind === "topic" ? css["--ink"] : css["--ink-2"]; ctx.fillText(txt, best.x, best.y);
+    });
+    // Glyphs that a halo touched are drawn again on top, so no node is ever hidden.
+    var again = order.filter(function (n) {
+      var p = transform.apply([n.x, n.y]), g = glyphRadius(n) * transform.k + 1;
+      return todo.some(function (t) { return hit([p[0] - g, p[1] - g, p[0] + g, p[1] + g], t.bx); });
+    });
+    if (again.length) {
+      ctx.setTransform(dpr * k, 0, 0, dpr * k, dpr * transform.x, dpr * transform.y);
+      again.forEach(function (n) { drawNode(n, k); });
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    }
+    // Text.
+    todo.forEach(function (t) {
+      ctx.font = t.font;
+      ctx.lineJoin = "round"; ctx.lineWidth = 3; ctx.strokeStyle = css["--paper"]; ctx.strokeText(t.txt, t.x, t.y);
+      ctx.fillStyle = t.n.kind === "topic" ? css["--ink"] : css["--ink-2"]; ctx.fillText(t.txt, t.x, t.y);
     });
   }
   function roundRect(x, y, w, h, r) {
@@ -658,7 +772,7 @@
   nodes.forEach(function (n) { if (n.kind === "topic") n.side = topicSide(n); });
   if (!STILL) sim.alpha(0.2).on("tick", draw).restart();
   fit(null, 0);
-  if (!STILL) sim.on("end", function () { nodes.forEach(function (n) { if (n.kind === "topic") n.side = topicSide(n); }); if (!selected) fit(null, 500); });
+  if (!STILL) sim.on("end", function () { nodes.forEach(function (n) { if (n.kind === "topic") n.side = topicSide(n); }); fit(selected ? nodes.filter(function (o) { return focusSet.has(o.id); }) : null, 500); });
 
   var m = /node=([^&]+)/.exec(location.hash);
   if (m && byId[decodeURIComponent(m[1])]) select(byId[decodeURIComponent(m[1])]);
@@ -670,7 +784,11 @@
                        y0: Math.min.apply(null, sx.map(function (p) { return p[1]; })), y1: Math.max.apply(null, sx.map(function (p) { return p[1]; })) },
              outside: sx.filter(function (p) { return p[0] < 0 || p[0] > W || p[1] < 0 || p[1] > H; }).length,
              selected: selected && selected.id, activeTopics: Array.from(activeTopics).length,
-             labelled: labelled.slice(),
+             labelled: labelled.slice(), columns: columns.slice(),
+             labelBoxes: labelBoxes.map(function (b) { return { id: b.id, box: b.box.map(Math.round), lead: b.lead }; }),
+             glyphBoxes: glyphBoxes.map(function (b) { return { id: b.id, kind: b.kind, box: b.box.map(function (v) { return Math.round(v * 10) / 10; }) }; }),
+             nodePos: selected ? [selected.id].concat(nb[selected.id].map(function (m) { return m.id; })).map(function (id) {
+               var q = transform.apply([byId[id].x, byId[id].y]); return { id: id, x: Math.round(q[0]), y: Math.round(q[1]) }; }) : [],
              hubs: nodes.filter(function (n) { return isConnector(n) && visible(n); }).sort(function (a, b) { return b.degree - a.degree; })
                .slice(0, HUBS).map(function (n) { return n.id; }),
              neighbours: selected ? nb[selected.id].map(function (m) { return m.id; }) : [],
