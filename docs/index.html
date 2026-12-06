@@ -100,16 +100,34 @@
 
 <footer class="site-footer">
   <div class="wrap footer-grid">
-    <div>
-      <p class="footer-title">Awesome LLM Engineering</p>
-      <p>Curated by <strong>Ali Hashemi</strong>, AI/ML researcher. See <a href="https://alihashemi-ai.github.io/">alihashemi-ai.github.io</a>.</p>
-      <p>Found an error or a useful resource? <a href="https://github.com/AliHashemi-ai/awesome-llm-engineering/issues">Open an issue</a> with the link and a short explanation.</p>
-    </div>
-    <div>
-      <p class="footer-title">License and credit</p>
+    <section class="about" aria-labelledby="about-title">
+      <p class="footer-title" id="about-title">About</p>
+      <p class="about-lead">I am <strong>Ali Hashemi</strong>, Ph.D. (TU Berlin), an AI/ML researcher working on LLM evaluation, benchmarking, model compression and efficient inference.</p>
+      <p>This list collects resources I have read, watched or used, covering data, training, evaluation, inference and systems for LLMs. Each one is chosen for practical depth. Within every subsection, free resources come first and paid ones are labelled (paid).</p>
+      <ul class="profiles" aria-label="Profiles">
+        <li><a href="https://alihashemi-ai.github.io" style="--c:#0969da"><span class="dot" aria-hidden="true"></span>Website</a></li>
+        <li><a href="https://www.linkedin.com/in/alihashemi-ai" style="--c:#0A66C2"><span class="dot" aria-hidden="true"></span>LinkedIn</a></li>
+        <li><a href="https://github.com/AliHashemi-ai" style="--c:#181717"><span class="dot" aria-hidden="true"></span>GitHub</a></li>
+        <li><a href="https://scholar.google.com/citations?user=rCcFTFgAAAAJ&amp;hl=en" style="--c:#4285F4"><span class="dot" aria-hidden="true"></span>Google Scholar</a></li>
+        <li><a href="https://orcid.org/0000-0003-4957-4630" style="--c:#A6CE39"><span class="dot" aria-hidden="true"></span>ORCID</a></li>
+      </ul>
+    </section>
+    <section class="contrib" aria-labelledby="contrib-title">
+      <p class="footer-title" id="contrib-title">Contributing</p>
+      <p>Suggestions and fixes are welcome.</p>
+      <ul class="contrib-list">
+        <li><strong>Suggest a resource or report a broken link:</strong> <a href="https://github.com/AliHashemi-ai/awesome-llm-engineering/issues/new">open an issue</a>.</li>
+        <li><strong>Please include:</strong> the link, the section it belongs in, one sentence on why it is useful, and whether it is free or paid.</li>
+        <li><strong>What gets in:</strong> practical, high quality, publicly reachable, and with no timestamps in video links.</li>
+        <li><strong>Pull requests</strong> are welcome too. Keep each one to a few related entries, and run <code>python3 scripts/build-reading-list-site.py</code>; it refreshes the explorer data, the knowledge graph and its preview image.</li>
+      </ul>
+      <p class="fine">If you find this list useful, a <a href="https://github.com/AliHashemi-ai/awesome-llm-engineering">star on GitHub</a> helps others find it.</p>
+    </section>
+    <section aria-labelledby="license-title">
+      <p class="footer-title" id="license-title">License and credit</p>
       <p>Original notes and annotations are licensed under <a href="https://github.com/AliHashemi-ai/awesome-llm-engineering/blob/main/LICENSE">CC BY 4.0</a>. Linked resources remain subject to their respective licenses, and all credit belongs to their original authors.</p>
       <p class="fine">This page is generated from the <a href="https://github.com/AliHashemi-ai/awesome-llm-engineering#reading-list">README</a> by <code>scripts/build-reading-list-site.py</code>. Video thumbnails load from YouTube.</p>
-    </div>
+    </section>
   </div>
 </footer>
 

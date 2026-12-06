@@ -434,6 +434,24 @@ mark { background: var(--mark); color: inherit; border-radius: 2px; padding: 0 0
 .footer-title { font-family: var(--serif); font-size: 1.1rem; color: var(--ink); margin: 0 0 0.5rem; }
 .site-footer p { margin: 0 0 0.6rem; max-width: 36rem; }
 .site-footer .fine { font-size: 0.8rem; color: var(--muted); }
+.footer-grid { grid-template-columns: minmax(0, 1.25fr) minmax(0, 1.25fr) minmax(0, 1fr); }
+.about-lead { font-family: var(--serif); font-size: 1.12rem; line-height: 1.45; color: var(--ink); }
+.profiles { list-style: none; padding: 0; margin: 0.9rem 0 0; display: flex; flex-wrap: wrap; gap: 0.45rem; }
+.profiles a {
+  display: inline-flex; align-items: center; gap: 0.45rem; padding: 0.32rem 0.75rem 0.32rem 0.6rem;
+  border: 1px solid var(--rule); border-radius: 999px; background: var(--surface); color: var(--ink-2);
+  font-size: 0.84rem; text-decoration: none; transition: border-color 0.15s, color 0.15s, transform 0.15s;
+}
+.profiles a:hover, .profiles a:focus-visible { border-color: var(--c); color: var(--ink); transform: translateY(-1px); }
+.profiles .dot { width: 0.6rem; height: 0.6rem; border-radius: 50%; background: var(--c); box-shadow: 0 0 0 2px var(--surface), 0 0 0 3px var(--rule); }
+:root[data-theme="dark"] .profiles a[style*="#181717"] .dot { background: var(--ink); }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .profiles a[style*="#181717"] .dot { background: var(--ink); } }
+.contrib-list { list-style: none; padding: 0; margin: 0 0 0.8rem; max-width: 36rem; }
+.contrib-list li { position: relative; padding: 0 0 0.55rem 1.05rem; line-height: 1.5; }
+.contrib-list li::before { content: ""; position: absolute; left: 0; top: 0.62em; width: 0.42rem; height: 0.42rem; border-radius: 2px; background: var(--accent); transform: rotate(45deg); }
+.contrib-list strong { color: var(--ink); font-weight: 600; }
+@media (max-width: 980px) { .footer-grid { grid-template-columns: 1fr 1fr; } .footer-grid > section:first-child { grid-column: 1 / -1; } }
+@media (max-width: 640px) { .footer-grid { grid-template-columns: 1fr; } }
 
 /* Small screens */
 
