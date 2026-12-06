@@ -258,8 +258,14 @@ def parse_readme(text):
 
     block = lines[start:end]
     first_h3 = next(i for i, l in enumerate(block) if l.startswith("### "))
-    intro = " ".join(l for l in block[1:first_h3]
-                     if l and not l.startswith(("<", "[", "**", "- ")))
+    head, fenced = [], False
+    for l in block[1:first_h3]:  # skip fenced code (the generated Mermaid topic map)
+        if l.startswith("```"):
+            fenced = not fenced
+            continue
+        if not fenced:
+            head.append(l)
+    intro = " ".join(l for l in head if l and not l.startswith(("<", "[", "**", "- ")))
 
     sections, entries, raw_rows = [], [], []
     section = subsection = None

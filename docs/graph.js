@@ -282,8 +282,8 @@
   }
 
   /* Labels. Priorities: the selected or hovered node, topics, the neighbours of a focused node, then the
-     biggest hubs ranked by degree, then the rest. Topic, method, tool and lab glyphs are hard obstacles: no
-     label box may ever cover one (dimmed or not). Resource and subsection dots are soft obstacles. A label
+     biggest hubs ranked by degree, then the rest. Topic, method, tool and lab glyphs drawn at full strength
+     are hard obstacles: no label box may ever cover one (in focus view the faded background is a soft obstacle). Resource and subsection dots are soft obstacles. A label
      first tries the eight spots right next to its node; a required label that finds none may move out to a
      ring of spots further away and is then joined to its node by a thin leader line, so it is never ambiguous.
      Drawing order: leader lines, halos, node glyphs again (so no glyph is ever hidden by a halo), then text. */
