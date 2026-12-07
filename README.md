@@ -17,9 +17,9 @@
 
 ## Reading list
 
-**391 resources · 12 topics · 55 videos · 15 playlists**
+**415 resources · 12 topics · 62 videos · 15 playlists**
 
-<a href="https://alihashemi-ai.github.io/awesome-llm-engineering/graph.html"><img src="assets/reading-list/knowledge-graph.png" alt="Knowledge graph of the reading list: 12 topics and 391 resources, linked by shared methods, tools and labs" width="100%"></a>
+<a href="https://alihashemi-ai.github.io/awesome-llm-engineering/graph.html"><img src="assets/reading-list/knowledge-graph.png" alt="Knowledge graph of the reading list: 12 topics and 415 resources, linked by shared methods, tools and labs" width="100%"></a>
 
 **Knowledge graph:** how the topics connect through shared methods, tools and labs, built with [Graphify](https://github.com/Graphify-Labs/graphify). The image opens the [interactive graph](https://alihashemi-ai.github.io/awesome-llm-engineering/graph.html).
 
@@ -29,37 +29,37 @@
 
 ```mermaid
 flowchart TB
-  T0["Courses and Lectures<br/>30 resources"]
-  T1["Foundations and Architecture<br/>4 resources"]
+  T0["Courses and Lectures<br/>33 resources"]
+  T1["Foundations and Architecture<br/>6 resources"]
   T2["Data and Synthetic Data<br/>57 resources"]
-  T3["Evaluation and Benchmarking<br/>74 resources"]
+  T3["Evaluation and Benchmarking<br/>78 resources"]
   T4["Training and Distributed Systems<br/>67 resources"]
-  T5["Post-training (SFT, RLHF, RL)<br/>52 resources"]
-  T6["Inference and Serving<br/>20 resources"]
-  T7["Compression, Quantization and Distillation<br/>19 resources"]
-  T8["Agents<br/>13 resources"]
-  T9["Books<br/>26 resources"]
+  T5["Post-training (SFT, RLHF, RL)<br/>56 resources"]
+  T6["Inference and Serving<br/>24 resources"]
+  T7["Compression, Quantization and Distillation<br/>20 resources"]
+  T8["Agents<br/>16 resources"]
+  T9["Books<br/>27 resources"]
   T10["Tools and Libraries<br/>21 resources"]
-  T11["Channels and Newsletters<br/>8 resources"]
+  T11["Channels and Newsletters<br/>10 resources"]
   T0 ===|"RLHF · DPO"| T5
   T2 ===|"Fine-tuning · Reasoning"| T5
   T9 ===|"Agents · Fine-tuning"| T0
   T10 ===|"PyTorch · Megatron"| T4
-  T5 ===|"GPUs · Small models"| T4
   T0 ===|"Fine-tuning"| T2
+  T5 ===|"GPUs · Small models"| T4
+  T6 ===|"Mixture of Experts"| T10
   T2 ===|"Pretraining"| T4
+  T6 ===|"GPUs"| T4
+  T0 ===|"Agents · Evaluation"| T3
   T5 ===|"Agents · Evaluation"| T10
   T9 ===|"Agents · Fine-tuning"| T5
-  T0 ===|"Agents · Evaluation"| T3
-  T6 ===|"SGLang · TensorRT-LLM"| T10
   T0 ===|"Evaluation · Agents"| T10
-  T3 ===|"Agents · RL"| T5
-  T0 ===|"Pretraining"| T4
-  T3 ===|"Terminal-Bench"| T10
   T0 ===|"Inference serving"| T6
-  T8 ===|"Agents · Tool use"| T3
+  T0 ===|"Pretraining"| T4
+  T3 ===|"Agents · Evaluation"| T5
+  T8 ===|"Agents · RL"| T3
   T7 ===|"Pruning · Distillation"| T0
-  T11 ===|"LoRA · RL"| T5
+  T11 ===|"RL · LoRA"| T5
   T1 ===|"Pretraining"| T4
   classDef c0 fill:#d9483b,stroke:#d9483b,color:#ffffff,font-weight:600
   class T0 c0
@@ -86,25 +86,25 @@ flowchart TB
   classDef c11 fill:#c2459f,stroke:#c2459f,color:#ffffff,font-weight:600
   class T11 c11
   linkStyle 0 stroke:#8a8172,stroke-width:5.0px
-  linkStyle 1 stroke:#8a8172,stroke-width:3.1px
+  linkStyle 1 stroke:#8a8172,stroke-width:3.0px
   linkStyle 2 stroke:#8a8172,stroke-width:2.9px
-  linkStyle 3 stroke:#8a8172,stroke-width:2.8px
-  linkStyle 4 stroke:#8a8172,stroke-width:2.8px
-  linkStyle 5 stroke:#8a8172,stroke-width:2.6px
+  linkStyle 3 stroke:#8a8172,stroke-width:2.7px
+  linkStyle 4 stroke:#8a8172,stroke-width:2.7px
+  linkStyle 5 stroke:#8a8172,stroke-width:2.7px
   linkStyle 6 stroke:#8a8172,stroke-width:2.6px
-  linkStyle 7 stroke:#8a8172,stroke-width:2.5px
+  linkStyle 7 stroke:#8a8172,stroke-width:2.6px
   linkStyle 8 stroke:#8a8172,stroke-width:2.5px
   linkStyle 9 stroke:#8a8172,stroke-width:2.5px
   linkStyle 10 stroke:#8a8172,stroke-width:2.5px
   linkStyle 11 stroke:#8a8172,stroke-width:2.5px
   linkStyle 12 stroke:#8a8172,stroke-width:2.5px
-  linkStyle 13 stroke:#8a8172,stroke-width:2.3px
-  linkStyle 14 stroke:#8a8172,stroke-width:2.3px
-  linkStyle 15 stroke:#8a8172,stroke-width:2.3px
-  linkStyle 16 stroke:#8a8172,stroke-width:2.2px
-  linkStyle 17 stroke:#8a8172,stroke-width:2.1px
-  linkStyle 18 stroke:#8a8172,stroke-width:2.0px
-  linkStyle 19 stroke:#8a8172,stroke-width:1.9px
+  linkStyle 13 stroke:#8a8172,stroke-width:2.4px
+  linkStyle 14 stroke:#8a8172,stroke-width:2.4px
+  linkStyle 15 stroke:#8a8172,stroke-width:2.4px
+  linkStyle 16 stroke:#8a8172,stroke-width:2.3px
+  linkStyle 17 stroke:#8a8172,stroke-width:2.2px
+  linkStyle 18 stroke:#8a8172,stroke-width:2.1px
+  linkStyle 19 stroke:#8a8172,stroke-width:2.0px
 ```
 
 <!-- topic-map:end -->
@@ -115,24 +115,24 @@ Selected talks, papers, courses, books, documentation and tools, grouped by topi
 
 <table>
 <tr>
-<td width="33%"><a href="#courses-and-lectures"><strong>Courses and Lectures</strong></a><br><sub>30 resources</sub></td>
-<td width="33%"><a href="#foundations-and-architecture"><strong>Foundations and Architecture</strong></a><br><sub>4 resources</sub></td>
+<td width="33%"><a href="#courses-and-lectures"><strong>Courses and Lectures</strong></a><br><sub>33 resources</sub></td>
+<td width="33%"><a href="#foundations-and-architecture"><strong>Foundations and Architecture</strong></a><br><sub>6 resources</sub></td>
 <td width="33%"><a href="#data-and-synthetic-data"><strong>Data and Synthetic Data</strong></a><br><sub>57 resources</sub></td>
 </tr>
 <tr>
-<td width="33%"><a href="#evaluation-and-benchmarking"><strong>Evaluation and Benchmarking</strong></a><br><sub>74 resources</sub></td>
+<td width="33%"><a href="#evaluation-and-benchmarking"><strong>Evaluation and Benchmarking</strong></a><br><sub>78 resources</sub></td>
 <td width="33%"><a href="#training-and-distributed-systems"><strong>Training and Distributed Systems</strong></a><br><sub>67 resources</sub></td>
-<td width="33%"><a href="#post-training-sft-rlhf-rl"><strong>Post-training (SFT, RLHF, RL)</strong></a><br><sub>52 resources</sub></td>
+<td width="33%"><a href="#post-training-sft-rlhf-rl"><strong>Post-training (SFT, RLHF, RL)</strong></a><br><sub>56 resources</sub></td>
 </tr>
 <tr>
-<td width="33%"><a href="#inference-and-serving"><strong>Inference and Serving</strong></a><br><sub>20 resources</sub></td>
-<td width="33%"><a href="#compression-quantization-and-distillation"><strong>Compression, Quantization and Distillation</strong></a><br><sub>19 resources</sub></td>
-<td width="33%"><a href="#agents"><strong>Agents</strong></a><br><sub>13 resources</sub></td>
+<td width="33%"><a href="#inference-and-serving"><strong>Inference and Serving</strong></a><br><sub>24 resources</sub></td>
+<td width="33%"><a href="#compression-quantization-and-distillation"><strong>Compression, Quantization and Distillation</strong></a><br><sub>20 resources</sub></td>
+<td width="33%"><a href="#agents"><strong>Agents</strong></a><br><sub>16 resources</sub></td>
 </tr>
 <tr>
-<td width="33%"><a href="#books"><strong>Books</strong></a><br><sub>26 resources</sub></td>
+<td width="33%"><a href="#books"><strong>Books</strong></a><br><sub>27 resources</sub></td>
 <td width="33%"><a href="#tools-and-libraries"><strong>Tools and Libraries</strong></a><br><sub>21 resources</sub></td>
-<td width="33%"><a href="#channels-and-newsletters"><strong>Channels and Newsletters</strong></a><br><sub>8 resources</sub></td>
+<td width="33%"><a href="#channels-and-newsletters"><strong>Channels and Newsletters</strong></a><br><sub>10 resources</sub></td>
 </tr>
 </table>
 
@@ -176,6 +176,8 @@ Selected talks, papers, courses, books, documentation and tools, grouped by topi
 | <a href="https://www.youtube.com/playlist?list=PLXrQ2OzD3YKA"><img src="assets/reading-list/logos/youtube.svg" alt="YouTube" title="YouTube" width="20" height="20"></a> | **[AI Training and Inference](https://www.youtube.com/playlist?list=PLXrQ2OzD3YKA)** | Playlist | Short playlist on ZeRO, FSDP, parallelism, LoRA, speculative decoding, distillation and serving. |
 | <a href="https://www.deeplearning.ai/courses/fast-and-efficient-llm-inference-with-vllm"><img src="assets/reading-list/logos/deeplearningai.svg" alt="DeepLearning.AI" title="DeepLearning.AI" width="20" height="20"></a> | **[Fast & Efficient LLM Inference with vLLM](https://www.deeplearning.ai/courses/fast-and-efficient-llm-inference-with-vllm)** | Course | Short course on quantization, vLLM serving and benchmarking. |
 | <a href="https://cs2680.seas.harvard.edu"><img src="assets/reading-list/logos/harvard.svg" alt="Harvard" title="Harvard" width="20" height="20"></a> | **[CS2680 Modern AI Systems: Agents and System Optimizations](https://cs2680.seas.harvard.edu)** | Course | Follows one agent from the agent loop down to batching, KV cache and serving. |
+| <a href="https://scalable-ai.eecs.berkeley.edu/F2026/"><img src="assets/reading-list/icons/course.svg" alt="Course" title="Course" width="20" height="20"></a> | **[Scalable AI (UC Berkeley, Fall 2026)](https://scalable-ai.eecs.berkeley.edu/F2026/)** | Course | Course on large-scale AI as an end-to-end engineering discipline, from theory to practice. |
+| <a href="https://github.com/gpu-mode/lectures"><img src="assets/reading-list/logos/github.svg" alt="GitHub" title="GitHub" width="20" height="20"></a> | **[GPU MODE lectures](https://github.com/gpu-mode/lectures)** | Repo | Slides and notebooks from the GPU MODE lecture series on CUDA, Triton and GPU kernels. |
 | <a href="https://learn.nvidia.com/courses/course-detail?course_id=course-v1:DLI+C-FX-07+V1"><img src="assets/reading-list/logos/nvidia.svg" alt="NVIDIA" title="NVIDIA" width="20" height="20"></a> | **[Model Parallelism: Building and Deploying Large Neural Networks (paid)](https://learn.nvidia.com/courses/course-detail?course_id=course-v1:DLI+C-FX-07+V1)** | Course | Instructor-led workshop on data, tensor and pipeline parallelism for large models. |
 
 #### Agent courses
@@ -187,6 +189,7 @@ Selected talks, papers, courses, books, documentation and tools, grouped by topi
 | <a href="https://cs329z.stanford.edu/"><img src="assets/reading-list/logos/stanford.svg" alt="Stanford" title="Stanford" width="20" height="20"></a> | **[Stanford CS329Z: Engineering AI Agents](https://cs329z.stanford.edu/)** | Course | Fall 2026 course on RAG, tool use, agent loops, data, evaluation and DSPy. |
 | <a href="https://www.youtube.com/playlist?list=PLPRcF5HR02_U"><img src="assets/reading-list/logos/youtube.svg" alt="YouTube" title="YouTube" width="20" height="20"></a> | **[Stanford CS329Z: Engineering AI Agents (lecture playlist)](https://www.youtube.com/playlist?list=PLPRcF5HR02_U)** | Playlist | Full Autumn 2026 lectures: tool use, MCP, frameworks, multi-agent systems, optimization and agent evaluation. |
 | <a href="https://huggingface.co/learn/agents-course/en/unit0/introduction"><img src="assets/reading-list/logos/huggingface.svg" alt="Hugging Face" title="Hugging Face" width="20" height="20"></a> | **[Hugging Face AI Agents Course](https://huggingface.co/learn/agents-course/en/unit0/introduction)** | Course | Free course on building and evaluating agents. |
+| <a href="https://github.com/microsoft/ai-agents-for-beginners"><img src="assets/reading-list/logos/github.svg" alt="GitHub" title="GitHub" width="20" height="20"></a> | **[AI Agents for Beginners](https://github.com/microsoft/ai-agents-for-beginners)** | Repo | Eighteen lessons with code samples on building AI agents, from basics to production. |
 
 ### Foundations and Architecture
 
@@ -198,6 +201,8 @@ Selected talks, papers, courses, books, documentation and tools, grouped by topi
 | <a href="https://arxiv.org/abs/2203.15556"><img src="assets/reading-list/logos/arxiv.svg" alt="arXiv" title="arXiv" width="20" height="20"></a> | **[Training Compute-Optimal Large Language Models (Chinchilla)](https://arxiv.org/abs/2203.15556)** | Paper | Classic scaling-laws paper on compute-optimal pretraining. |
 | <a href="https://arxiv.org/abs/2610.40325"><img src="assets/reading-list/logos/arxiv.svg" alt="arXiv" title="arXiv" width="20" height="20"></a> | **[How to Loop Your Transformer: Loop Scaling, Specialization, and Parallel Inference](https://arxiv.org/abs/2610.40325)** | Paper | When looping Transformer layers helps, with loop-specific adapters and parallel decoding. |
 | <a href="https://developer.nvidia.com/blog/nvidia-nemo-accelerates-llm-innovation-with-hybrid-state-space-model-support/"><img src="assets/reading-list/logos/nvidia.svg" alt="NVIDIA" title="NVIDIA" width="20" height="20"></a> | **[NVIDIA NeMo Accelerates LLM Innovation with Hybrid State Space Model Support](https://developer.nvidia.com/blog/nvidia-nemo-accelerates-llm-innovation-with-hybrid-state-space-model-support/)** | Blog | Pretraining and fine-tuning hybrid state space models with NeMo and Megatron-Core. |
+| <a href="https://huggingface.co/Qwen/Qwen4-35B-A3B"><img src="assets/reading-list/logos/huggingface.svg" alt="Hugging Face" title="Hugging Face" width="20" height="20"></a> | **[Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B)** | Model | Model card for a 35B mixture-of-experts vision-language model with 3B active parameters. |
+| <a href="https://huggingface.co/collections/nvidia/nemotron-4-340b-666b7ebaf1b3867caf2f1911"><img src="assets/reading-list/logos/huggingface.svg" alt="Hugging Face" title="Hugging Face" width="20" height="20"></a> | **[Nemotron 4 340B](https://huggingface.co/collections/nvidia/nemotron-4-340b-666b7ebaf1b3867caf2f1911)** | Model | Collection of the Nemotron-4 340B base, instruct and reward models. |
 
 ### Data and Synthetic Data
 
@@ -313,6 +318,7 @@ Selected talks, papers, courses, books, documentation and tools, grouped by topi
 | <a href="https://huggingface.co/blog/open-llm-leaderboard-mmlu"><img src="assets/reading-list/logos/huggingface.svg" alt="Hugging Face" title="Hugging Face" width="20" height="20"></a> | **[What's going on with the Open LLM Leaderboard?](https://huggingface.co/blog/open-llm-leaderboard-mmlu)** | Blog | Same MMLU, three implementations, three scores: a classic eval reliability case. |
 | <a href="https://gradientscience.org/platinum-benchmarks/"><img src="assets/reading-list/icons/article.svg" alt="Article" title="Article" width="20" height="20"></a> | **[Do Large Language Model Benchmarks Test Reliability?](https://gradientscience.org/platinum-benchmarks/)** | Blog | Label noise in saturated benchmarks, cleaned up to measure true reliability. |
 | <a href="https://openai.com/index/why-language-models-hallucinate/"><img src="assets/reading-list/icons/article.svg" alt="Article" title="Article" width="20" height="20"></a> | **[Why language models hallucinate](https://openai.com/index/why-language-models-hallucinate/)** | Blog | Accuracy-only grading rewards guessing; a case for changing benchmark scoring. |
+| <a href="https://florianbrand.com/posts/"><img src="assets/reading-list/icons/article.svg" alt="Article" title="Article" width="20" height="20"></a> | **[Florian Brand: Posts](https://florianbrand.com/posts/)** | Blog | Posts on LLM benchmarks, open models and agents, including where benchmarks go next. |
 
 #### LLM-as-judge
 
@@ -343,6 +349,7 @@ Selected talks, papers, courses, books, documentation and tools, grouped by topi
 
 | Source | Resource | Type | Note |
 |:-:|:---|:---|:---|
+| <a href="https://www.youtube.com/watch?v=PgzOBNse2EA"><img src="assets/reading-list/logos/youtube.svg" alt="YouTube" title="YouTube" width="20" height="20"></a> | **[Evals, error analysis, and better prompts: A systematic approach to improving your AI products](https://www.youtube.com/watch?v=PgzOBNse2EA)** | Video | Error analysis first, then evals and prompt fixes: a systematic loop for improving AI products. |
 | <a href="https://hamel.dev/blog/posts/evals-faq/"><img src="assets/reading-list/icons/article.svg" alt="Article" title="Article" width="20" height="20"></a> | **[AI Evals: Everything You Need to Know](https://hamel.dev/blog/posts/evals-faq/)** | Blog | Practical FAQ on designing and running AI evals. |
 | <a href="https://huggingface.co/spaces/OpenEvals/evaluation-guidebook"><img src="assets/reading-list/logos/huggingface.svg" alt="Hugging Face" title="Hugging Face" width="20" height="20"></a> | **[Evaluation Guidebook](https://huggingface.co/spaces/OpenEvals/evaluation-guidebook)** | Guide | Structured guidebook for LLM evaluation practice. |
 | <a href="https://hamel.dev/blog/posts/evals/"><img src="assets/reading-list/icons/article.svg" alt="Article" title="Article" width="20" height="20"></a> | **[Your AI Product Needs Evals](https://hamel.dev/blog/posts/evals/)** | Blog | The case for eval-driven development: unit tests, traces and error analysis. |
@@ -377,12 +384,14 @@ Selected talks, papers, courses, books, documentation and tools, grouped by topi
 
 | Source | Resource | Type | Note |
 |:-:|:---|:---|:---|
+| <a href="https://www.youtube.com/watch?v=U_lvjXwg19g"><img src="assets/reading-list/logos/youtube.svg" alt="YouTube" title="YouTube" width="20" height="20"></a> | **[How to Use AI Benchmarks to Choose a Model](https://www.youtube.com/watch?v=U_lvjXwg19g)** | Video | How to read public benchmarks and use them to pick a model for your task. |
 | <a href="https://storage.googleapis.com/deepmind-media/papers/hfe_tech_paper.pdf"><img src="assets/reading-list/logos/deepmind.svg" alt="Google DeepMind" title="Google DeepMind" width="20" height="20"></a> | **[Humanity's First Exam: Measuring the Reliability Floor of LLMs](https://storage.googleapis.com/deepmind-media/papers/hfe_tech_paper.pdf)**<br>Also: [leaderboard](https://www.kaggle.com/benchmarks/deepmind/hfe/tasks). | Paper | Simple prompts that measure consistent success on easy variants, not only pass@1. |
 | <a href="https://www.primeintellect.ai/blog/auditing-public-evaluations"><img src="assets/reading-list/icons/article.svg" alt="Article" title="Article" width="20" height="20"></a> | **[Learnings from Auditing Public Evaluations](https://www.primeintellect.ai/blog/auditing-public-evaluations)** | Blog | Broken graders, reward hacking and saturated public evals, with open fixes. |
 | <a href="https://artificialanalysis.ai/methodology/intelligence-benchmarking"><img src="assets/reading-list/icons/article.svg" alt="Article" title="Article" width="20" height="20"></a> | **[Intelligence Benchmarking (methodology)](https://artificialanalysis.ai/methodology/intelligence-benchmarking)** | Leaderboard | Methodology behind an independent model leaderboard. |
 | <a href="https://gorilla.cs.berkeley.edu/leaderboard.html"><img src="assets/reading-list/icons/article.svg" alt="Article" title="Article" width="20" height="20"></a> | **[Berkeley Function Calling Leaderboard (BFCL) V4](https://gorilla.cs.berkeley.edu/leaderboard.html)**<br>Also: [Gorilla repository](https://github.com/ShishirPatil/gorilla). | Leaderboard | Leaderboard and harness for tool and function calling. |
 | <a href="https://epoch.ai/benchmarks"><img src="assets/reading-list/icons/article.svg" alt="Article" title="Article" width="20" height="20"></a> | **[Epoch AI Benchmarking Hub](https://epoch.ai/benchmarks)** | Leaderboard | Independent, documented leaderboard runs of frontier benchmarks. |
 | <a href="https://livebench.ai/"><img src="assets/reading-list/icons/article.svg" alt="Article" title="Article" width="20" height="20"></a> | **[LiveBench](https://livebench.ai/)** | Leaderboard | Regularly refreshed, contamination-resistant leaderboard with objective scoring. |
+| <a href="https://artifactshub.ai/"><img src="assets/reading-list/icons/article.svg" alt="Article" title="Article" width="20" height="20"></a> | **[Artifacts Hub](https://artifactshub.ai/)** | Leaderboard | Index of open-weight models, tracked like a leaderboard by adoption and capability. |
 | <a href="https://github.com/harbor-framework/terminal-bench-2"><img src="assets/reading-list/logos/github.svg" alt="GitHub" title="GitHub" width="20" height="20"></a> | **[Terminal-Bench 2](https://github.com/harbor-framework/terminal-bench-2)**<br>Also: [Terminal-Bench 1](https://github.com/harbor-framework/terminal-bench-1). | Repo | Second major version of the Terminal-Bench agent benchmark. |
 | <a href="https://github.com/allenai/reward-bench"><img src="assets/reading-list/logos/github.svg" alt="GitHub" title="GitHub" width="20" height="20"></a> | **[RewardBench](https://github.com/allenai/reward-bench)** | Repo | Benchmark and tooling for evaluating the reward models used in post-training. |
 | <a href="https://github.com/THUDM/LongBench"><img src="assets/reading-list/logos/github.svg" alt="GitHub" title="GitHub" width="20" height="20"></a> | **[LongBench v2](https://github.com/THUDM/LongBench)** | Repo | Long-context reasoning tasks that test understanding beyond retrieving a planted fact. |
@@ -510,6 +519,7 @@ Selected talks, papers, courses, books, documentation and tools, grouped by topi
 | <a href="https://www.interconnects.ai/p/frontier-post-training-recipe-review"><img src="assets/reading-list/icons/article.svg" alt="Article" title="Article" width="20" height="20"></a> | **[Frontier post-training recipe review](https://www.interconnects.ai/p/frontier-post-training-recipe-review)** | Blog | How frontier recipes evolved: RLVR, multi-teacher on-policy distillation and expert merging. |
 | <a href="https://pytorch.org/blog/a-primer-on-llm-post-training/"><img src="assets/reading-list/logos/pytorch.svg" alt="PyTorch" title="PyTorch" width="20" height="20"></a> | **[A Primer on LLM Post-Training](https://pytorch.org/blog/a-primer-on-llm-post-training/)** | Blog | Post-training explained for infrastructure engineers, bridging the algorithm and systems views. |
 | <a href="https://allenai.org/blog/tulu-3"><img src="assets/reading-list/icons/article.svg" alt="Article" title="Article" width="20" height="20"></a> | **[Tülu 3 opens language model post-training up to more tasks and more people](https://allenai.org/blog/tulu-3)** | Blog | Data mixtures, SFT, preference optimization and verifiable rewards, including negative results. |
+| <a href="https://debnsuma.github.io/my-blog/presentations/post-training-at-scale/"><img src="assets/reading-list/icons/article.svg" alt="Article" title="Article" width="20" height="20"></a> | **[Post-Training at Scale: Engineering the RL Loop for LLMs](https://debnsuma.github.io/my-blog/presentations/post-training-at-scale/)** | Blog | Slides on the RL loop for reasoning LLMs: rollouts, rewards, GRPO and running it as a service. |
 
 #### Courses and tutorials
 
@@ -518,7 +528,9 @@ Selected talks, papers, courses, books, documentation and tools, grouped by topi
 | <a href="https://huggingface.co/learn/llm-course/chapter12/1"><img src="assets/reading-list/logos/huggingface.svg" alt="Hugging Face" title="Hugging Face" width="20" height="20"></a> | **[LLM Course, chapter 12: Open R1 for Students](https://huggingface.co/learn/llm-course/chapter12/1)** | Course | Walks through GRPO, the DeepSeek-R1 recipe and implementing GRPO in TRL. |
 | <a href="https://huggingface.co/learn/smol-course/en/unit0/1"><img src="assets/reading-list/logos/huggingface.svg" alt="Hugging Face" title="Hugging Face" width="20" height="20"></a> | **[smol course](https://huggingface.co/learn/smol-course/en/unit0/1)** | Course | Course site: instruction tuning, preference alignment and evaluation, with assignments. |
 | <a href="https://www.youtube.com/playlist?list=PLoROMvodv4rPwxE0ONYRa_itZFdaKCylL"><img src="assets/reading-list/logos/youtube.svg" alt="YouTube" title="YouTube" width="20" height="20"></a> | **[Stanford CS224R: Deep Reinforcement Learning (Spring 2025)](https://www.youtube.com/playlist?list=PLoROMvodv4rPwxE0ONYRa_itZFdaKCylL)** | Playlist | Full lecture series: RL foundations plus lectures on RL for LLMs. |
+| <a href="https://nvlabs.github.io/rl-for-real/"><img src="assets/reading-list/icons/course.svg" alt="Course" title="Course" width="20" height="20"></a> | **[RL for Real: Reinforcement Learning in Practice](https://nvlabs.github.io/rl-for-real/)** | Course | Free five-day course: RL foundations, applications and hands-on exercises. |
 | <a href="https://www.youtube.com/watch?v=qGyFrqc34yc"><img src="assets/reading-list/logos/youtube.svg" alt="YouTube" title="YouTube" width="20" height="20"></a> | **[Reinforcement Learning from Human Feedback explained with math derivations and the PyTorch code](https://www.youtube.com/watch?v=qGyFrqc34yc)** | Video | Long-form derivation of RLHF and PPO, then a line-by-line code walkthrough. |
+| <a href="https://www.youtube.com/watch?v=Lz7vKH0hf4M"><img src="assets/reading-list/logos/youtube.svg" alt="YouTube" title="YouTube" width="20" height="20"></a> | **[The RL Primer You'll Finally Understand, Part 2: PPO, RLHF, DPO](https://www.youtube.com/watch?v=Lz7vKH0hf4M)** | Video | PPO, RLHF and DPO explained step by step. |
 | <a href="https://unsloth.ai/docs/get-started/reinforcement-learning-rl-guide"><img src="assets/reading-list/icons/documentation.svg" alt="Documentation" title="Documentation" width="20" height="20"></a> | **[Unsloth Reinforcement Learning (RL) Guide](https://unsloth.ai/docs/get-started/reinforcement-learning-rl-guide)** | Docs | Single-GPU GRPO guide: reward functions, hyperparameters and common failure modes. |
 | <a href="https://github.com/huggingface/smol-course"><img src="assets/reading-list/logos/github.svg" alt="GitHub" title="GitHub" width="20" height="20"></a> | **[smol-course repository](https://github.com/huggingface/smol-course)** | Repo | Hands-on course on instruction tuning, preference alignment and evaluating small models. |
 
@@ -533,6 +545,7 @@ Selected talks, papers, courses, books, documentation and tools, grouped by topi
 | <a href="https://huggingface.co/blog/the_n_implementation_details_of_rlhf_with_ppo"><img src="assets/reading-list/logos/huggingface.svg" alt="Hugging Face" title="Hugging Face" width="20" height="20"></a> | **[The N Implementation Details of RLHF with PPO](https://huggingface.co/blog/the_n_implementation_details_of_rlhf_with_ppo)** | Blog | Reproduces a reference RLHF codebase and documents the details that silently break PPO. |
 | <a href="https://lilianweng.github.io/posts/2024-11-28-reward-hacking/"><img src="assets/reading-list/icons/article.svg" alt="Article" title="Article" width="20" height="20"></a> | **[Reward Hacking in Reinforcement Learning](https://lilianweng.github.io/posts/2024-11-28-reward-hacking/)** | Blog | Survey of reward hacking in RLHF and reasoning RL, with mitigations. |
 | <a href="https://huggingface.co/blog/pref-tuning"><img src="assets/reading-list/logos/huggingface.svg" alt="Hugging Face" title="Hugging Face" width="20" height="20"></a> | **[Preference Tuning LLMs with Direct Preference Optimization Methods](https://huggingface.co/blog/pref-tuning)** | Blog | Controlled comparison of DPO, IPO and KTO with hyperparameter sweeps. |
+| <a href="https://scale.com/blog/hardening-nemotron-at-the-model-layer"><img src="assets/reading-list/icons/article.svg" alt="Article" title="Article" width="20" height="20"></a> | **[Hardening Nemotron at the Model Layer: Safety Post-Training for Four Enterprise Model Risks](https://scale.com/blog/hardening-nemotron-at-the-model-layer)** | Blog | Safety post-training of an open-weight model against four enterprise model risks. |
 | <a href="https://zenodo.org/records/23996511"><img src="assets/reading-list/logos/zenodo.svg" alt="Zenodo" title="Zenodo" width="20" height="20"></a> | **[Reinforcement Learning: Mathematics and algorithms from MDPs to RLHF, InstructGPT, and DeepSeek-R1, with Python](https://zenodo.org/records/23996511)**<br>Also: [code](https://github.com/dipeshgautam2012/rl-book-project). | Book | Free open textbook from MDPs to RLHF and reasoning-model RL. |
 
 #### Reasoning, RL and fine-tuning
@@ -590,6 +603,7 @@ Selected talks, papers, courses, books, documentation and tools, grouped by topi
 | <a href="https://www.youtube.com/watch?v=80bIUggRJf4"><img src="assets/reading-list/logos/youtube.svg" alt="YouTube" title="YouTube" width="20" height="20"></a> | **[The KV Cache: Memory Usage in Transformers](https://www.youtube.com/watch?v=80bIUggRJf4)** | Video | How the KV cache uses memory in transformers. |
 | <a href="https://www.youtube.com/watch?v=9tvJ_GYJA-o"><img src="assets/reading-list/logos/youtube.svg" alt="YouTube" title="YouTube" width="20" height="20"></a> | **[Mastering LLM Inference Optimization From Theory to Cost Effective Deployment](https://www.youtube.com/watch?v=9tvJ_GYJA-o)** | Video | Inference optimization from theory through cost-aware deployment. |
 | <a href="https://www.youtube.com/watch?v=uV_aY2JDyc0"><img src="assets/reading-list/logos/youtube.svg" alt="YouTube" title="YouTube" width="20" height="20"></a> | **[Optimizing LLM Training and Inference Performance on GPUs (Workshop)](https://www.youtube.com/watch?v=uV_aY2JDyc0)** | Video | Workshop on GPU performance for training and inference. |
+| <a href="https://www.youtube.com/watch?v=_C7GdwX2ccc"><img src="assets/reading-list/logos/youtube.svg" alt="YouTube" title="YouTube" width="20" height="20"></a> | **[LLM Interview Questions: KV Cache, Quantization & Speculative Decoding Explained](https://www.youtube.com/watch?v=_C7GdwX2ccc)** | Video | KV cache, quantization and speculative decoding explained through interview questions. |
 | <a href="https://developer.nvidia.com/blog/mastering-llm-techniques-inference-optimization/"><img src="assets/reading-list/logos/nvidia.svg" alt="NVIDIA" title="NVIDIA" width="20" height="20"></a> | **[Mastering LLM Techniques: Inference Optimization](https://developer.nvidia.com/blog/mastering-llm-techniques-inference-optimization/)** | Blog | Prefill and decode, KV cache, attention optimizations, batching, quantization and speculative decoding. |
 | <a href="https://handbook.modular.com/"><img src="assets/reading-list/icons/article.svg" alt="Article" title="Article" width="20" height="20"></a> | **[LLM Inference Handbook](https://handbook.modular.com/)** | Guide | Handbook on the main ideas in LLM inference and serving. |
 | <a href="https://developer.nvidia.com/blog/llm-benchmarking-fundamental-concepts/"><img src="assets/reading-list/logos/nvidia.svg" alt="NVIDIA" title="NVIDIA" width="20" height="20"></a> | **[LLM Inference Benchmarking: Fundamental Concepts](https://developer.nvidia.com/blog/llm-benchmarking-fundamental-concepts/)**<br>Also: [GenAI-Perf and NIM](https://developer.nvidia.com/blog/llm-performance-benchmarking-measuring-nvidia-nim-performance-with-genai-perf/), [Performance Tuning with TensorRT-LLM](https://developer.nvidia.com/blog/llm-inference-benchmarking-performance-tuning-with-tensorrt-llm/). | Blog | First of three posts on latency and throughput metrics for LLM inference. |
@@ -607,7 +621,10 @@ Selected talks, papers, courses, books, documentation and tools, grouped by topi
 | <a href="https://developer.nvidia.com/blog/scaling-large-moe-models-with-wide-expert-parallelism-on-nvl72-rack-scale-systems/"><img src="assets/reading-list/logos/nvidia.svg" alt="NVIDIA" title="NVIDIA" width="20" height="20"></a> | **[Scaling Large MoE Models with Wide Expert Parallelism on NVL72 Rack Scale Systems](https://developer.nvidia.com/blog/scaling-large-moe-models-with-wide-expert-parallelism-on-nvl72-rack-scale-systems/)** | Blog | Wide expert parallelism for serving and scaling large MoE models on NVL72 racks. |
 | <a href="https://pytorch.org/blog/disaggregated-inference-at-scale-with-pytorch-vllm/"><img src="assets/reading-list/logos/pytorch.svg" alt="PyTorch" title="PyTorch" width="20" height="20"></a> | **[Disaggregated Inference at Scale with PyTorch & vLLM](https://pytorch.org/blog/disaggregated-inference-at-scale-with-pytorch-vllm/)** | Blog | Disaggregated prefill and decode serving with PyTorch and vLLM. |
 | <a href="https://www.fast.ai/posts/2026-11-30-tutorials/"><img src="assets/reading-list/icons/article.svg" alt="Article" title="Article" width="20" height="20"></a> | **[Interactive Tutorials on AI: Flow Matching, Diffusion, and Speculative Decoding](https://www.fast.ai/posts/2026-11-30-tutorials/)** | Tutorial | Interactive tutorials; the speculative decoding material is the relevant part. |
+| <a href="https://ss.ekzhang.com/p/inference-routing"><img src="assets/reading-list/icons/article.svg" alt="Article" title="Article" width="20" height="20"></a> | **[Inference Routing](https://ss.ekzhang.com/p/inference-routing)** | Blog | A systems view of inference routing: local and global routing, PD disaggregation and KV cache. |
+| <a href="https://www.lmsys.org/blog/2025-05-05-large-scale-ep/"><img src="assets/reading-list/icons/article.svg" alt="Article" title="Article" width="20" height="20"></a> | **[Deploying DeepSeek with PD Disaggregation and Large-Scale Expert Parallelism on 96 H100 GPUs](https://www.lmsys.org/blog/2025-05-05-large-scale-ep/)** | Blog | Serving DeepSeek with prefill and decode disaggregation and large-scale expert parallelism in SGLang. |
 | <a href="https://docs.vllm.ai/en/latest/"><img src="assets/reading-list/logos/vllm.svg" alt="vLLM" title="vLLM" width="20" height="20"></a> | **[vLLM documentation](https://docs.vllm.ai/en/latest/)**<br>Also: [Tool Calling](https://docs.vllm.ai/en/latest/features/tool_calling/), [Data Parallel Deployment](https://docs.vllm.ai/en/latest/serving/data_parallel_deployment/). | Docs | Official documentation for the vLLM serving engine. |
+| <a href="https://docs.vllm.ai/en/stable/serving/parallelism_scaling/"><img src="assets/reading-list/logos/vllm.svg" alt="vLLM" title="vLLM" width="20" height="20"></a> | **[vLLM Parallelism and Scaling](https://docs.vllm.ai/en/stable/serving/parallelism_scaling/)** | Docs | Tensor, pipeline, data and expert parallelism for serving large models with vLLM. |
 
 ### Compression, Quantization and Distillation
 
@@ -620,6 +637,7 @@ Selected talks, papers, courses, books, documentation and tools, grouped by topi
 | <a href="https://arxiv.org/abs/2601.22787"><img src="assets/reading-list/logos/arxiv.svg" alt="arXiv" title="arXiv" width="20" height="20"></a> | **[Float8@2bits: Entropy Coding Enables Data-Free Model Compression](https://arxiv.org/abs/2601.22787)** | Paper | Data-free model compression using Float8 and entropy coding. |
 | <a href="https://developer.nvidia.com/blog/llm-model-pruning-and-knowledge-distillation-with-nvidia-nemo-framework/"><img src="assets/reading-list/logos/nvidia.svg" alt="NVIDIA" title="NVIDIA" width="20" height="20"></a> | **[LLM Model Pruning and Knowledge Distillation with NVIDIA NeMo Framework](https://developer.nvidia.com/blog/llm-model-pruning-and-knowledge-distillation-with-nvidia-nemo-framework/)** | Blog | Worked tutorial that prunes an 8B teacher to 4B and distills it. |
 | <a href="https://www2.statmt.org/wmt26/model-compression.html"><img src="assets/reading-list/icons/article.svg" alt="Article" title="Article" width="20" height="20"></a> | **[WMT26 Shared Task: Model Compression](https://www2.statmt.org/wmt26/model-compression.html)** | Shared task | Shared task on compressing machine translation models, a current public compression evaluation. |
+| <a href="https://nebius.com/blog/posts/mone-expert-pruning-vllm"><img src="assets/reading-list/icons/article.svg" alt="Article" title="Article" width="20" height="20"></a> | **[MoNE expert pruning in vLLM: more memory for KV cache](https://nebius.com/blog/posts/mone-expert-pruning-vllm)** | Blog | Pruning MoE expert weights in vLLM to free memory for the KV cache, with quality tradeoffs. |
 
 #### Quantization
 
@@ -655,6 +673,7 @@ Selected talks, papers, courses, books, documentation and tools, grouped by topi
 | <a href="https://www.youtube.com/watch?v=77hHgDkbtLI"><img src="assets/reading-list/logos/youtube.svg" alt="YouTube" title="YouTube" width="20" height="20"></a> | **[Weight-Space Programming explained in 10min..](https://www.youtube.com/watch?v=77hHgDkbtLI)** | Video | An LLM inspecting and editing another model's weights. |
 | <a href="https://www.youtube.com/watch?v=438fSpJ-FjE"><img src="assets/reading-list/logos/youtube.svg" alt="YouTube" title="YouTube" width="20" height="20"></a> | **[Ontologies as Guardrails for Agents](https://www.youtube.com/watch?v=438fSpJ-FjE)** | Video | Using ontologies as guardrails for agent behavior. |
 | <a href="https://www.youtube.com/watch?v=-TiET_K-E_g"><img src="assets/reading-list/logos/youtube.svg" alt="YouTube" title="YouTube" width="20" height="20"></a> | **[From 46% to 90%: Fine-Tuning Tiny LLMs for On-Device Agents](https://www.youtube.com/watch?v=-TiET_K-E_g)** | Video | Fine-tuning small models to act as on-device agents. |
+| <a href="https://www.youtube.com/watch?v=QMtY2ZVLyUY"><img src="assets/reading-list/logos/youtube.svg" alt="YouTube" title="YouTube" width="20" height="20"></a> | **[Agent Shapes: From Long-Horizon to Open-Ended](https://www.youtube.com/watch?v=QMtY2ZVLyUY)** | Video | A map of agent designs, from long-horizon tasks to open-ended agents. |
 | <a href="https://arxiv.org/abs/2506.02153"><img src="assets/reading-list/logos/arxiv.svg" alt="arXiv" title="arXiv" width="20" height="20"></a> | **[Small Language Models are the Future of Agentic AI](https://arxiv.org/abs/2506.02153)** | Paper | Position paper: smaller specialized models often suit agent systems better. |
 | <a href="https://www.anthropic.com/research/building-effective-agents"><img src="assets/reading-list/logos/anthropic.svg" alt="Anthropic" title="Anthropic" width="20" height="20"></a> | **[Building effective agents](https://www.anthropic.com/research/building-effective-agents)** | Blog | Simple, composable agent patterns and when a workflow is enough. |
 | <a href="https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses"><img src="assets/reading-list/icons/article.svg" alt="Article" title="Article" width="20" height="20"></a> | **[A Visual Guide to Agent Harnesses](https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses)** | Guide | Illustrated guide to the tools, memory, context and orchestration around a model. |
@@ -671,6 +690,7 @@ Selected talks, papers, courses, books, documentation and tools, grouped by topi
 |:-:|:---|:---|:---|
 | <a href="https://www.youtube.com/watch?v=dHJxhvKIMlU"><img src="assets/reading-list/logos/youtube.svg" alt="YouTube" title="YouTube" width="20" height="20"></a> | **[Harness Engineering Full Course: Claude Code From First Principles](https://www.youtube.com/watch?v=dHJxhvKIMlU)** | Video | Free two-hour course on building a coding-agent harness. |
 | <a href="https://www.youtube.com/watch?v=ajzjtJR9-uY"><img src="assets/reading-list/logos/youtube.svg" alt="YouTube" title="YouTube" width="20" height="20"></a> | **[Don't Train the Model, Evolve the Harness (ADK + Gemma 4, Part 3)](https://www.youtube.com/watch?v=ajzjtJR9-uY)** | Video | Improving the agent harness instead of the model weights. |
+| <a href="https://www.youtube.com/watch?v=OU0iA4Xo3Xw"><img src="assets/reading-list/logos/youtube.svg" alt="YouTube" title="YouTube" width="20" height="20"></a> | **[Stop Prompting, Start Delegating](https://www.youtube.com/watch?v=OU0iA4Xo3Xw)** | Video | Why delegating whole tasks to coding agents beats prompting them step by step. |
 | <a href="https://arxiv.org/abs/2610.14224"><img src="assets/reading-list/logos/arxiv.svg" alt="arXiv" title="arXiv" width="20" height="20"></a> | **[Harness²: Recursive Agent Harnessing for an Open World](https://arxiv.org/abs/2610.14224)**<br>Also: [code](https://github.com/google-research/harness2), [site](https://harness2.github.io). | Paper | Improves an agent's prompts, tools, memory and skills with model weights fixed. |
 
 #### Training agents
@@ -678,6 +698,7 @@ Selected talks, papers, courses, books, documentation and tools, grouped by topi
 | Source | Resource | Type | Note |
 |:-:|:---|:---|:---|
 | <a href="https://www.youtube.com/playlist?list=PLo2EIpI_JMQvQZm-kVlz4wY1vWF0LBcf5"><img src="assets/reading-list/logos/youtube.svg" alt="YouTube" title="YouTube" width="20" height="20"></a> | **[Post-training Agents](https://www.youtube.com/playlist?list=PLo2EIpI_JMQvQZm-kVlz4wY1vWF0LBcf5)**<br>Also: [workshop](https://www.youtube.com/watch?v=CKFUx7COIwQ). | Playlist | Seven-video series on training agents. |
+| <a href="https://www.youtube.com/watch?v=De4kXOq72AQ"><img src="assets/reading-list/logos/youtube.svg" alt="YouTube" title="YouTube" width="20" height="20"></a> | **[How to Train a Search Agent with Reinforcement Learning](https://www.youtube.com/watch?v=De4kXOq72AQ)** | Video | Training a search agent end to end with reinforcement learning. |
 | <a href="https://yifanzhang-pro.github.io/Skill2Env/"><img src="assets/reading-list/icons/article.svg" alt="Article" title="Article" width="20" height="20"></a> | **[Skill2Env: Reinforcing Agents with Collective Skills](https://yifanzhang-pro.github.io/Skill2Env/)**<br>Also: [code](https://github.com/NVlabs/Skill2Env). | Project | Turns public Agent Skills into terminal environments for agentic RL. |
 
 ### Books
@@ -717,6 +738,7 @@ Selected talks, papers, courses, books, documentation and tools, grouped by topi
 | <a href="https://www.oreilly.com/library/view/ai-native-software-engineering/0642572352530/"><img src="assets/reading-list/logos/oreilly.svg" alt="O'Reilly" title="O'Reilly" width="20" height="20"></a> | **[AI-Native Software Engineering (paid)](https://www.oreilly.com/library/view/ai-native-software-engineering/0642572352530/)** | Book | Building production software with AI agents, context engineering and spec-driven development. |
 | <a href="https://distaisys.com/"><img src="assets/reading-list/icons/book.svg" alt="Book" title="Book" width="20" height="20"></a> | **[Distributed AI Systems (paid)](https://distaisys.com/)** | Book | Code-first guide to distributed training, inference and production serving. |
 | <a href="https://towardsai.com/academy/building-llms-for-production/"><img src="assets/reading-list/icons/book.svg" alt="Book" title="Book" width="20" height="20"></a> | **[Building LLMs for Production (paid)](https://towardsai.com/academy/building-llms-for-production/)** | Book | Ebook on prompting, RAG, fine-tuning, agents and deployment, also taught as an interactive course. |
+| <a href="https://www.manning.com/books/build-a-deepseek-model-from-scratch"><img src="assets/reading-list/logos/manning.svg" alt="Manning" title="Manning" width="20" height="20"></a> | **[Build a DeepSeek Model (From Scratch) (paid)](https://www.manning.com/books/build-a-deepseek-model-from-scratch)** | Book | Builds a DeepSeek-style LLM from scratch, covering its architecture and training decisions. |
 
 ### Tools and Libraries
 
@@ -762,6 +784,8 @@ Selected talks, papers, courses, books, documentation and tools, grouped by topi
 |:-:|:---|:---|:---|
 | <a href="https://www.youtube.com/@mesanu1/videos"><img src="assets/reading-list/logos/youtube.svg" alt="YouTube" title="YouTube" width="20" height="20"></a> | **[mesanu](https://www.youtube.com/@mesanu1/videos)** | Channel | YouTube channel with careful step-by-step visual explanations. |
 | <a href="https://www.youtube.com/@hu-po/streams"><img src="assets/reading-list/logos/youtube.svg" alt="YouTube" title="YouTube" width="20" height="20"></a> | **[hu-po](https://www.youtube.com/@hu-po/streams)** | Channel | Livestreams on ML papers, coding and research. |
+| <a href="https://www.youtube.com/@deeplearningexplained"><img src="assets/reading-list/logos/youtube.svg" alt="YouTube" title="YouTube" width="20" height="20"></a> | **[Deep Learning with Yacine](https://www.youtube.com/@deeplearningexplained)** | Channel | Paper explainers, talks and interviews on deep learning, agents and RL. |
+| <a href="https://www.youtube.com/@interconnects"><img src="assets/reading-list/logos/youtube.svg" alt="YouTube" title="YouTube" width="20" height="20"></a> | **[Interconnects AI](https://www.youtube.com/@interconnects)** | Channel | Video interviews and talks on open models, RL and post-training. |
 | <a href="https://departmentofevals.substack.com/about"><img src="assets/reading-list/logos/substack.svg" alt="Substack" title="Substack" width="20" height="20"></a> | **[Department of Evals](https://departmentofevals.substack.com/about)** | Newsletter | Newsletter on whether AI systems are good for their users, including failed experiments. |
 
 #### AI labs

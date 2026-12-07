@@ -105,7 +105,7 @@ TYPE_GROUPS = [
     ("Video", "Podcast", "Channel"),
     ("Paper",),
     ("Blog", "Research", "Guide", "Tutorial", "Leaderboard", "Shared task", "Project", "Newsletter"),
-    ("Docs", "Dataset"),
+    ("Docs", "Dataset", "Model"),
     ("Repo",),
     ("Book",),
 ]
@@ -186,6 +186,8 @@ def infer_type(url, title, section, subsection=None):
         return "course"
     if host == "web.stanford.edu" and path.startswith("/class/"):
         return "course"
+    if host.endswith("eecs.berkeley.edu") or (host == "nvlabs.github.io" and path.startswith("/rl-for-real")):
+        return "course"
     if re.fullmatch(r"cs\d+[a-z]?\.(stanford\.edu|seas\.harvard\.edu)", host):
         return "course"
     return "other"
@@ -224,8 +226,11 @@ def type_label(url, title, section, entry_type, note, subsection=None):
         return "Shared task"
     if host == "huggingface.co" and path.startswith("/datasets/"):
         return "Dataset"
+    if host == "huggingface.co" and (path.startswith("/collections/") or (path.count("/") == 2 and not path.startswith(
+            ("/spaces/", "/blog/", "/docs/", "/learn/", "/papers/", "/datasets/")))):
+        return "Model"
     if host.endswith(".github.io"):
-        return "Blog" if path.startswith("/posts/") else "Project"
+        return "Blog" if path.startswith("/posts/") or "/my-blog/" in path else "Project"
     if host == "fast.ai":
         return "Tutorial"
     if host == "the-information-bottleneck.com":
