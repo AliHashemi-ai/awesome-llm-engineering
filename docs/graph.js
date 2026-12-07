@@ -287,13 +287,26 @@
      first tries the eight spots right next to its node; a required label that finds none may move out to a
      ring of spots further away and is then joined to its node by a thin leader line, so it is never ambiguous.
      Drawing order: leader lines, halos, node glyphs again (so no glyph is ever hidden by a halo), then text. */
-  var HUBS = 18, labelled = [], labelBoxes = [], glyphBoxes = [], columns = [];
+  var HUBS = 18, labelled = [], labelBoxes = [], glyphBoxes = [], columns = [], leaderSegs = [];
+  // Screen rects (CSS px, padded) of everything drawn over the canvas that labels must keep clear of.
+  var OVERLAYS = [".topbar", "#legend", "#controls", "#detail", ".preview-title"];
+  function overlayRects() {
+    var out = [];
+    OVERLAYS.forEach(function (sel) {
+      var el = document.querySelector(sel);
+      if (!el || el.hidden) return;
+      var r = el.getBoundingClientRect();
+      if (r.width < 1 || r.height < 1) return; // not displayed
+      out.push([r.left - 4, r.top - 4, r.right + 4, r.bottom + 4]);
+    });
+    return out;
+  }
   function glyphRadius(n) { return n.r * (n.kind === "method" ? 1.25 : n.kind === "org" ? 1.15 : n.kind === "tool" ? 1.02 : 1); }
   function isHard(n) { return n.kind === "topic" || isConnector(n) || n === selected; }
   function renderLabels(order, k) {
     ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
     ctx.textBaseline = "middle";
-    labelled = []; labelBoxes = []; glyphBoxes = []; columns = [];
+    labelled = []; labelBoxes = []; glyphBoxes = []; columns = []; leaderSegs = [];
     var fr = frame(), small = fr.y1 - fr.y0 < 380 || fr.x1 - fr.x0 < 300;
     var hubRank = {};
     order.filter(function (n) { return isConnector(n) && !dimmed(n); })
@@ -349,9 +362,20 @@
       return { id: n.id, x0: p[0] - rr, y0: p[1] - rr, x1: p[0] + rr, y1: p[1] + rr, hard: hard, w: dimmed(n) ? 0.15 : 1 };
     });
     var placed = [], todo = [], leaders = []; // leaders: sample points along placed leader lines
+    // Overlays (top bar, legend, left panel or mobile sheet, details panel) are forbidden for labels and
+    // leader lines. Their rects are read from the DOM on every render, so they follow resizes and open panels.
+    var forbid = overlayRects();
+    function inForbidden(x, y) { return forbid.some(function (r) { return x > r[0] && x < r[2] && y > r[1] && y < r[3]; }); }
+    function leaderBlocked(p0, bx) { // would the leader from the node to this box run under an overlay?
+      var mid = (bx[1] + bx[3]) / 2, ex = p0[0] <= bx[0] ? bx[0] : p0[0] >= bx[2] ? bx[2] : p0[0], ey = ex === p0[0] ? (p0[1] < mid ? bx[1] : bx[3]) : mid;
+      for (var t = 0; t <= 1.0001; t += 0.05) if (inForbidden(p0[0] + (ex - p0[0]) * t, p0[1] + (ey - p0[1]) * t)) return true;
+      return false;
+    }
     function hit(a, b) { return a[0] < b[2] && a[2] > b[0] && a[1] < b[3] && a[3] > b[1]; }
     function cost(bx, self) {
       if (bx[0] < lx0 || bx[2] > lx1 || bx[1] < ly0 || bx[3] > ly1) return Infinity;
+      if (bx[0] < 2 || bx[1] < 2 || bx[2] > W - 2 || bx[3] > H - 2) return Infinity; // stay inside the viewport
+      if (forbid.some(function (r) { return hit(bx, r); })) return Infinity;           // never under an overlay
       if (placed.some(function (o) { return hit(bx, o); })) return Infinity;
       var c = 0;
       for (var i = 0; i < discs.length; i++) {
@@ -397,7 +421,7 @@
             for (var r = 0; r < rows.length && ok; r++) {
               var R = rows[r], x = sides[si] > 0 ? maxx + off : minx - off - R.w, y = y0 + r * step;
               var bx = [x - 4, y - R.h, x + R.w + 4, y + R.h];
-              if (cost(bx, R.n.id) === Infinity || out.some(function (o) { return o.bx[1] < bx[3] && o.bx[3] > bx[1]; })) ok = false;
+              if (cost(bx, R.n.id) === Infinity || leaderBlocked(R.p, bx) || out.some(function (o) { return o.bx[1] < bx[3] && o.bx[3] > bx[1]; })) ok = false;
               else out.push({ R: R, x: x, y: y, bx: bx });
             }
             if (ok) { out.forEach(function (o) { commit(o.R.n, o.R.txt, o.R.font, o.x, o.y, o.bx, true, o.R.p, o.R.rr); }); return true; }
@@ -440,6 +464,7 @@
       }
       function consider(x, y, extra, lead) {
         var bx = [x - 4, y - h, x + w + 4, y + h], cc = cost(bx, n.id) + extra;
+        if (lead && cc < bc && leaderBlocked(p, bx)) cc = Infinity;
         if (lead && cc < bc && crossesLabels(bx)) cc += 20;
         if (cc < bc && leaders.some(function (q) { return q[0] > bx[0] && q[0] < bx[2] && q[1] > bx[1] && q[1] < bx[3]; })) cc += 20; // would cover a leader
         if (cc < bc) { bc = cc; best = { x: x, y: y, bx: bx, lead: lead }; }
@@ -476,6 +501,7 @@
       var qx = inside ? t.p[0] : (t.p[0] <= t.bx[0] ? t.bx[0] : t.bx[2]);
       var qy = inside ? (t.p[1] < mid ? t.bx[1] : t.bx[3]) : mid;
       var dx = qx - t.p[0], dy = qy - t.p[1], d = Math.sqrt(dx * dx + dy * dy) || 1;
+      leaderSegs.push({ id: t.n.id, seg: [t.p[0] + dx / d * (t.rr + 1.5), t.p[1] + dy / d * (t.rr + 1.5), qx, qy].map(Math.round) });
       ctx.beginPath(); ctx.moveTo(t.p[0] + dx / d * (t.rr + 1.5), t.p[1] + dy / d * (t.rr + 1.5)); ctx.lineTo(qx, qy);
       ctx.lineWidth = 1.1; ctx.strokeStyle = rgba(css["--ink-2"].charAt(0) === "#" ? css["--ink-2"] : "#3d3930", 0.7); ctx.stroke();
       ctx.beginPath(); ctx.arc(t.p[0] + dx / d * (t.rr + 1.5), t.p[1] + dy / d * (t.rr + 1.5), 1.3, 0, Math.PI * 2);
@@ -792,7 +818,7 @@
                        y0: Math.min.apply(null, sx.map(function (p) { return p[1]; })), y1: Math.max.apply(null, sx.map(function (p) { return p[1]; })) },
              outside: sx.filter(function (p) { return p[0] < 0 || p[0] > W || p[1] < 0 || p[1] > H; }).length,
              selected: selected && selected.id, activeTopics: Array.from(activeTopics).length,
-             labelled: labelled.slice(), columns: columns.slice(),
+             labelled: labelled.slice(), columns: columns.slice(), leaderSegs: leaderSegs.slice(),
              labelBoxes: labelBoxes.map(function (b) { return { id: b.id, box: b.box.map(Math.round), lead: b.lead }; }),
              glyphBoxes: glyphBoxes.map(function (b) { return { id: b.id, kind: b.kind, box: b.box.map(function (v) { return Math.round(v * 10) / 10; }) }; }),
              nodePos: selected ? [selected.id].concat(nb[selected.id].map(function (m) { return m.id; })).map(function (id) {

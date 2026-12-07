@@ -47,16 +47,16 @@ flowchart TB
   T10 ===|"PyTorch · Megatron"| T4
   T0 ===|"Fine-tuning"| T2
   T5 ===|"GPUs · Small models"| T4
-  T6 ===|"Mixture of Experts"| T10
   T2 ===|"Pretraining"| T4
-  T6 ===|"GPUs"| T4
+  T6 ===|"Parallelism · SGLang"| T10
+  T6 ===|"GPUs · Parallelism"| T4
   T0 ===|"Agents · Evaluation"| T3
   T5 ===|"Agents · Evaluation"| T10
   T9 ===|"Agents · Fine-tuning"| T5
   T0 ===|"Evaluation · Agents"| T10
   T0 ===|"Inference serving"| T6
   T0 ===|"Pretraining"| T4
-  T3 ===|"Agents · Evaluation"| T5
+  T3 ===|"Agents · RL"| T5
   T8 ===|"Agents · RL"| T3
   T7 ===|"Pruning · Distillation"| T0
   T11 ===|"RL · LoRA"| T5
@@ -97,7 +97,7 @@ flowchart TB
   linkStyle 9 stroke:#8a8172,stroke-width:2.5px
   linkStyle 10 stroke:#8a8172,stroke-width:2.5px
   linkStyle 11 stroke:#8a8172,stroke-width:2.5px
-  linkStyle 12 stroke:#8a8172,stroke-width:2.5px
+  linkStyle 12 stroke:#8a8172,stroke-width:2.4px
   linkStyle 13 stroke:#8a8172,stroke-width:2.4px
   linkStyle 14 stroke:#8a8172,stroke-width:2.4px
   linkStyle 15 stroke:#8a8172,stroke-width:2.4px
@@ -201,8 +201,8 @@ Selected talks, papers, courses, books, documentation and tools, grouped by topi
 | <a href="https://arxiv.org/abs/2203.15556"><img src="assets/reading-list/logos/arxiv.svg" alt="arXiv" title="arXiv" width="20" height="20"></a> | **[Training Compute-Optimal Large Language Models (Chinchilla)](https://arxiv.org/abs/2203.15556)** | Paper | Classic scaling-laws paper on compute-optimal pretraining. |
 | <a href="https://arxiv.org/abs/2610.40325"><img src="assets/reading-list/logos/arxiv.svg" alt="arXiv" title="arXiv" width="20" height="20"></a> | **[How to Loop Your Transformer: Loop Scaling, Specialization, and Parallel Inference](https://arxiv.org/abs/2610.40325)** | Paper | When looping Transformer layers helps, with loop-specific adapters and parallel decoding. |
 | <a href="https://developer.nvidia.com/blog/nvidia-nemo-accelerates-llm-innovation-with-hybrid-state-space-model-support/"><img src="assets/reading-list/logos/nvidia.svg" alt="NVIDIA" title="NVIDIA" width="20" height="20"></a> | **[NVIDIA NeMo Accelerates LLM Innovation with Hybrid State Space Model Support](https://developer.nvidia.com/blog/nvidia-nemo-accelerates-llm-innovation-with-hybrid-state-space-model-support/)** | Blog | Pretraining and fine-tuning hybrid state space models with NeMo and Megatron-Core. |
-| <a href="https://huggingface.co/Qwen/Qwen4-35B-A3B"><img src="assets/reading-list/logos/huggingface.svg" alt="Hugging Face" title="Hugging Face" width="20" height="20"></a> | **[Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B)** | Model | Model card for a 35B mixture-of-experts vision-language model with 3B active parameters. |
-| <a href="https://huggingface.co/collections/nvidia/nemotron-4-340b-666b7ebaf1b3867caf2f1911"><img src="assets/reading-list/logos/huggingface.svg" alt="Hugging Face" title="Hugging Face" width="20" height="20"></a> | **[Nemotron 4 340B](https://huggingface.co/collections/nvidia/nemotron-4-340b-666b7ebaf1b3867caf2f1911)** | Model | Collection of the Nemotron-4 340B base, instruct and reward models. |
+| <a href="https://huggingface.co/Qwen/Qwen4-35B-A3B"><img src="assets/reading-list/logos/huggingface.svg" alt="Hugging Face" title="Hugging Face" width="20" height="20"></a> | **[Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B)** | Model | Model card for a 35B MoE vision-language model with 3B active parameters. |
+| <a href="https://huggingface.co/collections/nvidia/nemotron-4-340b-666b7ebaf1b3867caf2f1911"><img src="assets/reading-list/logos/huggingface.svg" alt="Hugging Face" title="Hugging Face" width="20" height="20"></a> | **[Nemotron 4 340B](https://huggingface.co/collections/nvidia/nemotron-4-340b-666b7ebaf1b3867caf2f1911)** | Model | Open Nemotron-4 340B base, instruct and response-scoring models for synthetic data generation. |
 
 ### Data and Synthetic Data
 
