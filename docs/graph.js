@@ -416,8 +416,11 @@
       var sides = (lx1 - maxx) >= (minx - lx0) ? [1, -1] : [-1, 1];
       for (var si = 0; si < 2; si++) {
         for (var off = 26; off <= 130; off += 14) {
-          for (var shift = 0; shift <= 3; shift++) {
-            var y0 = cy - (rows.length - 1) * step / 2 + [0, -step, step, -2 * step][shift], ok = true, out = [];
+          // Slide the column up or down (nearest first, up to its own length) so a long column beside a
+          // cluster near the top or bottom can still clear the frame edge and the overlays.
+          for (var shift = 0; shift <= 2 * rows.length; shift++) {
+            var k = shift % 2 ? -(shift + 1) / 2 : shift / 2;
+            var y0 = cy - (rows.length - 1) * step / 2 + k * step, ok = true, out = [];
             for (var r = 0; r < rows.length && ok; r++) {
               var R = rows[r], x = sides[si] > 0 ? maxx + off : minx - off - R.w, y = y0 + r * step;
               var bx = [x - 4, y - R.h, x + R.w + 4, y + R.h];
