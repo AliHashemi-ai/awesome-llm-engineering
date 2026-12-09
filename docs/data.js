@@ -21,7 +21,7 @@ window.READING_LIST = {
     {
      "name": "LLM foundations",
      "slug": "llm-foundations",
-     "count": 9
+     "count": 18
     },
     {
      "name": "Post-training and RL",
@@ -31,7 +31,7 @@ window.READING_LIST = {
     {
      "name": "Efficiency, inference and systems",
      "slug": "efficiency-inference-and-systems",
-     "count": 8
+     "count": 10
     },
     {
      "name": "Agent courses",
@@ -39,7 +39,7 @@ window.READING_LIST = {
      "count": 6
     }
    ],
-   "count": 33
+   "count": 44
   },
   {
    "name": "Foundations and Architecture",
@@ -48,10 +48,10 @@ window.READING_LIST = {
     {
      "name": "Architecture and scaling laws",
      "slug": "architecture-and-scaling-laws",
-     "count": 9
+     "count": 23
     }
    ],
-   "count": 9
+   "count": 23
   },
   {
    "name": "Data and Synthetic Data",
@@ -65,7 +65,7 @@ window.READING_LIST = {
     {
      "name": "Curation, filtering and dedup",
      "slug": "curation-filtering-and-dedup",
-     "count": 13
+     "count": 14
     },
     {
      "name": "Data mixtures",
@@ -75,7 +75,7 @@ window.READING_LIST = {
     {
      "name": "Synthetic data",
      "slug": "synthetic-data",
-     "count": 12
+     "count": 14
     },
     {
      "name": "Post-training data",
@@ -83,7 +83,7 @@ window.READING_LIST = {
      "count": 6
     }
    ],
-   "count": 57
+   "count": 60
   },
   {
    "name": "Evaluation and Benchmarking",
@@ -102,7 +102,7 @@ window.READING_LIST = {
     {
      "name": "Eval frameworks",
      "slug": "eval-frameworks",
-     "count": 9
+     "count": 10
     },
     {
      "name": "Guides and courses",
@@ -120,7 +120,7 @@ window.READING_LIST = {
      "count": 13
     }
    ],
-   "count": 88
+   "count": 89
   },
   {
    "name": "Training and Distributed Systems",
@@ -129,7 +129,7 @@ window.READING_LIST = {
     {
      "name": "Training recipes and distributed training",
      "slug": "training-recipes-and-distributed-training",
-     "count": 19
+     "count": 20
     },
     {
      "name": "Parallelism and frameworks",
@@ -149,7 +149,7 @@ window.READING_LIST = {
     {
      "name": "Courses and explainers",
      "slug": "courses-and-explainers",
-     "count": 7
+     "count": 9
     },
     {
      "name": "Mixture of Experts",
@@ -162,7 +162,7 @@ window.READING_LIST = {
      "count": 3
     }
    ],
-   "count": 67
+   "count": 70
   },
   {
    "name": "Post-training (SFT, RLHF, RL)",
@@ -171,27 +171,27 @@ window.READING_LIST = {
     {
      "name": "Overviews and talks",
      "slug": "overviews-and-talks",
-     "count": 12
+     "count": 13
     },
     {
      "name": "Courses and tutorials",
      "slug": "courses-and-tutorials",
-     "count": 8
+     "count": 9
     },
     {
      "name": "RLHF and preference learning",
      "slug": "rlhf-and-preference-learning",
-     "count": 9
+     "count": 10
     },
     {
      "name": "Reasoning, RL and fine-tuning",
      "slug": "reasoning-rl-and-fine-tuning",
-     "count": 9
+     "count": 12
     },
     {
      "name": "RL environments",
      "slug": "rl-environments",
-     "count": 5
+     "count": 8
     },
     {
      "name": "Post-training frameworks",
@@ -199,7 +199,7 @@ window.READING_LIST = {
      "count": 15
     }
    ],
-   "count": 58
+   "count": 67
   },
   {
    "name": "Inference and Serving",
@@ -208,15 +208,15 @@ window.READING_LIST = {
     {
      "name": "Fundamentals",
      "slug": "fundamentals",
-     "count": 13
+     "count": 16
     },
     {
      "name": "vLLM and serving systems",
      "slug": "vllm-and-serving-systems",
-     "count": 13
+     "count": 15
     }
    ],
-   "count": 26
+   "count": 31
   },
   {
    "name": "Compression, Quantization and Distillation",
@@ -247,17 +247,17 @@ window.READING_LIST = {
     {
      "name": "Concepts and design",
      "slug": "concepts-and-design",
-     "count": 11
+     "count": 17
     },
     {
      "name": "Tool use and frameworks",
      "slug": "tool-use-and-frameworks",
-     "count": 1
+     "count": 2
     },
     {
      "name": "Harnesses",
      "slug": "harnesses",
-     "count": 7
+     "count": 8
     },
     {
      "name": "Training agents",
@@ -265,7 +265,7 @@ window.READING_LIST = {
      "count": 5
     }
    ],
-   "count": 24
+   "count": 32
   },
   {
    "name": "Books",
@@ -452,6 +452,57 @@ window.READING_LIST = {
   },
   {
    "id": 8,
+   "title": "Stanford CS224N: Natural Language Processing with Deep Learning (Winter 2026)",
+   "url": "https://web.stanford.edu/class/cs224n/",
+   "author": "",
+   "description": "Course site for the Winter 2026 offering: deep learning for NLP, from word vectors to LLMs.",
+   "also": [],
+   "paid": false,
+   "section": "courses-and-lectures",
+   "subsection": "llm-foundations",
+   "type": "course",
+   "label": "Course",
+   "youtubeId": null,
+   "host": "web.stanford.edu",
+   "logo": "assets/reading-list/logos/stanford.svg",
+   "source": "Stanford"
+  },
+  {
+   "id": 9,
+   "title": "Stanford CS224N: Natural Language Processing with Deep Learning (Spring 2024 lecture playlist)",
+   "url": "https://www.youtube.com/playlist?list=PLoROMvodv4rOaMFbaqxPDoLWjDaRAdP9D",
+   "author": "",
+   "description": "Full Spring 2024 lecture series, from word vectors to Transformers and LLMs.",
+   "also": [],
+   "paid": false,
+   "section": "courses-and-lectures",
+   "subsection": "llm-foundations",
+   "type": "playlist",
+   "label": "Playlist",
+   "youtubeId": null,
+   "host": "youtube.com",
+   "logo": "assets/reading-list/logos/youtube.svg",
+   "source": "YouTube"
+  },
+  {
+   "id": 10,
+   "title": "CME 295: Transformers & Large Language Models (course site)",
+   "url": "https://cme295.stanford.edu/",
+   "author": "",
+   "description": "Course site with syllabus and slides: Transformers, LLM training and applications.",
+   "also": [],
+   "paid": false,
+   "section": "courses-and-lectures",
+   "subsection": "llm-foundations",
+   "type": "course",
+   "label": "Course",
+   "youtubeId": null,
+   "host": "cme295.stanford.edu",
+   "logo": "assets/reading-list/logos/stanford.svg",
+   "source": "Stanford"
+  },
+  {
+   "id": 11,
    "title": "Stanford CS229: Building Large Language Models",
    "url": "https://www.youtube.com/watch?v=9vM4p9NN0Ts",
    "author": "",
@@ -468,7 +519,92 @@ window.READING_LIST = {
    "source": "YouTube"
   },
   {
-   "id": 9,
+   "id": 12,
+   "title": "Stanford CS25 V6: Overview of Transformers",
+   "url": "https://www.youtube.com/watch?v=bHSDPgZYie0",
+   "author": "",
+   "description": "Opening lecture of CS25 V6: how Transformers work and where the field is heading.",
+   "also": [],
+   "paid": false,
+   "section": "courses-and-lectures",
+   "subsection": "llm-foundations",
+   "type": "video",
+   "label": "Video",
+   "youtubeId": "bHSDPgZYie0",
+   "host": "youtube.com",
+   "logo": "assets/reading-list/logos/youtube.svg",
+   "source": "YouTube"
+  },
+  {
+   "id": 13,
+   "title": "Deep Dive into LLMs like ChatGPT",
+   "url": "https://www.youtube.com/watch?v=7xTGNNLPyMI",
+   "author": "",
+   "description": "How LLMs are built end to end: pretraining data, tokenization, post-training and RL.",
+   "also": [],
+   "paid": false,
+   "section": "courses-and-lectures",
+   "subsection": "llm-foundations",
+   "type": "video",
+   "label": "Video",
+   "youtubeId": "7xTGNNLPyMI",
+   "host": "youtube.com",
+   "logo": "assets/reading-list/logos/youtube.svg",
+   "source": "YouTube"
+  },
+  {
+   "id": 14,
+   "title": "Intro to Large Language Models",
+   "url": "https://www.youtube.com/watch?v=zjkBMFhNj_g",
+   "author": "",
+   "description": "One-hour general introduction to LLMs: what they are, how they are trained and where they are going.",
+   "also": [],
+   "paid": false,
+   "section": "courses-and-lectures",
+   "subsection": "llm-foundations",
+   "type": "video",
+   "label": "Video",
+   "youtubeId": "zjkBMFhNj_g",
+   "host": "youtube.com",
+   "logo": "assets/reading-list/logos/youtube.svg",
+   "source": "YouTube"
+  },
+  {
+   "id": 15,
+   "title": "How I use LLMs",
+   "url": "https://www.youtube.com/watch?v=EWvNQjAaOHw",
+   "author": "",
+   "description": "A practical tour of using LLM apps day to day: chat, search, tools and file uploads.",
+   "also": [],
+   "paid": false,
+   "section": "courses-and-lectures",
+   "subsection": "llm-foundations",
+   "type": "video",
+   "label": "Video",
+   "youtubeId": "EWvNQjAaOHw",
+   "host": "youtube.com",
+   "logo": "assets/reading-list/logos/youtube.svg",
+   "source": "YouTube"
+  },
+  {
+   "id": 16,
+   "title": "microgpt",
+   "url": "https://karpathy.github.io/2026/02/12/microgpt/",
+   "author": "",
+   "description": "A GPT in 200 lines of dependency-free Python: tokenizer, autograd, model, Adam, training and inference.",
+   "also": [],
+   "paid": false,
+   "section": "courses-and-lectures",
+   "subsection": "llm-foundations",
+   "type": "other",
+   "label": "Blog",
+   "youtubeId": null,
+   "host": "karpathy.github.io",
+   "logo": "assets/reading-list/icons/article.svg",
+   "source": null
+  },
+  {
+   "id": 17,
    "title": "LLM Course",
    "url": "https://github.com/mlabonne/llm-course",
    "author": "",
@@ -485,7 +621,24 @@ window.READING_LIST = {
    "source": "GitHub"
   },
   {
-   "id": 10,
+   "id": 18,
+   "title": "LLM101n: Let's build a Storyteller",
+   "url": "https://github.com/karpathy/LLM101n",
+   "author": "",
+   "description": "Outline of a planned course on building a storyteller LLM; the repository is archived.",
+   "also": [],
+   "paid": false,
+   "section": "courses-and-lectures",
+   "subsection": "llm-foundations",
+   "type": "repository",
+   "label": "Repo",
+   "youtubeId": null,
+   "host": "github.com",
+   "logo": "assets/reading-list/logos/github.svg",
+   "source": "GitHub"
+  },
+  {
+   "id": 19,
    "title": "The Post-Training Course (with Nathan Lambert's RLHF Book)",
    "url": "https://www.youtube.com/playlist?list=PLL1tdVxB1CpVpEtMHxwuR4uI4Lxjw00_y",
    "author": "",
@@ -508,7 +661,7 @@ window.READING_LIST = {
    "source": "YouTube"
   },
   {
-   "id": 11,
+   "id": 20,
    "title": "Reinforcement Learning From Human Feedback",
    "url": "https://www.deeplearning.ai/courses/reinforcement-learning-from-human-feedback",
    "author": "",
@@ -525,7 +678,7 @@ window.READING_LIST = {
    "source": "DeepLearning.AI"
   },
   {
-   "id": 12,
+   "id": 21,
    "title": "Post-training of LLMs",
    "url": "https://www.deeplearning.ai/courses/post-training-of-llms",
    "author": "",
@@ -542,7 +695,7 @@ window.READING_LIST = {
    "source": "DeepLearning.AI"
   },
   {
-   "id": 13,
+   "id": 22,
    "title": "Fine-tuning & RL for LLMs: Intro to Post-training",
    "url": "https://www.deeplearning.ai/courses/fine-tuning-and-reinforcement-learning-for-llms-intro-to-post-training",
    "author": "",
@@ -559,7 +712,7 @@ window.READING_LIST = {
    "source": "DeepLearning.AI"
   },
   {
-   "id": 14,
+   "id": 23,
    "title": "Reinforcement Fine-Tuning LLMs With GRPO",
    "url": "https://www.deeplearning.ai/courses/reinforcement-fine-tuning-llms-grpo",
    "author": "",
@@ -576,7 +729,7 @@ window.READING_LIST = {
    "source": "DeepLearning.AI"
   },
   {
-   "id": 15,
+   "id": 24,
    "title": "Stanford CS329H: Machine Learning from Human Preferences",
    "url": "https://web.stanford.edu/class/cs329h/",
    "author": "",
@@ -599,7 +752,7 @@ window.READING_LIST = {
    "source": "Stanford"
   },
   {
-   "id": 16,
+   "id": 25,
    "title": "Reinforcement Learning for LLMs",
    "url": "https://www.youtube.com/playlist?list=PLs8w1Cdi-zvbUan-KlgwKN2CycndyKXXS",
    "author": "",
@@ -616,7 +769,7 @@ window.READING_LIST = {
    "source": "YouTube"
   },
   {
-   "id": 17,
+   "id": 26,
    "title": "Build A Reasoning Model (From Scratch)",
    "url": "https://www.youtube.com/playlist?list=PLfrHAQCRxtUs",
    "author": "",
@@ -633,7 +786,7 @@ window.READING_LIST = {
    "source": "YouTube"
   },
   {
-   "id": 18,
+   "id": 27,
    "title": "LLMs from Scratch: Practical Engineering from Base Model to PPO RLHF",
    "url": "https://www.youtube.com/watch?v=p3sij8QzONQ",
    "author": "",
@@ -650,7 +803,7 @@ window.READING_LIST = {
    "source": "YouTube"
   },
   {
-   "id": 19,
+   "id": 28,
    "title": "Adding New Knowledge to LLMs (paid)",
    "url": "https://learn.nvidia.com/courses/course-detail?course_id=course-v1:DLI+C-FX-26+V1",
    "author": "",
@@ -667,7 +820,7 @@ window.READING_LIST = {
    "source": "NVIDIA"
   },
   {
-   "id": 20,
+   "id": 29,
    "title": "EfficientML.ai Course (MIT 6.5940, Fall 2026 lecture playlist)",
    "url": "https://www.youtube.com/playlist?list=PLH7PIPKvCm38",
    "author": "",
@@ -684,7 +837,7 @@ window.READING_LIST = {
    "source": "YouTube"
   },
   {
-   "id": 21,
+   "id": 30,
    "title": "MS&E 319: Efficient Generative Language Models",
    "url": "https://web.stanford.edu/class/msande319/",
    "author": "",
@@ -701,7 +854,7 @@ window.READING_LIST = {
    "source": "Stanford"
   },
   {
-   "id": 22,
+   "id": 31,
    "title": "AI Training and Inference",
    "url": "https://www.youtube.com/playlist?list=PLXrQ2OzD3YKA",
    "author": "",
@@ -718,7 +871,7 @@ window.READING_LIST = {
    "source": "YouTube"
   },
   {
-   "id": 23,
+   "id": 32,
    "title": "Fast & Efficient LLM Inference with vLLM",
    "url": "https://www.deeplearning.ai/courses/fast-and-efficient-llm-inference-with-vllm",
    "author": "",
@@ -735,7 +888,7 @@ window.READING_LIST = {
    "source": "DeepLearning.AI"
   },
   {
-   "id": 24,
+   "id": 33,
    "title": "CS2680 Modern AI Systems: Agents and System Optimizations",
    "url": "https://cs2680.seas.harvard.edu",
    "author": "",
@@ -752,7 +905,7 @@ window.READING_LIST = {
    "source": "Harvard"
   },
   {
-   "id": 25,
+   "id": 34,
    "title": "Scalable AI (UC Berkeley, Fall 2026)",
    "url": "https://scalable-ai.eecs.berkeley.edu/F2026/",
    "author": "",
@@ -769,7 +922,41 @@ window.READING_LIST = {
    "source": null
   },
   {
-   "id": 26,
+   "id": 35,
+   "title": "Stanford CS349D: AI Inference Infrastructure (Spring 2026)",
+   "url": "https://web.stanford.edu/class/cs349d/",
+   "author": "",
+   "description": "Research seminar on the infrastructure behind efficient LLM inference and serving.",
+   "also": [],
+   "paid": false,
+   "section": "courses-and-lectures",
+   "subsection": "efficiency-inference-and-systems",
+   "type": "course",
+   "label": "Course",
+   "youtubeId": null,
+   "host": "web.stanford.edu",
+   "logo": "assets/reading-list/logos/stanford.svg",
+   "source": "Stanford"
+  },
+  {
+   "id": 36,
+   "title": "Stanford CS149: Parallel Computing (2023 lecture playlist)",
+   "url": "https://www.youtube.com/playlist?list=PLoROMvodv4rMp7MTFr4hQsDEcX7Bx6Odp",
+   "author": "",
+   "description": "Full lecture series on parallel hardware and programming: multicore, GPUs and accelerators.",
+   "also": [],
+   "paid": false,
+   "section": "courses-and-lectures",
+   "subsection": "efficiency-inference-and-systems",
+   "type": "playlist",
+   "label": "Playlist",
+   "youtubeId": null,
+   "host": "youtube.com",
+   "logo": "assets/reading-list/logos/youtube.svg",
+   "source": "YouTube"
+  },
+  {
+   "id": 37,
    "title": "GPU MODE lectures",
    "url": "https://github.com/gpu-mode/lectures",
    "author": "",
@@ -786,7 +973,7 @@ window.READING_LIST = {
    "source": "GitHub"
   },
   {
-   "id": 27,
+   "id": 38,
    "title": "Model Parallelism: Building and Deploying Large Neural Networks (paid)",
    "url": "https://learn.nvidia.com/courses/course-detail?course_id=course-v1:DLI+C-FX-07+V1",
    "author": "",
@@ -803,7 +990,7 @@ window.READING_LIST = {
    "source": "NVIDIA"
   },
   {
-   "id": 28,
+   "id": 39,
    "title": "Stanford CS329A: Self-Improving AI Agents",
    "url": "https://cs329a.stanford.edu/",
    "author": "",
@@ -820,7 +1007,7 @@ window.READING_LIST = {
    "source": "Stanford"
   },
   {
-   "id": 29,
+   "id": 40,
    "title": "Stanford CS329A: Self-Improving AI Agents (lecture playlist)",
    "url": "https://www.youtube.com/playlist?list=PLangBM27OtEA",
    "author": "",
@@ -837,7 +1024,7 @@ window.READING_LIST = {
    "source": "YouTube"
   },
   {
-   "id": 30,
+   "id": 41,
    "title": "Stanford CS329Z: Engineering AI Agents",
    "url": "https://cs329z.stanford.edu/",
    "author": "",
@@ -854,7 +1041,7 @@ window.READING_LIST = {
    "source": "Stanford"
   },
   {
-   "id": 31,
+   "id": 42,
    "title": "Stanford CS329Z: Engineering AI Agents (lecture playlist)",
    "url": "https://www.youtube.com/playlist?list=PLPRcF5HR02_U",
    "author": "",
@@ -871,7 +1058,7 @@ window.READING_LIST = {
    "source": "YouTube"
   },
   {
-   "id": 32,
+   "id": 43,
    "title": "Hugging Face AI Agents Course",
    "url": "https://huggingface.co/learn/agents-course/en/unit0/introduction",
    "author": "",
@@ -888,7 +1075,7 @@ window.READING_LIST = {
    "source": "Hugging Face"
   },
   {
-   "id": 33,
+   "id": 44,
    "title": "AI Agents for Beginners",
    "url": "https://github.com/microsoft/ai-agents-for-beginners",
    "author": "",
@@ -905,7 +1092,7 @@ window.READING_LIST = {
    "source": "GitHub"
   },
   {
-   "id": 34,
+   "id": 45,
    "title": "Give Me 2 Hours, I'll Make LLM Architectures Click Forever",
    "url": "https://www.youtube.com/watch?v=CRHeytFA65g",
    "author": "",
@@ -922,7 +1109,7 @@ window.READING_LIST = {
    "source": "YouTube"
   },
   {
-   "id": 35,
+   "id": 46,
    "title": "Training Compute-Optimal Large Language Models (Chinchilla)",
    "url": "https://arxiv.org/abs/2203.15556",
    "author": "",
@@ -939,7 +1126,7 @@ window.READING_LIST = {
    "source": "arXiv"
   },
   {
-   "id": 36,
+   "id": 47,
    "title": "How to Loop Your Transformer: Loop Scaling, Specialization, and Parallel Inference",
    "url": "https://arxiv.org/abs/2610.40325",
    "author": "",
@@ -956,7 +1143,7 @@ window.READING_LIST = {
    "source": "arXiv"
   },
   {
-   "id": 37,
+   "id": 48,
    "title": "Not Every Token Deserves Softmax",
    "url": "https://arxiv.org/abs/2612.06276",
    "author": "",
@@ -979,7 +1166,24 @@ window.READING_LIST = {
    "source": "arXiv"
   },
   {
-   "id": 38,
+   "id": 49,
+   "title": "Beam Model Technical Report",
+   "url": "https://arxiv.org/abs/2611.26358",
+   "author": "",
+   "description": "Reflection AI's 501B sparse MoE model for coding, reasoning and agentic work.",
+   "also": [],
+   "paid": false,
+   "section": "foundations-and-architecture",
+   "subsection": "architecture-and-scaling-laws",
+   "type": "paper",
+   "label": "Paper",
+   "youtubeId": null,
+   "host": "arxiv.org",
+   "logo": "assets/reading-list/logos/arxiv.svg",
+   "source": "arXiv"
+  },
+  {
+   "id": 50,
    "title": "NVIDIA NeMo Accelerates LLM Innovation with Hybrid State Space Model Support",
    "url": "https://developer.nvidia.com/blog/nvidia-nemo-accelerates-llm-innovation-with-hybrid-state-space-model-support/",
    "author": "",
@@ -996,7 +1200,7 @@ window.READING_LIST = {
    "source": "NVIDIA"
   },
   {
-   "id": 39,
+   "id": 51,
    "title": "Scaling Laws, Carefully",
    "url": "https://lilianweng.github.io/posts/2026-06-24-scaling-laws/",
    "author": "",
@@ -1013,7 +1217,7 @@ window.READING_LIST = {
    "source": null
   },
   {
-   "id": 40,
+   "id": 52,
    "title": "The Transformer Family Version 2.0",
    "url": "https://lilianweng.github.io/posts/2023-01-27-the-transformer-family-v2/",
    "author": "",
@@ -1030,7 +1234,177 @@ window.READING_LIST = {
    "source": null
   },
   {
-   "id": 41,
+   "id": 53,
+   "title": "Attention? Attention!",
+   "url": "https://lilianweng.github.io/posts/2018-06-24-attention/",
+   "author": "",
+   "description": "The attention mechanism from seq2seq alignment to self-attention, multi-head attention and the Transformer.",
+   "also": [],
+   "paid": false,
+   "section": "foundations-and-architecture",
+   "subsection": "architecture-and-scaling-laws",
+   "type": "other",
+   "label": "Blog",
+   "youtubeId": null,
+   "host": "lilianweng.github.io",
+   "logo": "assets/reading-list/icons/article.svg",
+   "source": null
+  },
+  {
+   "id": 54,
+   "title": "Generalized Language Models",
+   "url": "https://lilianweng.github.io/posts/2019-01-31-lm/",
+   "author": "",
+   "description": "From word vectors to pretrained language models: ELMo, GPT, BERT and their successors.",
+   "also": [],
+   "paid": false,
+   "section": "foundations-and-architecture",
+   "subsection": "architecture-and-scaling-laws",
+   "type": "other",
+   "label": "Blog",
+   "youtubeId": null,
+   "host": "lilianweng.github.io",
+   "logo": "assets/reading-list/icons/article.svg",
+   "source": null
+  },
+  {
+   "id": 55,
+   "title": "The Transformer Family",
+   "url": "https://lilianweng.github.io/posts/2020-04-07-the-transformer-family/",
+   "author": "",
+   "description": "The 2020 survey of attention and Transformer variants, superseded by The Transformer Family Version 2.0 in this list.",
+   "also": [],
+   "paid": false,
+   "section": "foundations-and-architecture",
+   "subsection": "architecture-and-scaling-laws",
+   "type": "other",
+   "label": "Blog",
+   "youtubeId": null,
+   "host": "lilianweng.github.io",
+   "logo": "assets/reading-list/icons/article.svg",
+   "source": null
+  },
+  {
+   "id": 56,
+   "title": "What are Diffusion Models?",
+   "url": "https://lilianweng.github.io/posts/2021-07-11-diffusion-models/",
+   "author": "",
+   "description": "Diffusion models for image generation: forward noising, reverse denoising and score-based training.",
+   "also": [],
+   "paid": false,
+   "section": "foundations-and-architecture",
+   "subsection": "architecture-and-scaling-laws",
+   "type": "other",
+   "label": "Blog",
+   "youtubeId": null,
+   "host": "lilianweng.github.io",
+   "logo": "assets/reading-list/icons/article.svg",
+   "source": null
+  },
+  {
+   "id": 57,
+   "title": "Generalized Visual Language Models",
+   "url": "https://lilianweng.github.io/posts/2022-06-09-vlm/",
+   "author": "",
+   "description": "Ways to combine vision and language models: image encoders, fused layers and frozen language models.",
+   "also": [],
+   "paid": false,
+   "section": "foundations-and-architecture",
+   "subsection": "architecture-and-scaling-laws",
+   "type": "other",
+   "label": "Blog",
+   "youtubeId": null,
+   "host": "lilianweng.github.io",
+   "logo": "assets/reading-list/icons/article.svg",
+   "source": null
+  },
+  {
+   "id": 58,
+   "title": "Self-Supervised Representation Learning",
+   "url": "https://lilianweng.github.io/posts/2019-11-10-self-supervised/",
+   "author": "",
+   "description": "Pretext tasks for learning representations from unlabeled images, video and text.",
+   "also": [],
+   "paid": false,
+   "section": "foundations-and-architecture",
+   "subsection": "architecture-and-scaling-laws",
+   "type": "other",
+   "label": "Blog",
+   "youtubeId": null,
+   "host": "lilianweng.github.io",
+   "logo": "assets/reading-list/icons/article.svg",
+   "source": null
+  },
+  {
+   "id": 59,
+   "title": "Contrastive Representation Learning",
+   "url": "https://lilianweng.github.io/posts/2021-05-31-contrastive/",
+   "author": "",
+   "description": "Contrastive objectives for representation learning, from triplet loss to InfoNCE, SimCLR and CLIP.",
+   "also": [],
+   "paid": false,
+   "section": "foundations-and-architecture",
+   "subsection": "architecture-and-scaling-laws",
+   "type": "other",
+   "label": "Blog",
+   "youtubeId": null,
+   "host": "lilianweng.github.io",
+   "logo": "assets/reading-list/icons/article.svg",
+   "source": null
+  },
+  {
+   "id": 60,
+   "title": "Learning Word Embedding",
+   "url": "https://lilianweng.github.io/posts/2017-10-15-word-embedding/",
+   "author": "",
+   "description": "Learning word embeddings from text: word2vec skip-gram and CBOW, GloVe and negative sampling.",
+   "also": [],
+   "paid": false,
+   "section": "foundations-and-architecture",
+   "subsection": "architecture-and-scaling-laws",
+   "type": "other",
+   "label": "Blog",
+   "youtubeId": null,
+   "host": "lilianweng.github.io",
+   "logo": "assets/reading-list/icons/article.svg",
+   "source": null
+  },
+  {
+   "id": 61,
+   "title": "Introducing Beam: Reflection's 501B open-weight model",
+   "url": "https://reflection.ai/blog/introducing-beam",
+   "author": "",
+   "description": "Launch post for Reflection AI's open-weight model built for coding and agentic tasks.",
+   "also": [],
+   "paid": false,
+   "section": "foundations-and-architecture",
+   "subsection": "architecture-and-scaling-laws",
+   "type": "other",
+   "label": "Blog",
+   "youtubeId": null,
+   "host": "reflection.ai",
+   "logo": "assets/reading-list/icons/article.svg",
+   "source": null
+  },
+  {
+   "id": 62,
+   "title": "Welcome Beam: a 501B open model you can own, customize, and scale",
+   "url": "https://huggingface.co/blog/reflection-beam",
+   "author": "",
+   "description": "Hugging Face launch post for Reflection AI's open MoE model.",
+   "also": [],
+   "paid": false,
+   "section": "foundations-and-architecture",
+   "subsection": "architecture-and-scaling-laws",
+   "type": "other",
+   "label": "Blog",
+   "youtubeId": null,
+   "host": "huggingface.co",
+   "logo": "assets/reading-list/logos/huggingface.svg",
+   "source": "Hugging Face"
+  },
+  {
+   "id": 63,
    "title": "Qwen4-35B-A3B",
    "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
    "author": "",
@@ -1047,7 +1421,7 @@ window.READING_LIST = {
    "source": "Hugging Face"
   },
   {
-   "id": 42,
+   "id": 64,
    "title": "Nemotron 4 340B",
    "url": "https://huggingface.co/collections/nvidia/nemotron-4-340b-666b7ebaf1b3867caf2f1911",
    "author": "",
@@ -1064,7 +1438,58 @@ window.READING_LIST = {
    "source": "Hugging Face"
   },
   {
-   "id": 43,
+   "id": 65,
+   "title": "Beam Model Card",
+   "url": "https://reflection.ai/beam-model-card",
+   "author": "",
+   "description": "Model card: architecture, benchmarks, data and safety for a 501B MoE model.",
+   "also": [],
+   "paid": false,
+   "section": "foundations-and-architecture",
+   "subsection": "architecture-and-scaling-laws",
+   "type": "other",
+   "label": "Model",
+   "youtubeId": null,
+   "host": "reflection.ai",
+   "logo": "assets/reading-list/icons/article.svg",
+   "source": null
+  },
+  {
+   "id": 66,
+   "title": "Beam 1.0",
+   "url": "https://huggingface.co/collections/reflection/beam-10",
+   "author": "",
+   "description": "Open weights of Reflection AI's model for coding, reasoning and agentic tasks.",
+   "also": [],
+   "paid": false,
+   "section": "foundations-and-architecture",
+   "subsection": "architecture-and-scaling-laws",
+   "type": "other",
+   "label": "Model",
+   "youtubeId": null,
+   "host": "huggingface.co",
+   "logo": "assets/reading-list/logos/huggingface.svg",
+   "source": "Hugging Face"
+  },
+  {
+   "id": 67,
+   "title": "minbpe",
+   "url": "https://github.com/karpathy/minbpe",
+   "author": "",
+   "description": "Minimal, clean code for the Byte Pair Encoding algorithm used in LLM tokenization.",
+   "also": [],
+   "paid": false,
+   "section": "foundations-and-architecture",
+   "subsection": "architecture-and-scaling-laws",
+   "type": "repository",
+   "label": "Repo",
+   "youtubeId": null,
+   "host": "github.com",
+   "logo": "assets/reading-list/logos/github.svg",
+   "source": "GitHub"
+  },
+  {
+   "id": 68,
    "title": "How to Create an LLM Dataset: FineWeb Overview",
    "url": "https://www.youtube.com/watch?v=vB9pHTZKoGQ",
    "author": "",
@@ -1081,7 +1506,7 @@ window.READING_LIST = {
    "source": "YouTube"
   },
   {
-   "id": 44,
+   "id": 69,
    "title": "DataComp-LM: In Search of the Next Generation of Language Model Training Sets (talk)",
    "url": "https://www.youtube.com/watch?v=IsNqSmTPiWQ",
    "author": "",
@@ -1098,7 +1523,7 @@ window.READING_LIST = {
    "source": "YouTube"
   },
   {
-   "id": 45,
+   "id": 70,
    "title": "DataComp-LM: In search of the next generation of training sets for language models",
    "url": "https://arxiv.org/abs/2406.11794",
    "author": "",
@@ -1115,7 +1540,7 @@ window.READING_LIST = {
    "source": "arXiv"
   },
   {
-   "id": 46,
+   "id": 71,
    "title": "The Pile: An 800GB Dataset of Diverse Text for Language Modeling",
    "url": "https://arxiv.org/abs/2101.00027",
    "author": "",
@@ -1132,7 +1557,7 @@ window.READING_LIST = {
    "source": "arXiv"
   },
   {
-   "id": 47,
+   "id": 72,
    "title": "Dolma: an Open Corpus of Three Trillion Tokens for Language Model Pretraining Research",
    "url": "https://arxiv.org/abs/2402.00159",
    "author": "",
@@ -1149,7 +1574,7 @@ window.READING_LIST = {
    "source": "arXiv"
   },
   {
-   "id": 48,
+   "id": 73,
    "title": "Scaling Language Models: Methods, Analysis & Insights from Training Gopher",
    "url": "https://arxiv.org/abs/2112.11446",
    "author": "",
@@ -1166,7 +1591,7 @@ window.READING_LIST = {
    "source": "arXiv"
   },
   {
-   "id": 49,
+   "id": 74,
    "title": "FineWeb: decanting the web for the finest text data at scale",
    "url": "https://huggingface.co/spaces/HuggingFaceFW/blogpost-fineweb-v1",
    "author": "",
@@ -1183,7 +1608,7 @@ window.READING_LIST = {
    "source": "Hugging Face"
   },
   {
-   "id": 50,
+   "id": 75,
    "title": "SmolLM3: smol, multilingual, long-context reasoner",
    "url": "https://huggingface.co/blog/smollm3",
    "author": "",
@@ -1200,7 +1625,7 @@ window.READING_LIST = {
    "source": "Hugging Face"
   },
   {
-   "id": 51,
+   "id": 76,
    "title": "Announcing Nemotron-CC: A Trillion-Token English Language Dataset",
    "url": "https://developer.nvidia.com/blog/announcing-nemotron-cc-a-trillion-token-english-language-dataset-for-llm-pretraining/",
    "author": "",
@@ -1217,7 +1642,7 @@ window.READING_LIST = {
    "source": "NVIDIA"
   },
   {
-   "id": 52,
+   "id": 77,
    "title": "Building Nemotron-CC, A High-Quality Trillion Token Dataset for LLM Pretraining",
    "url": "https://developer.nvidia.com/blog/building-nemotron-cc-a-high-quality-trillion-token-dataset-for-llm-pretraining-from-common-crawl-using-nvidia-nemo-curator/",
    "author": "",
@@ -1234,7 +1659,7 @@ window.READING_LIST = {
    "source": "NVIDIA"
   },
   {
-   "id": 53,
+   "id": 78,
    "title": "RedPajama-Data-v2: An open dataset with 30 trillion tokens for training large language models",
    "url": "https://www.together.ai/blog/redpajama-data-v2",
    "author": "",
@@ -1251,7 +1676,7 @@ window.READING_LIST = {
    "source": null
   },
   {
-   "id": 54,
+   "id": 79,
    "title": "FinePDFs: Liberating 3T of the finest tokens from PDFs",
    "url": "https://huggingface.co/spaces/HuggingFaceFW/FinePDFsBlog",
    "author": "",
@@ -1268,7 +1693,7 @@ window.READING_LIST = {
    "source": "Hugging Face"
   },
   {
-   "id": 55,
+   "id": 80,
    "title": "OLMo 2: The best fully open language model to date",
    "url": "https://allenai.org/blog/olmo2",
    "author": "",
@@ -1285,7 +1710,7 @@ window.READING_LIST = {
    "source": null
   },
   {
-   "id": 56,
+   "id": 81,
    "title": "SmolLM: blazingly fast and remarkably powerful",
    "url": "https://huggingface.co/blog/smollm",
    "author": "",
@@ -1302,7 +1727,7 @@ window.READING_LIST = {
    "source": "Hugging Face"
   },
   {
-   "id": 57,
+   "id": 82,
    "title": "The Common Pile v0.1",
    "url": "https://blog.eleuther.ai/common-pile/",
    "author": "",
@@ -1319,7 +1744,7 @@ window.READING_LIST = {
    "source": null
   },
   {
-   "id": 58,
+   "id": 83,
    "title": "FineWeb-Edu",
    "url": "https://huggingface.co/datasets/HuggingFaceFW/fineweb-edu",
    "author": "",
@@ -1336,7 +1761,7 @@ window.READING_LIST = {
    "source": "Hugging Face"
   },
   {
-   "id": 59,
+   "id": 84,
    "title": "FineMath",
    "url": "https://huggingface.co/datasets/HuggingFaceTB/finemath",
    "author": "",
@@ -1353,7 +1778,7 @@ window.READING_LIST = {
    "source": "Hugging Face"
   },
   {
-   "id": 60,
+   "id": 85,
    "title": "FineWeb2",
    "url": "https://huggingface.co/datasets/HuggingFaceFW/fineweb-2",
    "author": "",
@@ -1370,7 +1795,7 @@ window.READING_LIST = {
    "source": "Hugging Face"
   },
   {
-   "id": 61,
+   "id": 86,
    "title": "Stack-Edu",
    "url": "https://huggingface.co/datasets/HuggingFaceTB/stack-edu",
    "author": "",
@@ -1387,7 +1812,7 @@ window.READING_LIST = {
    "source": "Hugging Face"
   },
   {
-   "id": 62,
+   "id": 87,
    "title": "FinePDFs",
    "url": "https://huggingface.co/datasets/HuggingFaceFW/finepdfs",
    "author": "",
@@ -1404,7 +1829,7 @@ window.READING_LIST = {
    "source": "Hugging Face"
   },
   {
-   "id": 63,
+   "id": 88,
    "title": "DCLM: DataComp for Language Models",
    "url": "https://github.com/mlfoundations/dclm",
    "author": "",
@@ -1421,7 +1846,7 @@ window.READING_LIST = {
    "source": "GitHub"
   },
   {
-   "id": 64,
+   "id": 89,
    "title": "Dolma 3",
    "url": "https://github.com/allenai/dolma3",
    "author": "",
@@ -1438,7 +1863,7 @@ window.READING_LIST = {
    "source": "GitHub"
   },
   {
-   "id": 65,
+   "id": 90,
    "title": "How to Curate Text Data for LLM Pretraining with NVIDIA NeMo Curator",
    "url": "https://www.youtube.com/watch?v=3N-z1FgWbxw",
    "author": "",
@@ -1455,7 +1880,7 @@ window.READING_LIST = {
    "source": "YouTube"
   },
   {
-   "id": 66,
+   "id": 91,
    "title": "Large-scale Near-deduplication Behind BigCode",
    "url": "https://huggingface.co/blog/dedup",
    "author": "",
@@ -1472,7 +1897,24 @@ window.READING_LIST = {
    "source": "Hugging Face"
   },
   {
-   "id": 67,
+   "id": 92,
+   "title": "Learning with not Enough Data Part 2: Active Learning",
+   "url": "https://lilianweng.github.io/posts/2022-02-20-active-learning/",
+   "author": "",
+   "description": "Choosing which unlabeled samples to label next, by uncertainty, diversity or expected model change.",
+   "also": [],
+   "paid": false,
+   "section": "data-and-synthetic-data",
+   "subsection": "curation-filtering-and-dedup",
+   "type": "other",
+   "label": "Blog",
+   "youtubeId": null,
+   "host": "lilianweng.github.io",
+   "logo": "assets/reading-list/icons/article.svg",
+   "source": null
+  },
+  {
+   "id": 93,
    "title": "fastText language identification",
    "url": "https://fasttext.cc/docs/en/language-identification.html",
    "author": "",
@@ -1489,7 +1931,7 @@ window.READING_LIST = {
    "source": null
   },
   {
-   "id": 68,
+   "id": 94,
    "title": "NVIDIA NeMo Curator",
    "url": "https://github.com/NVIDIA-NeMo/Curator",
    "author": "",
@@ -1506,7 +1948,7 @@ window.READING_LIST = {
    "source": "GitHub"
   },
   {
-   "id": 69,
+   "id": 95,
    "title": "Data-Juicer",
    "url": "https://github.com/datajuicer/data-juicer",
    "author": "",
@@ -1523,7 +1965,7 @@ window.READING_LIST = {
    "source": "GitHub"
   },
   {
-   "id": 70,
+   "id": 96,
    "title": "datatrove",
    "url": "https://github.com/huggingface/datatrove",
    "author": "",
@@ -1540,7 +1982,7 @@ window.READING_LIST = {
    "source": "GitHub"
   },
   {
-   "id": 71,
+   "id": 97,
    "title": "Dolma toolkit",
    "url": "https://github.com/allenai/dolma",
    "author": "",
@@ -1557,7 +1999,7 @@ window.READING_LIST = {
    "source": "GitHub"
   },
   {
-   "id": 72,
+   "id": 98,
    "title": "SemHash",
    "url": "https://github.com/MinishLab/semhash",
    "author": "",
@@ -1574,7 +2016,7 @@ window.READING_LIST = {
    "source": "GitHub"
   },
   {
-   "id": 73,
+   "id": 99,
    "title": "text-dedup",
    "url": "https://github.com/ChenghaoMou/text-dedup",
    "author": "",
@@ -1591,7 +2033,7 @@ window.READING_LIST = {
    "source": "GitHub"
   },
   {
-   "id": 74,
+   "id": 100,
    "title": "Presidio: Data Protection and De-identification SDK",
    "url": "https://github.com/data-privacy-stack/presidio",
    "author": "",
@@ -1608,7 +2050,7 @@ window.READING_LIST = {
    "source": "GitHub"
   },
   {
-   "id": 75,
+   "id": 101,
    "title": "FineWeb2 pipeline",
    "url": "https://github.com/huggingface/fineweb-2",
    "author": "",
@@ -1625,7 +2067,7 @@ window.READING_LIST = {
    "source": "GitHub"
   },
   {
-   "id": 76,
+   "id": 102,
    "title": "CCNet: Common Crawl extraction and cleaning tools",
    "url": "https://github.com/facebookresearch/cc_net",
    "author": "",
@@ -1642,7 +2084,7 @@ window.READING_LIST = {
    "source": "GitHub"
   },
   {
-   "id": 77,
+   "id": 103,
    "title": "GlotLID",
    "url": "https://github.com/cisnlp/GlotLID",
    "author": "",
@@ -1659,7 +2101,7 @@ window.READING_LIST = {
    "source": "GitHub"
   },
   {
-   "id": 78,
+   "id": 104,
    "title": "Data Mixing for Large Language Models Pretraining: A Survey and Outlook",
    "url": "https://arxiv.org/abs/2604.16380",
    "author": "",
@@ -1676,7 +2118,7 @@ window.READING_LIST = {
    "source": "arXiv"
   },
   {
-   "id": 79,
+   "id": 105,
    "title": "Optimizing Pretraining Data Mixes with LLM-Estimated Utility",
    "url": "https://huggingface.co/blog/WillHeld/utilimax-and-medu",
    "author": "",
@@ -1693,7 +2135,7 @@ window.READING_LIST = {
    "source": "Hugging Face"
   },
   {
-   "id": 80,
+   "id": 106,
    "title": "DOLMino mix (OLMo 2 annealing)",
    "url": "https://huggingface.co/datasets/allenai/dolmino-mix-1124",
    "author": "",
@@ -1710,7 +2152,7 @@ window.READING_LIST = {
    "source": "Hugging Face"
   },
   {
-   "id": 81,
+   "id": 107,
    "title": "RegMix: Data Mixture as Regression for Language Model Pre-training",
    "url": "https://github.com/sail-sg/regmix",
    "author": "",
@@ -1727,7 +2169,7 @@ window.READING_LIST = {
    "source": "GitHub"
   },
   {
-   "id": 82,
+   "id": 108,
    "title": "What Makes Good Synthetic Pretraining Data",
    "url": "https://www.youtube.com/watch?v=Nk2HpRb1Vl4",
    "author": "",
@@ -1750,7 +2192,7 @@ window.READING_LIST = {
    "source": "YouTube"
   },
   {
-   "id": 83,
+   "id": 109,
    "title": "Building Synthetic Data Pipelines for Open Research and Scalable AI Development",
    "url": "https://www.youtube.com/watch?v=s_o0myJzh30",
    "author": "",
@@ -1767,7 +2209,7 @@ window.READING_LIST = {
    "source": "YouTube"
   },
   {
-   "id": 84,
+   "id": 110,
    "title": "The Synthetic Data Playbook: Generating Trillions of the Finest Tokens",
    "url": "https://huggingface.co/spaces/HuggingFaceFW/finephrase",
    "author": "",
@@ -1784,7 +2226,7 @@ window.READING_LIST = {
    "source": "Hugging Face"
   },
   {
-   "id": 85,
+   "id": 111,
    "title": "Cosmopedia: how to create large-scale synthetic data for pre-training",
    "url": "https://huggingface.co/blog/cosmopedia",
    "author": "",
@@ -1801,7 +2243,7 @@ window.READING_LIST = {
    "source": "Hugging Face"
   },
   {
-   "id": 86,
+   "id": 112,
    "title": "How to Generate and Use Synthetic Data for Finetuning",
    "url": "https://eugeneyan.com/writing/synthetic/",
    "author": "",
@@ -1818,7 +2260,7 @@ window.READING_LIST = {
    "source": null
   },
   {
-   "id": 87,
+   "id": 113,
    "title": "Open R1: Update #2",
    "url": "https://huggingface.co/blog/open-r1/update-2",
    "author": "",
@@ -1835,7 +2277,7 @@ window.READING_LIST = {
    "source": "Hugging Face"
   },
   {
-   "id": 88,
+   "id": 114,
    "title": "OpenThoughts3: A new SOTA Reasoning Data Recipe",
    "url": "https://www.open-thoughts.ai/blog/ot3",
    "author": "",
@@ -1852,7 +2294,7 @@ window.READING_LIST = {
    "source": null
   },
   {
-   "id": 89,
+   "id": 115,
    "title": "Synthetic data: save money, time and carbon with open source",
    "url": "https://huggingface.co/blog/synthetic-data-save-costs",
    "author": "",
@@ -1869,7 +2311,41 @@ window.READING_LIST = {
    "source": "Hugging Face"
   },
   {
-   "id": 90,
+   "id": 116,
+   "title": "Learning with not Enough Data Part 3: Data Generation",
+   "url": "https://lilianweng.github.io/posts/2022-04-15-data-gen/",
+   "author": "",
+   "description": "Data augmentation and synthetic data generation with language models when labeled data is scarce.",
+   "also": [],
+   "paid": false,
+   "section": "data-and-synthetic-data",
+   "subsection": "synthetic-data",
+   "type": "other",
+   "label": "Blog",
+   "youtubeId": null,
+   "host": "lilianweng.github.io",
+   "logo": "assets/reading-list/icons/article.svg",
+   "source": null
+  },
+  {
+   "id": 117,
+   "title": "Learning with not Enough Data Part 1: Semi-Supervised Learning",
+   "url": "https://lilianweng.github.io/posts/2021-12-05-semi-supervised/",
+   "author": "",
+   "description": "Training with few labels: consistency regularization, pseudo-labeling and label propagation.",
+   "also": [],
+   "paid": false,
+   "section": "data-and-synthetic-data",
+   "subsection": "synthetic-data",
+   "type": "other",
+   "label": "Blog",
+   "youtubeId": null,
+   "host": "lilianweng.github.io",
+   "logo": "assets/reading-list/icons/article.svg",
+   "source": null
+  },
+  {
+   "id": 118,
    "title": "OpenMathReasoning",
    "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning",
    "author": "",
@@ -1886,7 +2362,7 @@ window.READING_LIST = {
    "source": "Hugging Face"
   },
   {
-   "id": 91,
+   "id": 119,
    "title": "NeMo Data Designer",
    "url": "https://github.com/NVIDIA-NeMo/DataDesigner",
    "author": "",
@@ -1903,7 +2379,7 @@ window.READING_LIST = {
    "source": "GitHub"
   },
   {
-   "id": 92,
+   "id": 120,
    "title": "Magpie: Alignment Data Synthesis from Scratch",
    "url": "https://github.com/magpie-align/magpie",
    "author": "",
@@ -1920,7 +2396,7 @@ window.READING_LIST = {
    "source": "GitHub"
   },
   {
-   "id": 93,
+   "id": 121,
    "title": "Persona Hub",
    "url": "https://github.com/tencent-ailab/persona-hub",
    "author": "",
@@ -1937,7 +2413,7 @@ window.READING_LIST = {
    "source": "GitHub"
   },
   {
-   "id": 94,
+   "id": 122,
    "title": "Thinking about High-Quality Human Data",
    "url": "https://lilianweng.github.io/posts/2024-02-05-human-data-quality/",
    "author": "",
@@ -1954,7 +2430,7 @@ window.READING_LIST = {
    "source": null
   },
   {
-   "id": 95,
+   "id": 123,
    "title": "SmolTalk",
    "url": "https://huggingface.co/datasets/HuggingFaceTB/smoltalk",
    "author": "",
@@ -1971,7 +2447,7 @@ window.READING_LIST = {
    "source": "Hugging Face"
   },
   {
-   "id": 96,
+   "id": 124,
    "title": "Llama-Nemotron Post-Training Dataset",
    "url": "https://huggingface.co/datasets/nvidia/Llama-Nemotron-Post-Training-Dataset",
    "author": "",
@@ -1988,7 +2464,7 @@ window.READING_LIST = {
    "source": "Hugging Face"
   },
   {
-   "id": 97,
+   "id": 125,
    "title": "Tulu 3 SFT mixture",
    "url": "https://huggingface.co/datasets/allenai/tulu-3-sft-mixture",
    "author": "",
@@ -2005,7 +2481,7 @@ window.READING_LIST = {
    "source": "Hugging Face"
   },
   {
-   "id": 98,
+   "id": 126,
    "title": "LLM Datasets",
    "url": "https://github.com/mlabonne/llm-datasets",
    "author": "",
@@ -2022,7 +2498,7 @@ window.READING_LIST = {
    "source": "GitHub"
   },
   {
-   "id": 99,
+   "id": 127,
    "title": "UltraFeedback",
    "url": "https://github.com/OpenBMB/UltraFeedback",
    "author": "",
@@ -2039,7 +2515,7 @@ window.READING_LIST = {
    "source": "GitHub"
   },
   {
-   "id": 100,
+   "id": 128,
    "title": "Stanford CME295: Transformers and Large Language Models (Autumn 2025 lecture playlist)",
    "url": "https://www.youtube.com/playlist?list=PLoROMvodv4rOCXd21gf0CF4xr35yINeOy",
    "author": "",
@@ -2072,7 +2548,7 @@ window.READING_LIST = {
    "source": "YouTube"
   },
   {
-   "id": 101,
+   "id": 129,
    "title": "Build your own LLM Workshop (playlist)",
    "url": "https://www.youtube.com/playlist?list=PLweJS2YZCfkeXXdfCKGaxAhm2w8p0u1z6",
    "author": "",
@@ -2089,7 +2565,7 @@ window.READING_LIST = {
    "source": "YouTube"
   },
   {
-   "id": 102,
+   "id": 130,
    "title": "LLM Evaluation Needs a Real Science",
    "url": "https://www.youtube.com/watch?v=Fk7ro8YtUNA",
    "author": "",
@@ -2106,7 +2582,7 @@ window.READING_LIST = {
    "source": "YouTube"
   },
   {
-   "id": 103,
+   "id": 131,
    "title": "How to Benchmark Frontier LLM?",
    "url": "https://www.youtube.com/watch?v=CGjuKIppZSs",
    "author": "",
@@ -2123,7 +2599,7 @@ window.READING_LIST = {
    "source": "YouTube"
   },
   {
-   "id": 104,
+   "id": 132,
    "title": "Give Me 45 Minutes, I'll Make LLM Evaluation Click Forever",
    "url": "https://www.youtube.com/watch?v=5NCmJA8VoAE",
    "author": "",
@@ -2140,7 +2616,7 @@ window.READING_LIST = {
    "source": "YouTube"
   },
   {
-   "id": 105,
+   "id": 133,
    "title": "Building Closed-Loop Evals for a Multimodal Agent at Scale",
    "url": "https://www.youtube.com/watch?v=31GUkCBD-Uc",
    "author": "",
@@ -2157,7 +2633,7 @@ window.READING_LIST = {
    "source": "YouTube"
   },
   {
-   "id": 106,
+   "id": 134,
    "title": "Complete Beginner's Course on AI Evaluations in 50 Minutes",
    "url": "https://www.youtube.com/watch?v=TL527yTpxlk",
    "author": "",
@@ -2174,7 +2650,7 @@ window.READING_LIST = {
    "source": "YouTube"
   },
   {
-   "id": 107,
+   "id": 135,
    "title": "Evaluating LLM-based Applications",
    "url": "https://www.youtube.com/watch?v=2CIIQ5KZWUM",
    "author": "",
@@ -2191,7 +2667,7 @@ window.READING_LIST = {
    "source": "YouTube"
   },
   {
-   "id": 108,
+   "id": 136,
    "title": "The essentials of evaluating LLM systems",
    "url": "https://www.youtube.com/watch?v=pu4Yc1BQu6o",
    "author": "",
@@ -2208,7 +2684,7 @@ window.READING_LIST = {
    "source": "YouTube"
   },
   {
-   "id": 109,
+   "id": 137,
    "title": "Mitigating LLM Hallucinations with a Metrics-First Evaluation Framework",
    "url": "https://www.youtube.com/watch?v=u1pNrsR1txA",
    "author": "",
@@ -2225,7 +2701,7 @@ window.READING_LIST = {
    "source": "YouTube"
   },
   {
-   "id": 110,
+   "id": 138,
    "title": "LLM Evals: Common Mistakes",
    "url": "https://www.youtube.com/watch?v=GL0XhAj5LPE",
    "author": "",
@@ -2242,7 +2718,7 @@ window.READING_LIST = {
    "source": "YouTube"
   },
   {
-   "id": 111,
+   "id": 139,
    "title": "Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena",
    "url": "https://arxiv.org/abs/2306.05685",
    "author": "",
@@ -2259,7 +2735,7 @@ window.READING_LIST = {
    "source": "arXiv"
   },
   {
-   "id": 112,
+   "id": 140,
    "title": "Detecting Data Contamination in LLMs via In-Context Learning (CoDeC)",
    "url": "https://arxiv.org/abs/2510.27055",
    "author": "",
@@ -2276,7 +2752,7 @@ window.READING_LIST = {
    "source": "arXiv"
   },
   {
-   "id": 113,
+   "id": 141,
    "title": "Holistic Evaluation of Language Models (HELM)",
    "url": "https://arxiv.org/abs/2211.09110",
    "author": "",
@@ -2293,7 +2769,7 @@ window.READING_LIST = {
    "source": "arXiv"
   },
   {
-   "id": 114,
+   "id": 142,
    "title": "Lessons from the Trenches on Reproducible Evaluation of Language Models",
    "url": "https://arxiv.org/abs/2405.14782",
    "author": "",
@@ -2310,7 +2786,7 @@ window.READING_LIST = {
    "source": "arXiv"
   },
   {
-   "id": 115,
+   "id": 143,
    "title": "Why benchmarking is hard",
    "url": "https://epoch.ai/gradient-updates/why-benchmarking-is-hard",
    "author": "",
@@ -2327,7 +2803,7 @@ window.READING_LIST = {
    "source": null
   },
   {
-   "id": 116,
+   "id": 144,
    "title": "Building strong safety evaluations",
    "url": "https://www.anthropic.com/research/building-strong-safety-evaluations",
    "author": "",
@@ -2344,7 +2820,7 @@ window.READING_LIST = {
    "source": "Anthropic"
   },
   {
-   "id": 117,
+   "id": 145,
    "title": "Scaling FineWeb to 1000+ languages, Step 1: finding signal in 100s of evaluation tasks",
    "url": "https://huggingface.co/spaces/HuggingFaceFW/blogpost-fine-tasks",
    "author": "",
@@ -2361,7 +2837,7 @@ window.READING_LIST = {
    "source": "Hugging Face"
   },
   {
-   "id": 118,
+   "id": 146,
    "title": "A statistical approach to model evaluations",
    "url": "https://www.anthropic.com/research/statistical-approach-to-model-evals",
    "author": "",
@@ -2378,7 +2854,7 @@ window.READING_LIST = {
    "source": "Anthropic"
   },
   {
-   "id": 119,
+   "id": 147,
    "title": "Task-Specific LLM Evals that Do and Don't Work",
    "url": "https://eugeneyan.com/writing/evals/",
    "author": "",
@@ -2395,7 +2871,7 @@ window.READING_LIST = {
    "source": null
   },
   {
-   "id": 120,
+   "id": 148,
    "title": "Successful language model evals",
    "url": "https://www.jasonwei.net/blog/evals",
    "author": "",
@@ -2412,7 +2888,7 @@ window.READING_LIST = {
    "source": null
   },
   {
-   "id": 121,
+   "id": 149,
    "title": "Challenges in evaluating AI systems",
    "url": "https://www.anthropic.com/research/evaluating-ai-systems",
    "author": "",
@@ -2429,7 +2905,7 @@ window.READING_LIST = {
    "source": "Anthropic"
   },
   {
-   "id": 122,
+   "id": 150,
    "title": "What's going on with the Open LLM Leaderboard?",
    "url": "https://huggingface.co/blog/open-llm-leaderboard-mmlu",
    "author": "",
@@ -2446,7 +2922,7 @@ window.READING_LIST = {
    "source": "Hugging Face"
   },
   {
-   "id": 123,
+   "id": 151,
    "title": "Do Large Language Model Benchmarks Test Reliability?",
    "url": "https://gradientscience.org/platinum-benchmarks/",
    "author": "",
@@ -2463,7 +2939,7 @@ window.READING_LIST = {
    "source": null
   },
   {
-   "id": 124,
+   "id": 152,
    "title": "Why language models hallucinate",
    "url": "https://openai.com/index/why-language-models-hallucinate/",
    "author": "",
@@ -2480,7 +2956,7 @@ window.READING_LIST = {
    "source": null
   },
   {
-   "id": 125,
+   "id": 153,
    "title": "Florian Brand: Posts",
    "url": "https://florianbrand.com/posts/",
    "author": "",
@@ -2497,7 +2973,7 @@ window.READING_LIST = {
    "source": null
   },
   {
-   "id": 126,
+   "id": 154,
    "title": "Extrinsic Hallucinations in LLMs",
    "url": "https://lilianweng.github.io/posts/2024-07-07-hallucination/",
    "author": "",
@@ -2514,7 +2990,7 @@ window.READING_LIST = {
    "source": null
   },
   {
-   "id": 127,
+   "id": 155,
    "title": "Adversarial Attacks on LLMs",
    "url": "https://lilianweng.github.io/posts/2023-10-25-adv-attack-llm/",
    "author": "",
@@ -2531,7 +3007,7 @@ window.READING_LIST = {
    "source": null
   },
   {
-   "id": 128,
+   "id": 156,
    "title": "Using LLM-as-a-Judge For Evaluation: A Complete Guide",
    "url": "https://hamel.dev/blog/posts/llm-judge/",
    "author": "",
@@ -2548,7 +3024,7 @@ window.READING_LIST = {
    "source": null
   },
   {
-   "id": 129,
+   "id": 157,
    "title": "Evaluating the Effectiveness of LLM-Evaluators",
    "url": "https://eugeneyan.com/writing/llm-evaluators/",
    "author": "",
@@ -2565,7 +3041,7 @@ window.READING_LIST = {
    "source": null
   },
   {
-   "id": 130,
+   "id": 158,
    "title": "An LLM-as-Judge Won't Save The Product, Fixing Your Process Will",
    "url": "https://eugeneyan.com/writing/eval-process/",
    "author": "",
@@ -2582,7 +3058,7 @@ window.READING_LIST = {
    "source": null
   },
   {
-   "id": 131,
+   "id": 159,
    "title": "Does Style Matter?",
    "url": "https://arena.ai/blog/style-control",
    "author": "",
@@ -2599,7 +3075,7 @@ window.READING_LIST = {
    "source": null
   },
   {
-   "id": 132,
+   "id": 160,
    "title": "Arena-Hard-Auto",
    "url": "https://github.com/Arena-OSS/arena-hard-auto",
    "author": "",
@@ -2616,7 +3092,7 @@ window.READING_LIST = {
    "source": "GitHub"
   },
   {
-   "id": 133,
+   "id": 161,
    "title": "AlpacaEval",
    "url": "https://github.com/tatsu-lab/alpaca_eval",
    "author": "",
@@ -2633,7 +3109,7 @@ window.READING_LIST = {
    "source": "GitHub"
   },
   {
-   "id": 134,
+   "id": 162,
    "title": "Inspect AI",
    "url": "https://inspect.aisi.org.uk/",
    "author": "",
@@ -2650,7 +3126,7 @@ window.READING_LIST = {
    "source": null
   },
   {
-   "id": 135,
+   "id": 163,
    "title": "Lighteval documentation",
    "url": "https://huggingface.co/docs/lighteval/index",
    "author": "",
@@ -2667,7 +3143,7 @@ window.READING_LIST = {
    "source": "Hugging Face"
   },
   {
-   "id": 136,
+   "id": 164,
    "title": "Inspect Scoring",
    "url": "https://inspect.aisi.org.uk/scoring.html",
    "author": "",
@@ -2684,7 +3160,7 @@ window.READING_LIST = {
    "source": null
   },
   {
-   "id": 137,
+   "id": 165,
    "title": "OpenCompass",
    "url": "https://github.com/open-compass/opencompass",
    "author": "",
@@ -2701,7 +3177,7 @@ window.READING_LIST = {
    "source": "GitHub"
   },
   {
-   "id": 138,
+   "id": 166,
    "title": "Lighteval",
    "url": "https://github.com/huggingface/lighteval",
    "author": "",
@@ -2718,7 +3194,7 @@ window.READING_LIST = {
    "source": "GitHub"
   },
   {
-   "id": 139,
+   "id": 167,
    "title": "OLMES: Open Language Model Evaluation System",
    "url": "https://github.com/allenai/olmes",
    "author": "",
@@ -2735,7 +3211,7 @@ window.READING_LIST = {
    "source": "GitHub"
   },
   {
-   "id": 140,
+   "id": 168,
    "title": "Inspect Evals",
    "url": "https://github.com/UKGovernmentBEIS/inspect_evals",
    "author": "",
@@ -2752,7 +3228,7 @@ window.READING_LIST = {
    "source": "GitHub"
   },
   {
-   "id": 141,
+   "id": 169,
    "title": "HELM repository",
    "url": "https://github.com/stanford-crfm/helm",
    "author": "",
@@ -2769,7 +3245,7 @@ window.READING_LIST = {
    "source": "GitHub"
   },
   {
-   "id": 142,
+   "id": 170,
    "title": "BigCode Evaluation Harness",
    "url": "https://github.com/bigcode-project/bigcode-evaluation-harness",
    "author": "",
@@ -2786,7 +3262,24 @@ window.READING_LIST = {
    "source": "GitHub"
   },
   {
-   "id": 143,
+   "id": 171,
+   "title": "Iris Safety Evaluations",
+   "url": "https://github.com/reflection-oss/iris-safety-evals",
+   "author": "",
+   "description": "Inspect-based evals of whether models refuse harmful requests yet answer harmless ones, scored by an LLM judge.",
+   "also": [],
+   "paid": false,
+   "section": "evaluation-and-benchmarking",
+   "subsection": "eval-frameworks",
+   "type": "repository",
+   "label": "Repo",
+   "youtubeId": null,
+   "host": "github.com",
+   "logo": "assets/reading-list/logos/github.svg",
+   "source": "GitHub"
+  },
+  {
+   "id": 172,
    "title": "5-Day AI Evaluation Intensive Course with Google",
    "url": "https://www.kaggle.com/competitions/5-day-ai-evaluation-intensive-course-with-google",
    "author": "",
@@ -2803,7 +3296,7 @@ window.READING_LIST = {
    "source": null
   },
   {
-   "id": 144,
+   "id": 173,
    "title": "Trace Analytics For Evals at Scale",
    "url": "https://maven.com/p/10ffa2/trace-analytics-for-evals-at-scale",
    "author": "",
@@ -2820,7 +3313,7 @@ window.READING_LIST = {
    "source": null
   },
   {
-   "id": 145,
+   "id": 174,
    "title": "Evals, error analysis, and better prompts: A systematic approach to improving your AI products",
    "url": "https://www.youtube.com/watch?v=PgzOBNse2EA",
    "author": "",
@@ -2837,7 +3330,7 @@ window.READING_LIST = {
    "source": "YouTube"
   },
   {
-   "id": 146,
+   "id": 175,
    "title": "AI Eval Concepts Explained in 15 Minutes",
    "url": "https://www.youtube.com/watch?v=3rlYBCDK0K4",
    "author": "",
@@ -2854,7 +3347,7 @@ window.READING_LIST = {
    "source": "YouTube"
   },
   {
-   "id": 147,
+   "id": 176,
    "title": "From Noob to Automated Evals In A Week (as a PM)",
    "url": "https://www.youtube.com/watch?v=N-qAOv_PNPc",
    "author": "",
@@ -2871,7 +3364,7 @@ window.READING_LIST = {
    "source": "YouTube"
   },
   {
-   "id": 148,
+   "id": 177,
    "title": "How to Systematically Setup LLM Evals (Metrics, Unit Tests, LLM-as-a-Judge)",
    "url": "https://www.youtube.com/watch?v=a3SMraZWNNs",
    "author": "",
@@ -2888,7 +3381,7 @@ window.READING_LIST = {
    "source": "YouTube"
   },
   {
-   "id": 149,
+   "id": 178,
    "title": "AI Evals Advanced Masterclass in Under 57 Minutes",
    "url": "https://www.youtube.com/watch?v=ztN6bE_FuQQ",
    "author": "",
@@ -2905,7 +3398,7 @@ window.READING_LIST = {
    "source": "YouTube"
   },
   {
-   "id": 150,
+   "id": 179,
    "title": "AI Evals: Everything You Need to Know",
    "url": "https://hamel.dev/blog/posts/evals-faq/",
    "author": "",
@@ -2922,7 +3415,7 @@ window.READING_LIST = {
    "source": null
   },
   {
-   "id": 151,
+   "id": 180,
    "title": "Evaluation Guidebook",
    "url": "https://huggingface.co/spaces/OpenEvals/evaluation-guidebook",
    "author": "",
@@ -2939,7 +3432,7 @@ window.READING_LIST = {
    "source": "Hugging Face"
   },
   {
-   "id": 152,
+   "id": 181,
    "title": "Your AI Product Needs Evals",
    "url": "https://hamel.dev/blog/posts/evals/",
    "author": "",
@@ -2956,7 +3449,7 @@ window.READING_LIST = {
    "source": null
   },
   {
-   "id": 153,
+   "id": 182,
    "title": "A Field Guide to Rapidly Improving AI Products",
    "url": "https://hamel.dev/blog/posts/field-guide/",
    "author": "",
@@ -2973,7 +3466,7 @@ window.READING_LIST = {
    "source": null
   },
   {
-   "id": 154,
+   "id": 183,
    "title": "Inspect AI, An OSS Python Library For LLM Evals",
    "url": "https://hamel.dev/notes/llm/evals/inspect.html",
    "author": "",
@@ -2990,7 +3483,7 @@ window.READING_LIST = {
    "source": null
   },
   {
-   "id": 155,
+   "id": 184,
    "title": "Understanding the 4 Main Approaches to LLM Evaluation",
    "url": "https://magazine.sebastianraschka.com/p/llm-evaluation-4-approaches",
    "author": "",
@@ -3007,7 +3500,7 @@ window.READING_LIST = {
    "source": null
   },
   {
-   "id": 156,
+   "id": 185,
    "title": "Let's talk about LLM evaluation",
    "url": "https://huggingface.co/blog/clefourrier/llm-evaluation",
    "author": "",
@@ -3024,7 +3517,7 @@ window.READING_LIST = {
    "source": "Hugging Face"
   },
   {
-   "id": 157,
+   "id": 186,
    "title": "AI evals: Start here",
    "url": "https://hamel.dev/notes/llm/evals/start/",
    "author": "",
@@ -3041,7 +3534,7 @@ window.READING_LIST = {
    "source": null
   },
   {
-   "id": 158,
+   "id": 187,
    "title": "AI Evals For Engineers & PMs (paid)",
    "url": "https://maven.com/parlance-labs/evals",
    "author": "",
@@ -3058,7 +3551,7 @@ window.READING_LIST = {
    "source": null
   },
   {
-   "id": 159,
+   "id": 188,
    "title": "From Vibes to Production: Evaluating and Shipping AI Agents That Work 101",
    "url": "https://www.youtube.com/watch?v=qZj7sqmidqA",
    "author": "",
@@ -3075,7 +3568,7 @@ window.READING_LIST = {
    "source": "YouTube"
   },
   {
-   "id": 160,
+   "id": 189,
    "title": "Benchtalks #1: Alex Shaw (Terminal-Bench, Harbor): Building the benchmark factory",
    "url": "https://www.youtube.com/watch?v=UCn5gG0haCI",
    "author": "",
@@ -3092,7 +3585,7 @@ window.READING_LIST = {
    "source": "YouTube"
   },
   {
-   "id": 161,
+   "id": 190,
    "title": "The Art & Science of Benchmarking Agents",
    "url": "https://www.youtube.com/watch?v=iNkFlCiij0U",
    "author": "",
@@ -3109,7 +3602,7 @@ window.READING_LIST = {
    "source": "YouTube"
   },
   {
-   "id": 162,
+   "id": 191,
    "title": "Agentic Evaluations Workshop",
    "url": "https://www.youtube.com/watch?v=UxMZfbWI3LY",
    "author": "",
@@ -3126,7 +3619,7 @@ window.READING_LIST = {
    "source": "YouTube"
   },
   {
-   "id": 163,
+   "id": 192,
    "title": "Demystifying evals for AI agents",
    "url": "https://www.anthropic.com/research/demystifying-evals-for-ai-agents",
    "author": "",
@@ -3143,7 +3636,7 @@ window.READING_LIST = {
    "source": "Anthropic"
   },
   {
-   "id": 164,
+   "id": 193,
    "title": "Introducing SWE-bench Verified",
    "url": "https://openai.com/index/introducing-swe-bench-verified/",
    "author": "",
@@ -3160,7 +3653,7 @@ window.READING_LIST = {
    "source": null
   },
   {
-   "id": 165,
+   "id": 194,
    "title": "Quantifying infrastructure noise in agentic coding evals",
    "url": "https://www.anthropic.com/research/infrastructure-noise",
    "author": "",
@@ -3177,7 +3670,7 @@ window.READING_LIST = {
    "source": "Anthropic"
   },
   {
-   "id": 166,
+   "id": 195,
    "title": "How to build and maintain an agentic evaluation",
    "url": "https://huggingface.co/blog/agentic-evals",
    "author": "",
@@ -3194,7 +3687,7 @@ window.READING_LIST = {
    "source": "Hugging Face"
   },
   {
-   "id": 167,
+   "id": 196,
    "title": "SWE-bench",
    "url": "https://www.swebench.com/",
    "author": "",
@@ -3211,7 +3704,7 @@ window.READING_LIST = {
    "source": null
   },
   {
-   "id": 168,
+   "id": 197,
    "title": "HAL: Holistic Agent Leaderboard",
    "url": "https://hal.cs.princeton.edu/",
    "author": "",
@@ -3228,7 +3721,7 @@ window.READING_LIST = {
    "source": null
   },
   {
-   "id": 169,
+   "id": 198,
    "title": "Measuring AI Ability to Complete Long Software Tasks",
    "url": "https://metr.org/blog/2025-03-19-measuring-ai-ability-to-complete-long-tasks/",
    "author": "",
@@ -3245,7 +3738,7 @@ window.READING_LIST = {
    "source": null
   },
   {
-   "id": 170,
+   "id": 199,
    "title": "Impact of modeling assumptions on time horizon results",
    "url": "https://metr.org/notes/2026-03-20-impact-of-modelling-assumptions-on-time-horizon-results/",
    "author": "",
@@ -3262,7 +3755,7 @@ window.READING_LIST = {
    "source": null
   },
   {
-   "id": 171,
+   "id": 200,
    "title": "Clarifying limitations of time horizon",
    "url": "https://metr.org/notes/2026-01-22-time-horizon-limitations/",
    "author": "",
@@ -3279,7 +3772,7 @@ window.READING_LIST = {
    "source": null
   },
   {
-   "id": 172,
+   "id": 201,
    "title": "What skills does SWE-bench Verified evaluate?",
    "url": "https://epoch.ai/publications/what-skills-does-swe-bench-verified-evaluate",
    "author": "",
@@ -3296,7 +3789,7 @@ window.READING_LIST = {
    "source": null
   },
   {
-   "id": 173,
+   "id": 202,
    "title": "tau2-bench",
    "url": "https://github.com/sierra-research/tau2-bench",
    "author": "",
@@ -3313,7 +3806,7 @@ window.READING_LIST = {
    "source": "GitHub"
   },
   {
-   "id": 174,
+   "id": 203,
    "title": "AgentBench, function-calling version",
    "url": "https://github.com/THUDM/AgentBench",
    "author": "",
@@ -3330,7 +3823,7 @@ window.READING_LIST = {
    "source": "GitHub"
   },
   {
-   "id": 175,
+   "id": 204,
    "title": "How to Use AI Benchmarks to Choose a Model",
    "url": "https://www.youtube.com/watch?v=U_lvjXwg19g",
    "author": "",
@@ -3347,7 +3840,7 @@ window.READING_LIST = {
    "source": "YouTube"
   },
   {
-   "id": 176,
+   "id": 205,
    "title": "Humanity's First Exam: Measuring the Reliability Floor of LLMs",
    "url": "https://storage.googleapis.com/deepmind-media/papers/hfe_tech_paper.pdf",
    "author": "",
@@ -3370,7 +3863,7 @@ window.READING_LIST = {
    "source": "Google DeepMind"
   },
   {
-   "id": 177,
+   "id": 206,
    "title": "Learnings from Auditing Public Evaluations",
    "url": "https://www.primeintellect.ai/blog/auditing-public-evaluations",
    "author": "",
@@ -3387,7 +3880,7 @@ window.READING_LIST = {
    "source": null
   },
   {
-   "id": 178,
+   "id": 207,
    "title": "Intelligence Benchmarking (methodology)",
    "url": "https://artificialanalysis.ai/methodology/intelligence-benchmarking",
    "author": "",
@@ -3404,7 +3897,7 @@ window.READING_LIST = {
    "source": null
   },
   {
-   "id": 179,
+   "id": 208,
    "title": "Berkeley Function Calling Leaderboard (BFCL) V4",
    "url": "https://gorilla.cs.berkeley.edu/leaderboard.html",
    "author": "",
@@ -3427,7 +3920,7 @@ window.READING_LIST = {
    "source": null
   },
   {
-   "id": 180,
+   "id": 209,
    "title": "Epoch AI Benchmarking Hub",
    "url": "https://epoch.ai/benchmarks",
    "author": "",
@@ -3444,7 +3937,7 @@ window.READING_LIST = {
    "source": null
   },
   {
-   "id": 181,
+   "id": 210,
    "title": "LiveBench",
    "url": "https://livebench.ai/",
    "author": "",
@@ -3461,7 +3954,7 @@ window.READING_LIST = {
    "source": null
   },
   {
-   "id": 182,
+   "id": 211,
    "title": "Artifacts Hub",
    "url": "https://artifactshub.ai/",
    "author": "",
@@ -3478,7 +3971,7 @@ window.READING_LIST = {
    "source": null
   },
   {
-   "id": 183,
+   "id": 212,
    "title": "Terminal-Bench 2",
    "url": "https://github.com/harbor-framework/terminal-bench-2",
    "author": "",
@@ -3501,7 +3994,7 @@ window.READING_LIST = {
    "source": "GitHub"
   },
   {
-   "id": 184,
+   "id": 213,
    "title": "RewardBench",
    "url": "https://github.com/allenai/reward-bench",
    "author": "",
@@ -3518,7 +4011,7 @@ window.READING_LIST = {
    "source": "GitHub"
   },
   {
-   "id": 185,
+   "id": 214,
    "title": "LongBench v2",
    "url": "https://github.com/THUDM/LongBench",
    "author": "",
@@ -3535,7 +4028,7 @@ window.READING_LIST = {
    "source": "GitHub"
   },
   {
-   "id": 186,
+   "id": 215,
    "title": "LiveCodeBench",
    "url": "https://github.com/LiveCodeBench/LiveCodeBench",
    "author": "",
@@ -3552,7 +4045,7 @@ window.READING_LIST = {
    "source": "GitHub"
   },
   {
-   "id": 187,
+   "id": 216,
    "title": "EvalPlus",
    "url": "https://github.com/evalplus/evalplus",
    "author": "",
@@ -3569,7 +4062,7 @@ window.READING_LIST = {
    "source": "GitHub"
   },
   {
-   "id": 188,
+   "id": 217,
    "title": "Everything I Learned Training Frontier Small Models",
    "url": "https://www.youtube.com/watch?v=fLUtUkqYHnQ",
    "author": "",
@@ -3586,7 +4079,7 @@ window.READING_LIST = {
    "source": "YouTube"
   },
   {
-   "id": 189,
+   "id": 218,
    "title": "Give Me 35 Minutes, I'll Make LLM Pre-training Click Forever",
    "url": "https://www.youtube.com/watch?v=qLEBXkHb_w4",
    "author": "",
@@ -3603,7 +4096,7 @@ window.READING_LIST = {
    "source": "YouTube"
   },
   {
-   "id": 190,
+   "id": 219,
    "title": "Techniques for Efficient and Reproducible Foundation Model Pre-Training",
    "url": "https://www.youtube.com/watch?v=vHCVNr0uX_k",
    "author": "",
@@ -3620,7 +4113,7 @@ window.READING_LIST = {
    "source": "YouTube"
   },
   {
-   "id": 191,
+   "id": 220,
    "title": "Understanding the end-to-end LLM training and inference pipeline",
    "url": "https://www.youtube.com/watch?v=V2L6hufE2X4",
    "author": "",
@@ -3637,7 +4130,7 @@ window.READING_LIST = {
    "source": "YouTube"
   },
   {
-   "id": 192,
+   "id": 221,
    "title": "Distributed LLM Training Explained: Data, Tensor and Pipeline Parallelism",
    "url": "https://www.youtube.com/watch?v=dHAEc9dmsF4",
    "author": "",
@@ -3654,7 +4147,7 @@ window.READING_LIST = {
    "source": "YouTube"
   },
   {
-   "id": 193,
+   "id": 222,
    "title": "Give Me 1 Hour, I'll Make LLM Training Engines Click Forever",
    "url": "https://www.youtube.com/watch?v=lrEL8y8oy7c",
    "author": "",
@@ -3671,7 +4164,7 @@ window.READING_LIST = {
    "source": "YouTube"
   },
   {
-   "id": 194,
+   "id": 223,
    "title": "Efficient Large-Scale Language Model Training on GPU Clusters Using Megatron-LM",
    "url": "https://www.youtube.com/watch?v=gHaNUcS1_O4",
    "author": "",
@@ -3688,7 +4181,7 @@ window.READING_LIST = {
    "source": "YouTube"
   },
   {
-   "id": 195,
+   "id": 224,
    "title": "The Engineering Behind Training a 2 Trillion Parameter LLM",
    "url": "https://www.youtube.com/watch?v=yn4GGAtZ7QE",
    "author": "",
@@ -3705,7 +4198,7 @@ window.READING_LIST = {
    "source": "YouTube"
   },
   {
-   "id": 196,
+   "id": 225,
    "title": "DeepSpeed: All the tricks to scale to gigantic models",
    "url": "https://www.youtube.com/watch?v=pDGI668pNg0",
    "author": "",
@@ -3722,7 +4215,7 @@ window.READING_LIST = {
    "source": "YouTube"
   },
   {
-   "id": 197,
+   "id": 226,
    "title": "Efficient Large-Scale Language Model Training on GPU Clusters Using Megatron-LM",
    "url": "https://arxiv.org/abs/2104.04473",
    "author": "",
@@ -3739,7 +4232,7 @@ window.READING_LIST = {
    "source": "arXiv"
   },
   {
-   "id": 198,
+   "id": 227,
    "title": "Megatron-LM: Training Multi-Billion Parameter Language Models Using Model Parallelism",
    "url": "https://arxiv.org/abs/1909.08053",
    "author": "",
@@ -3756,7 +4249,7 @@ window.READING_LIST = {
    "source": "arXiv"
   },
   {
-   "id": 199,
+   "id": 228,
    "title": "PipeDream: Fast and Efficient Pipeline Parallel DNN Training",
    "url": "https://arxiv.org/abs/1806.03377",
    "author": "",
@@ -3773,7 +4266,7 @@ window.READING_LIST = {
    "source": "arXiv"
   },
   {
-   "id": 200,
+   "id": 229,
    "title": "Sequence Parallelism: Long Sequence Training from System Perspective",
    "url": "https://aclanthology.org/2023.acl-long.134/",
    "author": "",
@@ -3790,7 +4283,7 @@ window.READING_LIST = {
    "source": null
   },
   {
-   "id": 201,
+   "id": 230,
    "title": "Training Foundation Models on a Full-Stack AMD Platform: Compute, Networking, and System Design",
    "url": "https://arxiv.org/abs/2511.17127",
    "author": "",
@@ -3807,7 +4300,7 @@ window.READING_LIST = {
    "source": "arXiv"
   },
   {
-   "id": 202,
+   "id": 231,
    "title": "The Smol Training Playbook",
    "url": "https://huggingface.co/spaces/HuggingFaceTB/smol-training-playbook",
    "author": "",
@@ -3824,7 +4317,7 @@ window.READING_LIST = {
    "source": "Hugging Face"
   },
   {
-   "id": 203,
+   "id": 232,
    "title": "Mastering LLM Techniques: Training",
    "url": "https://developer.nvidia.com/blog/mastering-llm-techniques-training/",
    "author": "",
@@ -3841,7 +4334,7 @@ window.READING_LIST = {
    "source": "NVIDIA"
   },
   {
-   "id": 204,
+   "id": 233,
    "title": "The Ultra-Scale Playbook: Training LLMs on GPU Clusters",
    "url": "https://huggingface.co/spaces/nanotron/ultrascale-playbook",
    "author": "",
@@ -3884,7 +4377,7 @@ window.READING_LIST = {
    "source": "Hugging Face"
   },
   {
-   "id": 205,
+   "id": 234,
    "title": "Efficiently Scale LLM Training Across a Large GPU Cluster with Alpa and Ray",
    "url": "https://developer.nvidia.com/blog/efficiently-scale-llm-training-across-a-large-gpu-cluster-with-alpa-and-ray/",
    "author": "",
@@ -3901,7 +4394,7 @@ window.READING_LIST = {
    "source": "NVIDIA"
   },
   {
-   "id": 206,
+   "id": 235,
    "title": "How Do You Train One Model on 16,000 GPUs?",
    "url": "https://wrightfunctions.com/articles/training-on-16000-gpus/",
    "author": "",
@@ -3918,7 +4411,24 @@ window.READING_LIST = {
    "source": null
   },
   {
-   "id": 207,
+   "id": 236,
+   "title": "Pretraining Beam 2",
+   "url": "https://reflection.ai/blog/pretraining-beam2",
+   "author": "",
+   "description": "Reflection AI's recipe for pretraining an 839B MoE model on 30.7T tokens.",
+   "also": [],
+   "paid": false,
+   "section": "training-and-distributed-systems",
+   "subsection": "training-recipes-and-distributed-training",
+   "type": "other",
+   "label": "Blog",
+   "youtubeId": null,
+   "host": "reflection.ai",
+   "logo": "assets/reading-list/icons/article.svg",
+   "source": null
+  },
+  {
+   "id": 237,
    "title": "ZeRO: Memory Optimizations Toward Training Trillion Parameter Models",
    "url": "https://arxiv.org/abs/1910.02054",
    "author": "",
@@ -3935,7 +4445,7 @@ window.READING_LIST = {
    "source": "arXiv"
   },
   {
-   "id": 208,
+   "id": 238,
    "title": "PyTorch FSDP: Experiences on Scaling Fully Sharded Data Parallel",
    "url": "https://arxiv.org/abs/2304.11277",
    "author": "",
@@ -3952,7 +4462,7 @@ window.READING_LIST = {
    "source": "arXiv"
   },
   {
-   "id": 209,
+   "id": 239,
    "title": "TorchTitan Update: New SOTA Models, Performance at Scale, TitanRL",
    "url": "https://pytorch.org/blog/torchtitan-update-new-sota-models-performance-at-scale-titanrl/",
    "author": "",
@@ -3969,7 +4479,7 @@ window.READING_LIST = {
    "source": "PyTorch"
   },
   {
-   "id": 210,
+   "id": 240,
    "title": "Accelerate ND-Parallel: A guide to Efficient Multi-GPU Training",
    "url": "https://huggingface.co/blog/accelerate-nd-parallel",
    "author": "",
@@ -3986,7 +4496,7 @@ window.READING_LIST = {
    "source": "Hugging Face"
   },
   {
-   "id": 211,
+   "id": 241,
    "title": "Maximizing training throughput using PyTorch FSDP",
    "url": "https://pytorch.org/blog/maximizing-training/",
    "author": "",
@@ -4003,7 +4513,7 @@ window.READING_LIST = {
    "source": "PyTorch"
   },
   {
-   "id": 212,
+   "id": 242,
    "title": "From DeepSpeed to FSDP and Back Again with Hugging Face Accelerate",
    "url": "https://huggingface.co/blog/deepspeed-to-fsdp-and-back",
    "author": "",
@@ -4020,7 +4530,7 @@ window.READING_LIST = {
    "source": "Hugging Face"
   },
   {
-   "id": 213,
+   "id": 243,
    "title": "SPMD types in TorchTitan",
    "url": "https://docs.pytorch.org/devlogs/distributed/2026-08-26-spmd-types-in-torchtitan/",
    "author": "",
@@ -4037,7 +4547,7 @@ window.READING_LIST = {
    "source": "PyTorch"
   },
   {
-   "id": 214,
+   "id": 244,
    "title": "Getting Started with Fully Sharded Data Parallel (FSDP2)",
    "url": "https://docs.pytorch.org/tutorials/intermediate/FSDP_tutorial.html",
    "author": "",
@@ -4054,7 +4564,7 @@ window.READING_LIST = {
    "source": "PyTorch"
   },
   {
-   "id": 215,
+   "id": 245,
    "title": "Large Scale Transformer model training with Tensor Parallel (TP)",
    "url": "https://docs.pytorch.org/tutorials/intermediate/TP_tutorial.html",
    "author": "",
@@ -4071,7 +4581,7 @@ window.READING_LIST = {
    "source": "PyTorch"
   },
   {
-   "id": 216,
+   "id": 246,
    "title": "Introduction to Distributed Pipeline Parallelism",
    "url": "https://docs.pytorch.org/tutorials/intermediate/pipelining_tutorial.html",
    "author": "",
@@ -4088,7 +4598,7 @@ window.READING_LIST = {
    "source": "PyTorch"
   },
   {
-   "id": 217,
+   "id": 247,
    "title": "DeepSpeed tutorials",
    "url": "https://www.deepspeed.ai/tutorials/",
    "author": "",
@@ -4105,7 +4615,7 @@ window.READING_LIST = {
    "source": null
   },
   {
-   "id": 218,
+   "id": 248,
    "title": "Zero Redundancy Optimizer",
    "url": "https://www.deepspeed.ai/tutorials/zero/",
    "author": "",
@@ -4122,7 +4632,7 @@ window.READING_LIST = {
    "source": null
   },
   {
-   "id": 219,
+   "id": 249,
    "title": "DTensor: torch.distributed.tensor",
    "url": "https://docs.pytorch.org/docs/2.15/distributed.tensor.html",
    "author": "",
@@ -4139,7 +4649,7 @@ window.READING_LIST = {
    "source": "PyTorch"
   },
   {
-   "id": 220,
+   "id": 250,
    "title": "torchtitan",
    "url": "https://github.com/pytorch/torchtitan",
    "author": "",
@@ -4156,7 +4666,7 @@ window.READING_LIST = {
    "source": "GitHub"
   },
   {
-   "id": 221,
+   "id": 251,
    "title": "Picotron",
    "url": "https://github.com/huggingface/picotron",
    "author": "",
@@ -4173,7 +4683,7 @@ window.READING_LIST = {
    "source": "GitHub"
   },
   {
-   "id": 222,
+   "id": 252,
    "title": "Nanotron",
    "url": "https://github.com/huggingface/nanotron",
    "author": "",
@@ -4190,7 +4700,7 @@ window.READING_LIST = {
    "source": "GitHub"
   },
   {
-   "id": 223,
+   "id": 253,
    "title": "DeepSpeed",
    "url": "https://github.com/deepspeedai/DeepSpeed",
    "author": "",
@@ -4207,7 +4717,7 @@ window.READING_LIST = {
    "source": "GitHub"
   },
   {
-   "id": 224,
+   "id": 254,
    "title": "Olmo-core",
    "url": "https://github.com/allenai/OLMo-core",
    "author": "",
@@ -4224,7 +4734,7 @@ window.READING_LIST = {
    "source": "GitHub"
   },
   {
-   "id": 225,
+   "id": 255,
    "title": "Current and New Activation Checkpointing Techniques in PyTorch",
    "url": "https://pytorch.org/blog/activation-checkpointing-techniques/",
    "author": "",
@@ -4241,7 +4751,7 @@ window.READING_LIST = {
    "source": "PyTorch"
   },
   {
-   "id": 226,
+   "id": 256,
    "title": "6x faster Async Checkpointing in PyTorch, using Cached Plans, no GIL contention",
    "url": "https://pytorch.org/blog/6x-faster-async-checkpointing/",
    "author": "",
@@ -4258,7 +4768,7 @@ window.READING_LIST = {
    "source": "PyTorch"
   },
   {
-   "id": 227,
+   "id": 257,
    "title": "Bringing Elastically Deterministic Data Loading to TorchTitan with Zephon",
    "url": "https://pytorch.org/blog/bringing-elastically-deterministic-data-loading-to-torchtitan-with-zephon/",
    "author": "",
@@ -4275,7 +4785,7 @@ window.READING_LIST = {
    "source": "PyTorch"
   },
   {
-   "id": 228,
+   "id": 258,
    "title": "Distributed Checkpoint",
    "url": "https://docs.pytorch.org/docs/2.15/distributed.checkpoint.html",
    "author": "",
@@ -4292,7 +4802,7 @@ window.READING_LIST = {
    "source": "PyTorch"
   },
   {
-   "id": 229,
+   "id": 259,
    "title": "Getting Started with Distributed Checkpoint (DCP)",
    "url": "https://docs.pytorch.org/tutorials/recipes/distributed_checkpoint_recipe.html",
    "author": "",
@@ -4309,7 +4819,7 @@ window.READING_LIST = {
    "source": "PyTorch"
   },
   {
-   "id": 230,
+   "id": 260,
    "title": "Torch Distributed Elastic",
    "url": "https://docs.pytorch.org/docs/2.15/distributed.elastic.html",
    "author": "",
@@ -4326,7 +4836,7 @@ window.READING_LIST = {
    "source": "PyTorch"
   },
   {
-   "id": 231,
+   "id": 261,
    "title": "torchft",
    "url": "https://github.com/meta-pytorch/torchft",
    "author": "",
@@ -4343,7 +4853,7 @@ window.READING_LIST = {
    "source": "GitHub"
   },
   {
-   "id": 232,
+   "id": 262,
    "title": "NVIDIA Resiliency Extension",
    "url": "https://github.com/NVIDIA/nvidia-resiliency-ext",
    "author": "",
@@ -4360,7 +4870,7 @@ window.READING_LIST = {
    "source": "GitHub"
   },
   {
-   "id": 233,
+   "id": 263,
    "title": "MosaicML Streaming",
    "url": "https://github.com/mosaicml/streaming",
    "author": "",
@@ -4377,7 +4887,7 @@ window.READING_LIST = {
    "source": "GitHub"
   },
   {
-   "id": 234,
+   "id": 264,
    "title": "The Llama 3 Herd of Models",
    "url": "https://arxiv.org/abs/2407.21783",
    "author": "",
@@ -4394,7 +4904,7 @@ window.READING_LIST = {
    "source": "arXiv"
   },
   {
-   "id": 235,
+   "id": 265,
    "title": "From bare metal to a 70B model: infrastructure set-up and scripts",
    "url": "https://imbue.com/blog/70b-infrastructure",
    "author": "",
@@ -4411,7 +4921,7 @@ window.READING_LIST = {
    "source": null
   },
   {
-   "id": 236,
+   "id": 266,
    "title": "How Meta trains large language models at scale",
    "url": "https://engineering.fb.com/2024/06/12/data-infrastructure/training-large-language-models-at-scale-meta/",
    "author": "",
@@ -4428,7 +4938,7 @@ window.READING_LIST = {
    "source": "Meta"
   },
   {
-   "id": 237,
+   "id": 267,
    "title": "INTELLECT-2: globally distributed RL training of a 32B model",
    "url": "https://www.primeintellect.ai/blog/intellect-2",
    "author": "",
@@ -4445,7 +4955,7 @@ window.READING_LIST = {
    "source": null
   },
   {
-   "id": 238,
+   "id": 268,
    "title": "Machine Learning Engineering Open Book",
    "url": "https://github.com/stas00/ml-engineering",
    "author": "",
@@ -4462,7 +4972,7 @@ window.READING_LIST = {
    "source": "GitHub"
   },
   {
-   "id": 239,
+   "id": 269,
    "title": "OPT-175B logbook",
    "url": "https://github.com/facebookresearch/metaseq/tree/main/projects/OPT/chronicles",
    "author": "",
@@ -4479,7 +4989,7 @@ window.READING_LIST = {
    "source": "GitHub"
   },
   {
-   "id": 240,
+   "id": 270,
    "title": "BLOOM-176B training chronicles",
    "url": "https://github.com/bigscience-workshop/bigscience/blob/master/train/tr11-176B-ml/chronicles.md",
    "author": "",
@@ -4496,7 +5006,7 @@ window.READING_LIST = {
    "source": "GitHub"
   },
   {
-   "id": 241,
+   "id": 271,
    "title": "modded-nanogpt",
    "url": "https://github.com/KellerJordan/modded-nanogpt",
    "author": "",
@@ -4513,7 +5023,7 @@ window.READING_LIST = {
    "source": "GitHub"
   },
   {
-   "id": 242,
+   "id": 272,
    "title": "Picotron tutorial",
    "url": "https://www.youtube.com/playlist?list=PL-_armZiJvAnhcRr6yTJ0__f3Oi-LLi9S",
    "author": "",
@@ -4530,7 +5040,7 @@ window.READING_LIST = {
    "source": "YouTube"
   },
   {
-   "id": 243,
+   "id": 273,
    "title": "Let's reproduce GPT-2 (124M)",
    "url": "https://www.youtube.com/watch?v=l8pRSuU81PU",
    "author": "",
@@ -4547,7 +5057,7 @@ window.READING_LIST = {
    "source": "YouTube"
   },
   {
-   "id": 244,
+   "id": 274,
    "title": "Distributed Data Parallel (DDP) with PyTorch: complete tutorial",
    "url": "https://www.youtube.com/watch?v=toUSzwR0EV8",
    "author": "",
@@ -4564,7 +5074,7 @@ window.READING_LIST = {
    "source": "YouTube"
   },
   {
-   "id": 245,
+   "id": 275,
    "title": "Transformer Math 101",
    "url": "https://blog.eleuther.ai/transformer-math/",
    "author": "",
@@ -4581,7 +5091,7 @@ window.READING_LIST = {
    "source": null
   },
   {
-   "id": 246,
+   "id": 276,
    "title": "How to Train Really Large Models on Many GPUs?",
    "url": "https://lilianweng.github.io/posts/2021-09-25-train-large/",
    "author": "",
@@ -4598,7 +5108,7 @@ window.READING_LIST = {
    "source": null
   },
   {
-   "id": 247,
+   "id": 277,
    "title": "Everything about Distributed Training and Efficient Finetuning",
    "url": "https://sumanthrh.com/post/distributed-and-efficient-finetuning/",
    "author": "",
@@ -4615,7 +5125,41 @@ window.READING_LIST = {
    "source": null
   },
   {
-   "id": 248,
+   "id": 278,
+   "title": "llm.c",
+   "url": "https://github.com/karpathy/llm.c",
+   "author": "",
+   "description": "LLM training in simple, raw C and CUDA, reproducing GPT-2 and GPT-3 style models.",
+   "also": [],
+   "paid": false,
+   "section": "training-and-distributed-systems",
+   "subsection": "courses-and-explainers",
+   "type": "repository",
+   "label": "Repo",
+   "youtubeId": null,
+   "host": "github.com",
+   "logo": "assets/reading-list/logos/github.svg",
+   "source": "GitHub"
+  },
+  {
+   "id": 279,
+   "title": "build-nanogpt",
+   "url": "https://github.com/karpathy/build-nanogpt",
+   "author": "",
+   "description": "Code for the video lecture that builds nanoGPT from scratch, commit by commit.",
+   "also": [],
+   "paid": false,
+   "section": "training-and-distributed-systems",
+   "subsection": "courses-and-explainers",
+   "type": "repository",
+   "label": "Repo",
+   "youtubeId": null,
+   "host": "github.com",
+   "logo": "assets/reading-list/logos/github.svg",
+   "source": "GitHub"
+  },
+  {
+   "id": 280,
    "title": "Scratch to Scale: Real-World HPC Training (paid)",
    "url": "https://maven.com/walk-with-code/scratch-to-scale",
    "author": "",
@@ -4632,7 +5176,7 @@ window.READING_LIST = {
    "source": null
   },
   {
-   "id": 249,
+   "id": 281,
    "title": "Mixture of Experts Explained",
    "url": "https://huggingface.co/blog/moe",
    "author": "",
@@ -4649,7 +5193,7 @@ window.READING_LIST = {
    "source": "Hugging Face"
   },
   {
-   "id": 250,
+   "id": 282,
    "title": "The Ultimate MoE Training Handbook",
    "url": "https://huggingface.co/spaces/huggingface/moe-blogpost",
    "author": "",
@@ -4672,7 +5216,7 @@ window.READING_LIST = {
    "source": "Hugging Face"
   },
   {
-   "id": 251,
+   "id": 283,
    "title": "Training MoEs at Scale with PyTorch",
    "url": "https://pytorch.org/blog/training-moes/",
    "author": "",
@@ -4689,7 +5233,7 @@ window.READING_LIST = {
    "source": "PyTorch"
   },
   {
-   "id": 252,
+   "id": 284,
    "title": "NCCL Tests",
    "url": "https://github.com/NVIDIA/nccl-tests",
    "author": "",
@@ -4706,7 +5250,7 @@ window.READING_LIST = {
    "source": "GitHub"
   },
   {
-   "id": 253,
+   "id": 285,
    "title": "How To Scale Your Model",
    "url": "https://jax-ml.github.io/scaling-book/",
    "author": "",
@@ -4723,7 +5267,7 @@ window.READING_LIST = {
    "source": null
   },
   {
-   "id": 254,
+   "id": 286,
    "title": "How to Think About GPUs",
    "url": "https://jax-ml.github.io/scaling-book/gpus/",
    "author": "",
@@ -4740,7 +5284,7 @@ window.READING_LIST = {
    "source": null
   },
   {
-   "id": 255,
+   "id": 287,
    "title": "Give Me 42 Minutes, I'll Make LLM Post-Training Click Forever",
    "url": "https://www.youtube.com/watch?v=5l3l9aEwHlo",
    "author": "",
@@ -4757,7 +5301,7 @@ window.READING_LIST = {
    "source": "YouTube"
   },
   {
-   "id": 256,
+   "id": 288,
    "title": "Introduction to LLM Post Training",
    "url": "https://www.youtube.com/watch?v=1pmyTnGOevU",
    "author": "",
@@ -4774,7 +5318,7 @@ window.READING_LIST = {
    "source": "YouTube"
   },
   {
-   "id": 257,
+   "id": 289,
    "title": "Today's Most Impactful Post-Training Research Directions",
    "url": "https://www.youtube.com/watch?v=Ud4sQz-5TOk",
    "author": "",
@@ -4791,7 +5335,7 @@ window.READING_LIST = {
    "source": "YouTube"
   },
   {
-   "id": 258,
+   "id": 290,
    "title": "Post-Training Is Where Models Are Made Now",
    "url": "https://www.the-information-bottleneck.com/p/post-training-is-where-models-are-a6d484e3",
    "author": "",
@@ -4808,7 +5352,7 @@ window.READING_LIST = {
    "source": null
   },
   {
-   "id": 259,
+   "id": 291,
    "title": "Reinforcement Learning, Kernels, Reasoning, Quantization & Agents (Full Workshop)",
    "url": "https://www.youtube.com/watch?v=OkEGJ5G3foU",
    "author": "",
@@ -4825,7 +5369,7 @@ window.READING_LIST = {
    "source": "YouTube"
   },
   {
-   "id": 260,
+   "id": 292,
    "title": "LLM Post-Training: A Deep Dive into Reasoning Large Language Models",
    "url": "https://arxiv.org/abs/2502.21321",
    "author": "",
@@ -4842,7 +5386,7 @@ window.READING_LIST = {
    "source": "arXiv"
   },
   {
-   "id": 261,
+   "id": 293,
    "title": "Tulu 3: Pushing Frontiers in Open Language Model Post-Training",
    "url": "https://arxiv.org/abs/2411.15124",
    "author": "",
@@ -4859,7 +5403,7 @@ window.READING_LIST = {
    "source": "arXiv"
   },
   {
-   "id": 262,
+   "id": 294,
    "title": "Olmo 3: Charting a path through the model flow",
    "url": "https://allenai.org/blog/olmo3",
    "author": "",
@@ -4876,7 +5420,7 @@ window.READING_LIST = {
    "source": null
   },
   {
-   "id": 263,
+   "id": 295,
    "title": "Frontier post-training recipe review",
    "url": "https://www.interconnects.ai/p/frontier-post-training-recipe-review",
    "author": "",
@@ -4893,7 +5437,7 @@ window.READING_LIST = {
    "source": null
   },
   {
-   "id": 264,
+   "id": 296,
    "title": "A Primer on LLM Post-Training",
    "url": "https://pytorch.org/blog/a-primer-on-llm-post-training/",
    "author": "",
@@ -4910,7 +5454,7 @@ window.READING_LIST = {
    "source": "PyTorch"
   },
   {
-   "id": 265,
+   "id": 297,
    "title": "Tülu 3 opens language model post-training up to more tasks and more people",
    "url": "https://allenai.org/blog/tulu-3",
    "author": "",
@@ -4927,7 +5471,7 @@ window.READING_LIST = {
    "source": null
   },
   {
-   "id": 266,
+   "id": 298,
    "title": "Post-Training at Scale: Engineering the RL Loop for LLMs",
    "url": "https://debnsuma.github.io/my-blog/presentations/post-training-at-scale/",
    "author": "",
@@ -4944,7 +5488,24 @@ window.READING_LIST = {
    "source": null
   },
   {
-   "id": 267,
+   "id": 299,
+   "title": "2025 LLM Year in Review",
+   "url": "https://karpathy.bearblog.dev/year-in-review-2025/",
+   "author": "",
+   "description": "Paradigm changes of 2025 in LLMs, starting with RL from verifiable rewards.",
+   "also": [],
+   "paid": false,
+   "section": "post-training-sft-rlhf-rl",
+   "subsection": "overviews-and-talks",
+   "type": "other",
+   "label": "Blog",
+   "youtubeId": null,
+   "host": "karpathy.bearblog.dev",
+   "logo": "assets/reading-list/icons/article.svg",
+   "source": null
+  },
+  {
+   "id": 300,
    "title": "LLM Course, chapter 12: Open R1 for Students",
    "url": "https://huggingface.co/learn/llm-course/chapter12/1",
    "author": "",
@@ -4961,7 +5522,7 @@ window.READING_LIST = {
    "source": "Hugging Face"
   },
   {
-   "id": 268,
+   "id": 301,
    "title": "smol course",
    "url": "https://huggingface.co/learn/smol-course/en/unit0/1",
    "author": "",
@@ -4978,7 +5539,7 @@ window.READING_LIST = {
    "source": "Hugging Face"
   },
   {
-   "id": 269,
+   "id": 302,
    "title": "Stanford CS224R: Deep Reinforcement Learning (Spring 2025)",
    "url": "https://www.youtube.com/playlist?list=PLoROMvodv4rPwxE0ONYRa_itZFdaKCylL",
    "author": "",
@@ -4995,7 +5556,7 @@ window.READING_LIST = {
    "source": "YouTube"
   },
   {
-   "id": 270,
+   "id": 303,
    "title": "RL for Real: Reinforcement Learning in Practice",
    "url": "https://nvlabs.github.io/rl-for-real/",
    "author": "",
@@ -5012,7 +5573,7 @@ window.READING_LIST = {
    "source": null
   },
   {
-   "id": 271,
+   "id": 304,
    "title": "Reinforcement Learning from Human Feedback explained with math derivations and the PyTorch code",
    "url": "https://www.youtube.com/watch?v=qGyFrqc34yc",
    "author": "",
@@ -5029,7 +5590,7 @@ window.READING_LIST = {
    "source": "YouTube"
   },
   {
-   "id": 272,
+   "id": 305,
    "title": "The RL Primer You'll Finally Understand, Part 2: PPO, RLHF, DPO",
    "url": "https://www.youtube.com/watch?v=Lz7vKH0hf4M",
    "author": "",
@@ -5046,7 +5607,24 @@ window.READING_LIST = {
    "source": "YouTube"
   },
   {
-   "id": 273,
+   "id": 306,
+   "title": "A (Long) Peek into Reinforcement Learning",
+   "url": "https://lilianweng.github.io/posts/2018-02-19-rl-overview/",
+   "author": "",
+   "description": "An introduction to reinforcement learning: MDPs, value functions, TD learning, Q-learning and policy gradients.",
+   "also": [],
+   "paid": false,
+   "section": "post-training-sft-rlhf-rl",
+   "subsection": "courses-and-tutorials",
+   "type": "other",
+   "label": "Blog",
+   "youtubeId": null,
+   "host": "lilianweng.github.io",
+   "logo": "assets/reading-list/icons/article.svg",
+   "source": null
+  },
+  {
+   "id": 307,
    "title": "Unsloth Reinforcement Learning (RL) Guide",
    "url": "https://unsloth.ai/docs/get-started/reinforcement-learning-rl-guide",
    "author": "",
@@ -5063,7 +5641,7 @@ window.READING_LIST = {
    "source": null
   },
   {
-   "id": 274,
+   "id": 308,
    "title": "smol-course repository",
    "url": "https://github.com/huggingface/smol-course",
    "author": "",
@@ -5080,7 +5658,7 @@ window.READING_LIST = {
    "source": "GitHub"
   },
   {
-   "id": 275,
+   "id": 309,
    "title": "Reinforcement Learning with Human Feedback (RLHF), Clearly Explained!!!",
    "url": "https://www.youtube.com/watch?v=qPN_XZcJf_s",
    "author": "",
@@ -5097,7 +5675,7 @@ window.READING_LIST = {
    "source": "YouTube"
   },
   {
-   "id": 276,
+   "id": 310,
    "title": "Give Me 12 Minutes, and DPO Will Click Forever",
    "url": "https://www.youtube.com/watch?v=y2aBgSgbsIk",
    "author": "",
@@ -5114,7 +5692,7 @@ window.READING_LIST = {
    "source": "YouTube"
   },
   {
-   "id": 277,
+   "id": 311,
    "title": "Training language models to follow instructions with human feedback (InstructGPT)",
    "url": "https://arxiv.org/abs/2203.02155",
    "author": "",
@@ -5131,7 +5709,7 @@ window.READING_LIST = {
    "source": "arXiv"
   },
   {
-   "id": 278,
+   "id": 312,
    "title": "Direct Preference Optimization: Your Language Model is Secretly a Reward Model",
    "url": "https://arxiv.org/abs/2305.18290",
    "author": "",
@@ -5148,7 +5726,7 @@ window.READING_LIST = {
    "source": "arXiv"
   },
   {
-   "id": 279,
+   "id": 313,
    "title": "The N Implementation Details of RLHF with PPO",
    "url": "https://huggingface.co/blog/the_n_implementation_details_of_rlhf_with_ppo",
    "author": "",
@@ -5165,7 +5743,7 @@ window.READING_LIST = {
    "source": "Hugging Face"
   },
   {
-   "id": 280,
+   "id": 314,
    "title": "Reward Hacking in Reinforcement Learning",
    "url": "https://lilianweng.github.io/posts/2024-11-28-reward-hacking/",
    "author": "",
@@ -5182,7 +5760,7 @@ window.READING_LIST = {
    "source": null
   },
   {
-   "id": 281,
+   "id": 315,
    "title": "Preference Tuning LLMs with Direct Preference Optimization Methods",
    "url": "https://huggingface.co/blog/pref-tuning",
    "author": "",
@@ -5199,7 +5777,7 @@ window.READING_LIST = {
    "source": "Hugging Face"
   },
   {
-   "id": 282,
+   "id": 316,
    "title": "Hardening Nemotron at the Model Layer: Safety Post-Training for Four Enterprise Model Risks",
    "url": "https://scale.com/blog/hardening-nemotron-at-the-model-layer",
    "author": "",
@@ -5216,7 +5794,24 @@ window.READING_LIST = {
    "source": null
   },
   {
-   "id": 283,
+   "id": 317,
+   "title": "Reducing Toxicity in Language Models",
+   "url": "https://lilianweng.github.io/posts/2021-03-21-lm-toxicity/",
+   "author": "",
+   "description": "Detecting and reducing toxic outputs: data filtering, detoxified training and controlled generation.",
+   "also": [],
+   "paid": false,
+   "section": "post-training-sft-rlhf-rl",
+   "subsection": "rlhf-and-preference-learning",
+   "type": "other",
+   "label": "Blog",
+   "youtubeId": null,
+   "host": "lilianweng.github.io",
+   "logo": "assets/reading-list/icons/article.svg",
+   "source": null
+  },
+  {
+   "id": 318,
    "title": "Reinforcement Learning: Mathematics and algorithms from MDPs to RLHF, InstructGPT, and DeepSeek-R1, with Python",
    "url": "https://zenodo.org/records/23996511",
    "author": "",
@@ -5239,7 +5834,7 @@ window.READING_LIST = {
    "source": "Zenodo"
   },
   {
-   "id": 284,
+   "id": 319,
    "title": "DeepSeek's GRPO (Group Relative Policy Optimization)",
    "url": "https://www.youtube.com/watch?v=xT4jxQUl0X8",
    "author": "",
@@ -5256,7 +5851,7 @@ window.READING_LIST = {
    "source": "YouTube"
   },
   {
-   "id": 285,
+   "id": 320,
    "title": "DeepSeekMath: Pushing the Limits of Mathematical Reasoning in Open Language Models",
    "url": "https://arxiv.org/abs/2402.03300",
    "author": "",
@@ -5273,7 +5868,7 @@ window.READING_LIST = {
    "source": "arXiv"
   },
   {
-   "id": 286,
+   "id": 321,
    "title": "DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via Reinforcement Learning",
    "url": "https://arxiv.org/abs/2501.12948",
    "author": "",
@@ -5290,7 +5885,7 @@ window.READING_LIST = {
    "source": "arXiv"
   },
   {
-   "id": 287,
+   "id": 322,
    "title": "LoRA Without Regret",
    "url": "https://thinkingmachines.ai/blog/lora/",
    "author": "",
@@ -5313,7 +5908,7 @@ window.READING_LIST = {
    "source": null
   },
   {
-   "id": 288,
+   "id": 323,
    "title": "The State of Reinforcement Learning for LLM Reasoning",
    "url": "https://magazine.sebastianraschka.com/p/the-state-of-llm-reasoning-model-training",
    "author": "",
@@ -5330,7 +5925,7 @@ window.READING_LIST = {
    "source": null
   },
   {
-   "id": 289,
+   "id": 324,
    "title": "Group Relative Policy Optimization (GRPO)",
    "url": "https://cameronrwolfe.substack.com/p/grpo",
    "author": "",
@@ -5347,7 +5942,7 @@ window.READING_LIST = {
    "source": "Substack"
   },
   {
-   "id": 290,
+   "id": 325,
    "title": "Finetuning LLMs with LoRA and QLoRA: Insights from Hundreds of Experiments",
    "url": "https://lightning.ai/blog/lora-insights",
    "author": "",
@@ -5364,7 +5959,7 @@ window.READING_LIST = {
    "source": "Lightning AI"
   },
   {
-   "id": 291,
+   "id": 326,
    "title": "Why We Think",
    "url": "https://lilianweng.github.io/posts/2025-05-01-thinking/",
    "author": "",
@@ -5381,11 +5976,11 @@ window.READING_LIST = {
    "source": null
   },
   {
-   "id": 292,
+   "id": 327,
    "title": "Policy Gradient Algorithms",
    "url": "https://lilianweng.github.io/posts/2018-04-08-policy-gradient/",
    "author": "",
-   "description": "Policy gradient methods for reinforcement learning, derived step by step from REINFORCE to PPO.",
+   "description": "Policy gradient methods for reinforcement learning, from REINFORCE and actor-critic through PPO to SAC, TD3, SVPG and IMPALA.",
    "also": [],
    "paid": false,
    "section": "post-training-sft-rlhf-rl",
@@ -5398,7 +5993,58 @@ window.READING_LIST = {
    "source": null
   },
   {
-   "id": 293,
+   "id": 328,
+   "title": "Curriculum for Reinforcement Learning",
+   "url": "https://lilianweng.github.io/posts/2020-01-29-curriculum-rl/",
+   "author": "",
+   "description": "Ordering training tasks from easy to hard to speed up and stabilize reinforcement learning.",
+   "also": [],
+   "paid": false,
+   "section": "post-training-sft-rlhf-rl",
+   "subsection": "reasoning-rl-and-fine-tuning",
+   "type": "other",
+   "label": "Blog",
+   "youtubeId": null,
+   "host": "lilianweng.github.io",
+   "logo": "assets/reading-list/icons/article.svg",
+   "source": null
+  },
+  {
+   "id": 329,
+   "title": "Exploration Strategies in Deep Reinforcement Learning",
+   "url": "https://lilianweng.github.io/posts/2020-06-07-exploration-drl/",
+   "author": "",
+   "description": "Exploration methods in deep RL: count-based bonuses, prediction-based curiosity and memory-based approaches.",
+   "also": [],
+   "paid": false,
+   "section": "post-training-sft-rlhf-rl",
+   "subsection": "reasoning-rl-and-fine-tuning",
+   "type": "other",
+   "label": "Blog",
+   "youtubeId": null,
+   "host": "lilianweng.github.io",
+   "logo": "assets/reading-list/icons/article.svg",
+   "source": null
+  },
+  {
+   "id": 330,
+   "title": "Verifiability",
+   "url": "https://karpathy.bearblog.dev/verifiability/",
+   "author": "",
+   "description": "How verifiability shapes which tasks LLMs master, and the jagged frontier.",
+   "also": [],
+   "paid": false,
+   "section": "post-training-sft-rlhf-rl",
+   "subsection": "reasoning-rl-and-fine-tuning",
+   "type": "other",
+   "label": "Blog",
+   "youtubeId": null,
+   "host": "karpathy.bearblog.dev",
+   "logo": "assets/reading-list/icons/article.svg",
+   "source": null
+  },
+  {
+   "id": 331,
    "title": "Training Agents 4: From reward functions to environments",
    "url": "https://www.youtube.com/watch?v=nJV3yUuz6DU",
    "author": "",
@@ -5415,7 +6061,7 @@ window.READING_LIST = {
    "source": "YouTube"
   },
   {
-   "id": 294,
+   "id": 332,
    "title": "Environments Hub: A Community Hub to Scale RL",
    "url": "https://www.primeintellect.ai/blog/environments",
    "author": "",
@@ -5432,7 +6078,7 @@ window.READING_LIST = {
    "source": null
   },
   {
-   "id": 295,
+   "id": 333,
    "title": "Scaling OpenEnv: From Free Usage to Thousands of Concurrent Environments",
    "url": "https://huggingface.co/blog/burtenshaw/openenv-scaling",
    "author": "",
@@ -5449,7 +6095,58 @@ window.READING_LIST = {
    "source": "Hugging Face"
   },
   {
-   "id": 296,
+   "id": 334,
+   "title": "A Guide to Sandboxed Code Execution for RLVR Rewards",
+   "url": "https://www.beam.cloud/blog/sandbox-code-execution-rlvr",
+   "author": "",
+   "description": "Scoring model-generated code safely as an RLVR signal in a sandbox with time and memory caps.",
+   "also": [],
+   "paid": false,
+   "section": "post-training-sft-rlhf-rl",
+   "subsection": "rl-environments",
+   "type": "other",
+   "label": "Guide",
+   "youtubeId": null,
+   "host": "beam.cloud",
+   "logo": "assets/reading-list/icons/article.svg",
+   "source": null
+  },
+  {
+   "id": 335,
+   "title": "Scaling RL Rollouts with Parallel Sandboxes",
+   "url": "https://www.beam.cloud/blog/parallel-rl-rollouts-sandboxes",
+   "author": "",
+   "description": "Fanning out thousands of RL rollouts across isolated sandboxes, with snapshot and restore per episode.",
+   "also": [],
+   "paid": false,
+   "section": "post-training-sft-rlhf-rl",
+   "subsection": "rl-environments",
+   "type": "other",
+   "label": "Blog",
+   "youtubeId": null,
+   "host": "beam.cloud",
+   "logo": "assets/reading-list/icons/article.svg",
+   "source": null
+  },
+  {
+   "id": 336,
+   "title": "Building RL Environments with Verifiers and OpenEnv",
+   "url": "https://www.beam.cloud/blog/rl-environments-verifiers",
+   "author": "",
+   "description": "Backing verifiers or OpenEnv environments with secure sandboxes for RL training.",
+   "also": [],
+   "paid": false,
+   "section": "post-training-sft-rlhf-rl",
+   "subsection": "rl-environments",
+   "type": "other",
+   "label": "Blog",
+   "youtubeId": null,
+   "host": "beam.cloud",
+   "logo": "assets/reading-list/icons/article.svg",
+   "source": null
+  },
+  {
+   "id": 337,
    "title": "OpenEnv: Agentic Execution Environments",
    "url": "https://huggingface.co/docs/openenv/index",
    "author": "",
@@ -5466,7 +6163,7 @@ window.READING_LIST = {
    "source": "Hugging Face"
   },
   {
-   "id": 297,
+   "id": 338,
    "title": "verifiers",
    "url": "https://github.com/PrimeIntellect-ai/verifiers",
    "author": "",
@@ -5483,7 +6180,7 @@ window.READING_LIST = {
    "source": "GitHub"
   },
   {
-   "id": 298,
+   "id": 339,
    "title": "TRL documentation",
    "url": "https://huggingface.co/docs/trl/index",
    "author": "",
@@ -5500,7 +6197,7 @@ window.READING_LIST = {
    "source": "Hugging Face"
   },
   {
-   "id": 299,
+   "id": 340,
    "title": "TRL GRPO Trainer",
    "url": "https://huggingface.co/docs/trl/en/grpo_trainer",
    "author": "",
@@ -5517,7 +6214,7 @@ window.READING_LIST = {
    "source": "Hugging Face"
   },
   {
-   "id": 300,
+   "id": 341,
    "title": "TRL DPO Trainer",
    "url": "https://huggingface.co/docs/trl/en/dpo_trainer",
    "author": "",
@@ -5534,7 +6231,7 @@ window.READING_LIST = {
    "source": "Hugging Face"
   },
   {
-   "id": 301,
+   "id": 342,
    "title": "TRL SFT Trainer",
    "url": "https://huggingface.co/docs/trl/en/sft_trainer",
    "author": "",
@@ -5551,7 +6248,7 @@ window.READING_LIST = {
    "source": "Hugging Face"
   },
   {
-   "id": 302,
+   "id": 343,
    "title": "Tinker Cookbook",
    "url": "https://github.com/thinking-machines-lab/tinker-cookbook",
    "author": "",
@@ -5568,7 +6265,7 @@ window.READING_LIST = {
    "source": "GitHub"
   },
   {
-   "id": 303,
+   "id": 344,
    "title": "open-instruct",
    "url": "https://github.com/allenai/open-instruct",
    "author": "",
@@ -5585,7 +6282,7 @@ window.READING_LIST = {
    "source": "GitHub"
   },
   {
-   "id": 304,
+   "id": 345,
    "title": "nanochat",
    "url": "https://github.com/karpathy/nanochat",
    "author": "",
@@ -5602,7 +6299,7 @@ window.READING_LIST = {
    "source": "GitHub"
   },
   {
-   "id": 305,
+   "id": 346,
    "title": "OpenRLHF",
    "url": "https://github.com/OpenRLHF/OpenRLHF",
    "author": "",
@@ -5619,7 +6316,7 @@ window.READING_LIST = {
    "source": "GitHub"
   },
   {
-   "id": 306,
+   "id": 347,
    "title": "prime-rl",
    "url": "https://github.com/PrimeIntellect-ai/prime-rl",
    "author": "",
@@ -5636,7 +6333,7 @@ window.READING_LIST = {
    "source": "GitHub"
   },
   {
-   "id": 307,
+   "id": 348,
    "title": "SkyRL",
    "url": "https://github.com/skyrl-project/SkyRL",
    "author": "",
@@ -5653,7 +6350,7 @@ window.READING_LIST = {
    "source": "GitHub"
   },
   {
-   "id": 308,
+   "id": 349,
    "title": "NeMo RL",
    "url": "https://github.com/NVIDIA-NeMo/RL",
    "author": "",
@@ -5670,7 +6367,7 @@ window.READING_LIST = {
    "source": "GitHub"
   },
   {
-   "id": 309,
+   "id": 350,
    "title": "Axolotl",
    "url": "https://github.com/axolotl-ai-cloud/axolotl",
    "author": "",
@@ -5687,7 +6384,7 @@ window.READING_LIST = {
    "source": "GitHub"
   },
   {
-   "id": 310,
+   "id": 351,
    "title": "LlamaFactory",
    "url": "https://github.com/hiyouga/LlamaFactory",
    "author": "",
@@ -5704,7 +6401,7 @@ window.READING_LIST = {
    "source": "GitHub"
   },
   {
-   "id": 311,
+   "id": 352,
    "title": "distilabel",
    "url": "https://github.com/argilla-io/distilabel",
    "author": "",
@@ -5721,7 +6418,7 @@ window.READING_LIST = {
    "source": "GitHub"
   },
   {
-   "id": 312,
+   "id": 353,
    "title": "Unsloth",
    "url": "https://github.com/unslothai/unsloth",
    "author": "",
@@ -5738,7 +6435,7 @@ window.READING_LIST = {
    "source": "GitHub"
   },
   {
-   "id": 313,
+   "id": 354,
    "title": "The Engineering Behind LLM Inference: Inside the GPU",
    "url": "https://www.youtube.com/watch?v=cbEhkd4ZeKs",
    "author": "",
@@ -5755,7 +6452,7 @@ window.READING_LIST = {
    "source": "YouTube"
   },
   {
-   "id": 314,
+   "id": 355,
    "title": "The Engineering Behind LLM Inference: Speculative Decoding and Long Context",
    "url": "https://www.youtube.com/watch?v=jLDyJqAOrmQ",
    "author": "",
@@ -5772,7 +6469,7 @@ window.READING_LIST = {
    "source": "YouTube"
   },
   {
-   "id": 315,
+   "id": 356,
    "title": "Inference Engines explained in 10min..",
    "url": "https://www.youtube.com/watch?v=_xM8scs4_x4",
    "author": "",
@@ -5789,7 +6486,7 @@ window.READING_LIST = {
    "source": "YouTube"
   },
   {
-   "id": 316,
+   "id": 357,
    "title": "Give Me 1 Hour, I'll Make LLM Inference Engines Click Forever",
    "url": "https://www.youtube.com/watch?v=I2QhfZ0aVmk",
    "author": "",
@@ -5806,7 +6503,7 @@ window.READING_LIST = {
    "source": "YouTube"
   },
   {
-   "id": 317,
+   "id": 358,
    "title": "The KV Cache: Memory Usage in Transformers",
    "url": "https://www.youtube.com/watch?v=80bIUggRJf4",
    "author": "",
@@ -5823,7 +6520,7 @@ window.READING_LIST = {
    "source": "YouTube"
   },
   {
-   "id": 318,
+   "id": 359,
    "title": "Mastering LLM Inference Optimization From Theory to Cost Effective Deployment",
    "url": "https://www.youtube.com/watch?v=9tvJ_GYJA-o",
    "author": "",
@@ -5840,7 +6537,7 @@ window.READING_LIST = {
    "source": "YouTube"
   },
   {
-   "id": 319,
+   "id": 360,
    "title": "Optimizing LLM Training and Inference Performance on GPUs (Workshop)",
    "url": "https://www.youtube.com/watch?v=uV_aY2JDyc0",
    "author": "",
@@ -5857,7 +6554,7 @@ window.READING_LIST = {
    "source": "YouTube"
   },
   {
-   "id": 320,
+   "id": 361,
    "title": "LLM Interview Questions: KV Cache, Quantization & Speculative Decoding Explained",
    "url": "https://www.youtube.com/watch?v=_C7GdwX2ccc",
    "author": "",
@@ -5874,7 +6571,24 @@ window.READING_LIST = {
    "source": "YouTube"
   },
   {
-   "id": 321,
+   "id": 362,
+   "title": "Stanford CS25 V6: Serving Transformers, Lessons from the Trenches",
+   "url": "https://www.youtube.com/watch?v=ZUdIsRZhWXI",
+   "author": "",
+   "description": "Lecture on practical lessons from serving Transformers in production.",
+   "also": [],
+   "paid": false,
+   "section": "inference-and-serving",
+   "subsection": "fundamentals",
+   "type": "video",
+   "label": "Video",
+   "youtubeId": "ZUdIsRZhWXI",
+   "host": "youtube.com",
+   "logo": "assets/reading-list/logos/youtube.svg",
+   "source": "YouTube"
+  },
+  {
+   "id": 363,
    "title": "Mastering LLM Techniques: Inference Optimization",
    "url": "https://developer.nvidia.com/blog/mastering-llm-techniques-inference-optimization/",
    "author": "",
@@ -5891,7 +6605,7 @@ window.READING_LIST = {
    "source": "NVIDIA"
   },
   {
-   "id": 322,
+   "id": 364,
    "title": "LLM Inference Handbook",
    "url": "https://handbook.modular.com/",
    "author": "",
@@ -5908,7 +6622,7 @@ window.READING_LIST = {
    "source": null
   },
   {
-   "id": 323,
+   "id": 365,
    "title": "LLM Inference Benchmarking: Fundamental Concepts",
    "url": "https://developer.nvidia.com/blog/llm-benchmarking-fundamental-concepts/",
    "author": "",
@@ -5936,7 +6650,7 @@ window.READING_LIST = {
    "source": "NVIDIA"
   },
   {
-   "id": 324,
+   "id": 366,
    "title": "Large Transformer Model Inference Optimization",
    "url": "https://lilianweng.github.io/posts/2023-01-10-inference-optimization/",
    "author": "",
@@ -5953,7 +6667,24 @@ window.READING_LIST = {
    "source": null
   },
   {
-   "id": 325,
+   "id": 367,
+   "title": "Controllable Neural Text Generation",
+   "url": "https://lilianweng.github.io/posts/2021-01-02-controllable-text-generation/",
+   "author": "",
+   "description": "Steering what a language model writes: decoding strategies, prompt design and fine-tuning.",
+   "also": [],
+   "paid": false,
+   "section": "inference-and-serving",
+   "subsection": "fundamentals",
+   "type": "other",
+   "label": "Blog",
+   "youtubeId": null,
+   "host": "lilianweng.github.io",
+   "logo": "assets/reading-list/icons/article.svg",
+   "source": null
+  },
+  {
+   "id": 368,
    "title": "An Open Field Guide to Inference Engineering",
    "url": "https://docs.modelplane.ai/guides/inference-guide/",
    "author": "",
@@ -5970,7 +6701,24 @@ window.READING_LIST = {
    "source": null
   },
   {
-   "id": 326,
+   "id": 369,
+   "title": "llama2.c",
+   "url": "https://github.com/karpathy/llama2.c",
+   "author": "",
+   "description": "Llama 2 inference in one file of pure C.",
+   "also": [],
+   "paid": false,
+   "section": "inference-and-serving",
+   "subsection": "fundamentals",
+   "type": "repository",
+   "label": "Repo",
+   "youtubeId": null,
+   "host": "github.com",
+   "logo": "assets/reading-list/logos/github.svg",
+   "source": "GitHub"
+  },
+  {
+   "id": 370,
    "title": "How NVIDIA Dynamo Speeds Up LLM Inference with Disaggregated Serving",
    "url": "https://www.youtube.com/watch?v=7_h-024X7l8",
    "author": "",
@@ -5987,7 +6735,7 @@ window.READING_LIST = {
    "source": "YouTube"
   },
   {
-   "id": 327,
+   "id": 371,
    "title": "Inside vLLM: Anatomy of a High-Throughput LLM Inference System",
    "url": "https://www.aleksagordic.com/blog/vllm",
    "author": "",
@@ -6004,7 +6752,7 @@ window.READING_LIST = {
    "source": null
   },
   {
-   "id": 328,
+   "id": 372,
    "title": "Continuous batching from first principles",
    "url": "https://huggingface.co/blog/continuous_batching",
    "author": "",
@@ -6021,7 +6769,7 @@ window.READING_LIST = {
    "source": "Hugging Face"
   },
   {
-   "id": 329,
+   "id": 373,
    "title": "vLLM Deep Dive: How PagedAttention, Continuous Batching and the V1 Engine Serve LLMs in Production",
    "url": "https://blog.shubhamtatvamasi.com/vllm-deep-dive-how-pagedattention-continuous-batching-and-the-v1-engine-serve-llms-in-production",
    "author": "",
@@ -6038,7 +6786,7 @@ window.READING_LIST = {
    "source": null
   },
   {
-   "id": 330,
+   "id": 374,
    "title": "How to Reduce KV Cache Bottlenecks with NVIDIA Dynamo",
    "url": "https://developer.nvidia.com/blog/how-to-reduce-kv-cache-bottlenecks-with-nvidia-dynamo",
    "author": "",
@@ -6055,7 +6803,7 @@ window.READING_LIST = {
    "source": "NVIDIA"
   },
   {
-   "id": 331,
+   "id": 375,
    "title": "Scaling Large MoE Models with Wide Expert Parallelism on NVL72 Rack Scale Systems",
    "url": "https://developer.nvidia.com/blog/scaling-large-moe-models-with-wide-expert-parallelism-on-nvl72-rack-scale-systems/",
    "author": "",
@@ -6072,7 +6820,7 @@ window.READING_LIST = {
    "source": "NVIDIA"
   },
   {
-   "id": 332,
+   "id": 376,
    "title": "Disaggregated Inference at Scale with PyTorch & vLLM",
    "url": "https://pytorch.org/blog/disaggregated-inference-at-scale-with-pytorch-vllm/",
    "author": "",
@@ -6089,7 +6837,7 @@ window.READING_LIST = {
    "source": "PyTorch"
   },
   {
-   "id": 333,
+   "id": 377,
    "title": "Interactive Tutorials on AI: Flow Matching, Diffusion, and Speculative Decoding",
    "url": "https://www.fast.ai/posts/2026-11-30-tutorials/",
    "author": "",
@@ -6106,7 +6854,7 @@ window.READING_LIST = {
    "source": null
   },
   {
-   "id": 334,
+   "id": 378,
    "title": "Inference Routing",
    "url": "https://ss.ekzhang.com/p/inference-routing",
    "author": "",
@@ -6123,7 +6871,7 @@ window.READING_LIST = {
    "source": null
   },
   {
-   "id": 335,
+   "id": 379,
    "title": "Deploying DeepSeek with PD Disaggregation and Large-Scale Expert Parallelism on 96 H100 GPUs",
    "url": "https://www.lmsys.org/blog/2025-05-05-large-scale-ep/",
    "author": "",
@@ -6140,7 +6888,7 @@ window.READING_LIST = {
    "source": null
   },
   {
-   "id": 336,
+   "id": 380,
    "title": "Scale Coding Agents with Amazon Ergo on NVIDIA Vera Rubin and NVIDIA Blackwell",
    "url": "https://developer.nvidia.com/blog/scale-coding-agents-with-amazon-ergo-on-nvidia-vera-rubin-and-nvidia-blackwell/",
    "author": "",
@@ -6157,7 +6905,41 @@ window.READING_LIST = {
    "source": "NVIDIA"
   },
   {
-   "id": 337,
+   "id": 381,
+   "title": "SGLang Powers Beam in Production",
+   "url": "https://www.lmsys.org/blog/2026-10-16-beam/",
+   "author": "",
+   "description": "Serving Reflection AI's 501B MoE model in production with SGLang.",
+   "also": [],
+   "paid": false,
+   "section": "inference-and-serving",
+   "subsection": "vllm-and-serving-systems",
+   "type": "other",
+   "label": "Blog",
+   "youtubeId": null,
+   "host": "lmsys.org",
+   "logo": "assets/reading-list/icons/article.svg",
+   "source": null
+  },
+  {
+   "id": 382,
+   "title": "Fast Cold Starts for Serverless GPU Inference",
+   "url": "https://www.beam.cloud/blog/cold-start-serverless-gpu-inference",
+   "author": "",
+   "description": "Cutting cold-start latency for serverless GPU inference with container snapshots and warm pools.",
+   "also": [],
+   "paid": false,
+   "section": "inference-and-serving",
+   "subsection": "vllm-and-serving-systems",
+   "type": "other",
+   "label": "Blog",
+   "youtubeId": null,
+   "host": "beam.cloud",
+   "logo": "assets/reading-list/icons/article.svg",
+   "source": null
+  },
+  {
+   "id": 383,
    "title": "vLLM documentation",
    "url": "https://docs.vllm.ai/en/latest/",
    "author": "",
@@ -6185,7 +6967,7 @@ window.READING_LIST = {
    "source": "vLLM"
   },
   {
-   "id": 338,
+   "id": 384,
    "title": "vLLM Parallelism and Scaling",
    "url": "https://docs.vllm.ai/en/stable/serving/parallelism_scaling/",
    "author": "",
@@ -6202,7 +6984,7 @@ window.READING_LIST = {
    "source": "vLLM"
   },
   {
-   "id": 339,
+   "id": 385,
    "title": "Compact Language Models via Pruning and Knowledge Distillation",
    "url": "https://arxiv.org/abs/2407.14679",
    "author": "",
@@ -6219,7 +7001,7 @@ window.READING_LIST = {
    "source": "arXiv"
   },
   {
-   "id": 340,
+   "id": 386,
    "title": "Choose Your Model Size: Any Compression of Large Language Models Without Re-Computation",
    "url": "https://arxiv.org/abs/2502.01717",
    "author": "",
@@ -6236,7 +7018,7 @@ window.READING_LIST = {
    "source": "arXiv"
   },
   {
-   "id": 341,
+   "id": 387,
    "title": "Float8@2bits: Entropy Coding Enables Data-Free Model Compression",
    "url": "https://arxiv.org/abs/2601.22787",
    "author": "",
@@ -6253,7 +7035,7 @@ window.READING_LIST = {
    "source": "arXiv"
   },
   {
-   "id": 342,
+   "id": 388,
    "title": "LLM Model Pruning and Knowledge Distillation with NVIDIA NeMo Framework",
    "url": "https://developer.nvidia.com/blog/llm-model-pruning-and-knowledge-distillation-with-nvidia-nemo-framework/",
    "author": "",
@@ -6270,7 +7052,7 @@ window.READING_LIST = {
    "source": "NVIDIA"
   },
   {
-   "id": 343,
+   "id": 389,
    "title": "WMT26 Shared Task: Model Compression",
    "url": "https://www2.statmt.org/wmt26/model-compression.html",
    "author": "",
@@ -6287,7 +7069,7 @@ window.READING_LIST = {
    "source": null
   },
   {
-   "id": 344,
+   "id": 390,
    "title": "MoNE expert pruning in vLLM: more memory for KV cache",
    "url": "https://nebius.com/blog/posts/mone-expert-pruning-vllm",
    "author": "",
@@ -6304,7 +7086,7 @@ window.READING_LIST = {
    "source": null
   },
   {
-   "id": 345,
+   "id": 391,
    "title": "How LLMs survive in low precision: Quantization Fundamentals",
    "url": "https://www.youtube.com/watch?v=qoQJq5UwV1c",
    "author": "",
@@ -6321,7 +7103,7 @@ window.READING_LIST = {
    "source": "YouTube"
   },
   {
-   "id": 346,
+   "id": 392,
    "title": "any4: Learned 4-bit Numeric Representation for LLMs",
    "url": "https://arxiv.org/abs/2507.04610",
    "author": "",
@@ -6344,7 +7126,7 @@ window.READING_LIST = {
    "source": "arXiv"
   },
   {
-   "id": 347,
+   "id": 393,
    "title": "Beyond Outliers: A Study of Optimizers Under Quantization",
    "url": "https://arxiv.org/abs/2509.23500",
    "author": "",
@@ -6361,7 +7143,7 @@ window.READING_LIST = {
    "source": "arXiv"
   },
   {
-   "id": 348,
+   "id": 394,
    "title": "Model Quantization: Concepts, Methods, and Why It Matters",
    "url": "https://developer.nvidia.com/blog/model-quantization-concepts-methods-and-why-it-matters/",
    "author": "",
@@ -6384,7 +7166,7 @@ window.READING_LIST = {
    "source": "NVIDIA"
   },
   {
-   "id": 349,
+   "id": 395,
    "title": "Optimizing LLMs for Performance and Accuracy with Post-Training Quantization",
    "url": "https://developer.nvidia.com/blog/optimizing-llms-for-performance-and-accuracy-with-post-training-quantization/",
    "author": "",
@@ -6401,7 +7183,7 @@ window.READING_LIST = {
    "source": "NVIDIA"
   },
   {
-   "id": 350,
+   "id": 396,
    "title": "NVFP4 Trains with Precision of 16-Bit and Speed and Efficiency of 4-Bit",
    "url": "https://developer.nvidia.com/blog/nvfp4-trains-with-precision-of-16-bit-and-speed-and-efficiency-of-4-bit",
    "author": "",
@@ -6418,7 +7200,7 @@ window.READING_LIST = {
    "source": "NVIDIA"
   },
   {
-   "id": 351,
+   "id": 397,
    "title": "Introducing NVFP4 for Efficient and Accurate Low-Precision Inference",
    "url": "https://developer.nvidia.com/blog/introducing-nvfp4-for-efficient-and-accurate-low-precision-inference/",
    "author": "",
@@ -6441,7 +7223,7 @@ window.READING_LIST = {
    "source": "NVIDIA"
   },
   {
-   "id": 352,
+   "id": 398,
    "title": "Distillation Scaling Laws",
    "url": "https://arxiv.org/abs/2502.08606",
    "author": "",
@@ -6458,7 +7240,7 @@ window.READING_LIST = {
    "source": "arXiv"
   },
   {
-   "id": 353,
+   "id": 399,
    "title": "Don't Ignore the Tail: Decoupling top-K Probabilities for Efficient Language Model Distillation",
    "url": "https://arxiv.org/abs/2602.20816",
    "author": "",
@@ -6475,7 +7257,7 @@ window.READING_LIST = {
    "source": "arXiv"
   },
   {
-   "id": 354,
+   "id": 400,
    "title": "A Study on Hidden Layer Distillation for Large Language Model Pre-Training",
    "url": "https://arxiv.org/abs/2605.11513",
    "author": "",
@@ -6492,7 +7274,7 @@ window.READING_LIST = {
    "source": "arXiv"
   },
   {
-   "id": 355,
+   "id": 401,
    "title": "Improving Language Model Distillation through Hidden State Matching",
    "url": "https://openreview.net/forum?id=IcVSKhVpKu",
    "author": "",
@@ -6509,7 +7291,7 @@ window.READING_LIST = {
    "source": null
   },
   {
-   "id": 356,
+   "id": 402,
    "title": "A Comprehensive Survey on Knowledge Distillation",
    "url": "https://arxiv.org/abs/2503.12067",
    "author": "",
@@ -6526,7 +7308,7 @@ window.READING_LIST = {
    "source": "arXiv"
   },
   {
-   "id": 357,
+   "id": 403,
    "title": "Everything You Need to Know about Knowledge Distillation",
    "url": "https://huggingface.co/blog/Kseniase/kd",
    "author": "",
@@ -6543,7 +7325,7 @@ window.READING_LIST = {
    "source": "Hugging Face"
   },
   {
-   "id": 358,
+   "id": 404,
    "title": "MOPD: how frontier labs merge RL experts into one model and how to do it using TRL",
    "url": "https://huggingface.co/blog/sergiopaniego/mopd-trl",
    "author": "",
@@ -6560,7 +7342,7 @@ window.READING_LIST = {
    "source": "Hugging Face"
   },
   {
-   "id": 359,
+   "id": 405,
    "title": "Loop Engineering explained in 8min..",
    "url": "https://www.youtube.com/watch?v=4biXYSNkn9Y",
    "author": "",
@@ -6577,7 +7359,7 @@ window.READING_LIST = {
    "source": "YouTube"
   },
   {
-   "id": 360,
+   "id": 406,
    "title": "Weight-Space Programming explained in 10min..",
    "url": "https://www.youtube.com/watch?v=77hHgDkbtLI",
    "author": "",
@@ -6594,7 +7376,7 @@ window.READING_LIST = {
    "source": "YouTube"
   },
   {
-   "id": 361,
+   "id": 407,
    "title": "Ontologies as Guardrails for Agents",
    "url": "https://www.youtube.com/watch?v=438fSpJ-FjE",
    "author": "",
@@ -6611,7 +7393,7 @@ window.READING_LIST = {
    "source": "YouTube"
   },
   {
-   "id": 362,
+   "id": 408,
    "title": "From 46% to 90%: Fine-Tuning Tiny LLMs for On-Device Agents",
    "url": "https://www.youtube.com/watch?v=-TiET_K-E_g",
    "author": "",
@@ -6628,7 +7410,7 @@ window.READING_LIST = {
    "source": "YouTube"
   },
   {
-   "id": 363,
+   "id": 409,
    "title": "Agent Shapes: From Long-Horizon to Open-Ended",
    "url": "https://www.youtube.com/watch?v=QMtY2ZVLyUY",
    "author": "",
@@ -6645,7 +7427,7 @@ window.READING_LIST = {
    "source": "YouTube"
   },
   {
-   "id": 364,
+   "id": 410,
    "title": "2,000+ Hours of Learning Agentic AI System Design in 20 Minutes",
    "url": "https://www.youtube.com/watch?v=Mv7eiQFQQ1E",
    "author": "",
@@ -6662,7 +7444,58 @@ window.READING_LIST = {
    "source": "YouTube"
   },
   {
-   "id": 365,
+   "id": 411,
+   "title": "Software Is Changing (Again)",
+   "url": "https://www.youtube.com/watch?v=LCEmiRjPEtQ",
+   "author": "",
+   "description": "Software 3.0: programming with prompts, partially autonomous apps and building for agents.",
+   "also": [],
+   "paid": false,
+   "section": "agents",
+   "subsection": "concepts-and-design",
+   "type": "video",
+   "label": "Video",
+   "youtubeId": "LCEmiRjPEtQ",
+   "host": "youtube.com",
+   "logo": "assets/reading-list/logos/youtube.svg",
+   "source": "YouTube"
+  },
+  {
+   "id": 412,
+   "title": "From Vibe Coding to Agentic Engineering",
+   "url": "https://www.youtube.com/watch?v=96jN2OCOfLs",
+   "author": "",
+   "description": "Talk on moving from vibe coding to agentic engineering with coding agents.",
+   "also": [],
+   "paid": false,
+   "section": "agents",
+   "subsection": "concepts-and-design",
+   "type": "video",
+   "label": "Video",
+   "youtubeId": "96jN2OCOfLs",
+   "host": "youtube.com",
+   "logo": "assets/reading-list/logos/youtube.svg",
+   "source": "YouTube"
+  },
+  {
+   "id": 413,
+   "title": "Skill Issue: Andrej Karpathy on Code Agents, AutoResearch, and the Loopy Era of AI",
+   "url": "https://www.youtube.com/watch?v=kwSVtQ7dziU",
+   "author": "",
+   "description": "Podcast conversation on code agents, automated research loops and what changes next.",
+   "also": [],
+   "paid": false,
+   "section": "agents",
+   "subsection": "concepts-and-design",
+   "type": "video",
+   "label": "Video",
+   "youtubeId": "kwSVtQ7dziU",
+   "host": "youtube.com",
+   "logo": "assets/reading-list/logos/youtube.svg",
+   "source": "YouTube"
+  },
+  {
+   "id": 414,
    "title": "Small Language Models are the Future of Agentic AI",
    "url": "https://arxiv.org/abs/2506.02153",
    "author": "",
@@ -6679,7 +7512,7 @@ window.READING_LIST = {
    "source": "arXiv"
   },
   {
-   "id": 366,
+   "id": 415,
    "title": "Building effective agents",
    "url": "https://www.anthropic.com/research/building-effective-agents",
    "author": "",
@@ -6696,7 +7529,7 @@ window.READING_LIST = {
    "source": "Anthropic"
   },
   {
-   "id": 367,
+   "id": 416,
    "title": "A Visual Guide to Agent Harnesses",
    "url": "https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses",
    "author": "",
@@ -6713,7 +7546,7 @@ window.READING_LIST = {
    "source": null
   },
   {
-   "id": 368,
+   "id": 417,
    "title": "LLM Powered Autonomous Agents",
    "url": "https://lilianweng.github.io/posts/2023-06-23-agent/",
    "author": "",
@@ -6730,7 +7563,7 @@ window.READING_LIST = {
    "source": null
   },
   {
-   "id": 369,
+   "id": 418,
    "title": "Prompt Engineering",
    "url": "https://lilianweng.github.io/posts/2023-03-15-prompt-engineering/",
    "author": "",
@@ -6747,7 +7580,75 @@ window.READING_LIST = {
    "source": null
   },
   {
-   "id": 370,
+   "id": 419,
+   "title": "Interaction Models: A Scalable Approach to Human-AI Collaboration",
+   "url": "https://thinkingmachines.ai/blog/interaction-models/",
+   "author": "",
+   "description": "Multimodal models that collaborate in real time across audio, video and text instead of turn-based chat.",
+   "also": [],
+   "paid": false,
+   "section": "agents",
+   "subsection": "concepts-and-design",
+   "type": "other",
+   "label": "Blog",
+   "youtubeId": null,
+   "host": "thinkingmachines.ai",
+   "logo": "assets/reading-list/icons/article.svg",
+   "source": null
+  },
+  {
+   "id": 420,
+   "title": "Sequoia Ascent 2026 summary",
+   "url": "https://karpathy.bearblog.dev/sequoia-ascent-2026/",
+   "author": "",
+   "description": "Written summary of the talk From Vibe Coding to Agentic Engineering, partly AI-generated.",
+   "also": [],
+   "paid": false,
+   "section": "agents",
+   "subsection": "concepts-and-design",
+   "type": "other",
+   "label": "Blog",
+   "youtubeId": null,
+   "host": "karpathy.bearblog.dev",
+   "logo": "assets/reading-list/icons/article.svg",
+   "source": null
+  },
+  {
+   "id": 421,
+   "title": "autoresearch",
+   "url": "https://github.com/karpathy/autoresearch",
+   "author": "",
+   "description": "AI agents that autonomously run small nanochat training experiments.",
+   "also": [],
+   "paid": false,
+   "section": "agents",
+   "subsection": "concepts-and-design",
+   "type": "repository",
+   "label": "Repo",
+   "youtubeId": null,
+   "host": "github.com",
+   "logo": "assets/reading-list/logos/github.svg",
+   "source": "GitHub"
+  },
+  {
+   "id": 422,
+   "title": "How to Build an Open-Domain Question Answering System?",
+   "url": "https://lilianweng.github.io/posts/2020-10-29-odqa/",
+   "author": "",
+   "description": "Open-domain question answering with retrieval, reading and generation over large document collections.",
+   "also": [],
+   "paid": false,
+   "section": "agents",
+   "subsection": "tool-use-and-frameworks",
+   "type": "other",
+   "label": "Blog",
+   "youtubeId": null,
+   "host": "lilianweng.github.io",
+   "logo": "assets/reading-list/icons/article.svg",
+   "source": null
+  },
+  {
+   "id": 423,
    "title": "ToolBench",
    "url": "https://github.com/OpenBMB/ToolBench",
    "author": "",
@@ -6764,7 +7665,7 @@ window.READING_LIST = {
    "source": "GitHub"
   },
   {
-   "id": 371,
+   "id": 424,
    "title": "Agent Harness Engineering: Build an agent by wrapping an LLM with a harness",
    "url": "https://www.deeplearning.ai/courses/agent-harness-engineering",
    "author": "",
@@ -6781,7 +7682,7 @@ window.READING_LIST = {
    "source": "DeepLearning.AI"
   },
   {
-   "id": 372,
+   "id": 425,
    "title": "Harness Engineering Full Course: Claude Code From First Principles",
    "url": "https://www.youtube.com/watch?v=dHJxhvKIMlU",
    "author": "",
@@ -6798,7 +7699,7 @@ window.READING_LIST = {
    "source": "YouTube"
   },
   {
-   "id": 373,
+   "id": 426,
    "title": "Don't Train the Model, Evolve the Harness (ADK + Gemma 4, Part 3)",
    "url": "https://www.youtube.com/watch?v=ajzjtJR9-uY",
    "author": "",
@@ -6815,7 +7716,7 @@ window.READING_LIST = {
    "source": "YouTube"
   },
   {
-   "id": 374,
+   "id": 427,
    "title": "Stop Prompting, Start Delegating",
    "url": "https://www.youtube.com/watch?v=OU0iA4Xo3Xw",
    "author": "",
@@ -6832,7 +7733,7 @@ window.READING_LIST = {
    "source": "YouTube"
   },
   {
-   "id": 375,
+   "id": 428,
    "title": "Harness²: Recursive Agent Harnessing for an Open World",
    "url": "https://arxiv.org/abs/2610.14224",
    "author": "",
@@ -6860,7 +7761,7 @@ window.READING_LIST = {
    "source": "arXiv"
   },
   {
-   "id": 376,
+   "id": 429,
    "title": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
    "url": "https://arxiv.org/abs/2612.02442",
    "author": "",
@@ -6877,7 +7778,7 @@ window.READING_LIST = {
    "source": "arXiv"
   },
   {
-   "id": 377,
+   "id": 430,
    "title": "Harness Engineering for Self-Improvement",
    "url": "https://lilianweng.github.io/posts/2026-07-04-harness/",
    "author": "",
@@ -6894,7 +7795,24 @@ window.READING_LIST = {
    "source": null
   },
   {
-   "id": 378,
+   "id": 431,
+   "title": "Mirror",
+   "url": "https://github.com/reflection-oss/mirror",
+   "author": "",
+   "description": "Reflection AI's open-source terminal coding agent harness.",
+   "also": [],
+   "paid": false,
+   "section": "agents",
+   "subsection": "harnesses",
+   "type": "repository",
+   "label": "Repo",
+   "youtubeId": null,
+   "host": "github.com",
+   "logo": "assets/reading-list/logos/github.svg",
+   "source": "GitHub"
+  },
+  {
+   "id": 432,
    "title": "Post-training Agents",
    "url": "https://www.youtube.com/playlist?list=PLo2EIpI_JMQvQZm-kVlz4wY1vWF0LBcf5",
    "author": "",
@@ -6917,7 +7835,7 @@ window.READING_LIST = {
    "source": "YouTube"
   },
   {
-   "id": 379,
+   "id": 433,
    "title": "Training Agents course",
    "url": "https://huggingface.co/learn/training-agents-course",
    "author": "",
@@ -6934,7 +7852,7 @@ window.READING_LIST = {
    "source": "Hugging Face"
   },
   {
-   "id": 380,
+   "id": 434,
    "title": "How to Train a Search Agent with Reinforcement Learning",
    "url": "https://www.youtube.com/watch?v=De4kXOq72AQ",
    "author": "",
@@ -6951,7 +7869,7 @@ window.READING_LIST = {
    "source": "YouTube"
   },
   {
-   "id": 381,
+   "id": 435,
    "title": "Post-Training Nemotron for Deep Research: Specialize, Rebalance, Refine, and Audit",
    "url": "https://labs.scale.com/papers/post-training-nemotron-for-deep-research",
    "author": "",
@@ -6974,7 +7892,7 @@ window.READING_LIST = {
    "source": null
   },
   {
-   "id": 382,
+   "id": 436,
    "title": "Skill2Env: Reinforcing Agents with Collective Skills",
    "url": "https://yifanzhang-pro.github.io/Skill2Env/",
    "author": "",
@@ -6997,7 +7915,7 @@ window.READING_LIST = {
    "source": null
   },
   {
-   "id": 383,
+   "id": 437,
    "title": "Build a Large Language Model (From Scratch)",
    "url": "https://github.com/rasbt/LLMs-from-scratch",
    "author": "",
@@ -7020,7 +7938,7 @@ window.READING_LIST = {
    "source": "GitHub"
   },
   {
-   "id": 384,
+   "id": 438,
    "title": "Inference Engineering",
    "url": "https://www.baseten.co/inference-engineering",
    "author": "",
@@ -7037,7 +7955,7 @@ window.READING_LIST = {
    "source": null
   },
   {
-   "id": 385,
+   "id": 439,
    "title": "Foundations of Large Language Models",
    "url": "https://arxiv.org/abs/2501.09223",
    "author": "",
@@ -7054,7 +7972,7 @@ window.READING_LIST = {
    "source": "arXiv"
   },
   {
-   "id": 386,
+   "id": 440,
    "title": "Inference Engineering (Manning)",
    "url": "https://www.manning.com/books/inference-engineering",
    "author": "",
@@ -7077,7 +7995,7 @@ window.READING_LIST = {
    "source": "Manning"
   },
   {
-   "id": 387,
+   "id": 441,
    "title": "Agentic Design Patterns (paid)",
    "url": "https://link.springer.com/book/10.1007/978-3-032-01402-3",
    "author": "",
@@ -7100,7 +8018,7 @@ window.READING_LIST = {
    "source": "Springer"
   },
   {
-   "id": 388,
+   "id": 442,
    "title": "Hands-On LLM Serving and Optimization (paid)",
    "url": "https://www.oreilly.com/library/view/hands-on-llm-serving/9798341621480/",
    "author": "",
@@ -7117,7 +8035,7 @@ window.READING_LIST = {
    "source": "O'Reilly"
   },
   {
-   "id": 389,
+   "id": 443,
    "title": "LLM Engineer's Handbook (paid)",
    "url": "https://www.oreilly.com/library/view/llm-engineers-handbook/9781836200079/",
    "author": "",
@@ -7140,7 +8058,7 @@ window.READING_LIST = {
    "source": "O'Reilly"
   },
   {
-   "id": 390,
+   "id": 444,
    "title": "Designing Large Language Model Applications (paid)",
    "url": "https://www.oreilly.com/library/view/designing-large-language/9781098150495/",
    "author": "",
@@ -7163,7 +8081,7 @@ window.READING_LIST = {
    "source": "O'Reilly"
   },
   {
-   "id": 391,
+   "id": 445,
    "title": "An Illustrated Guide to AI Agents (paid)",
    "url": "https://ai-agents-book.com/",
    "author": "",
@@ -7186,7 +8104,7 @@ window.READING_LIST = {
    "source": null
   },
   {
-   "id": 392,
+   "id": 446,
    "title": "Hands-On Large Language Models (paid)",
    "url": "https://www.llm-book.com/",
    "author": "",
@@ -7209,7 +8127,7 @@ window.READING_LIST = {
    "source": null
   },
   {
-   "id": 393,
+   "id": 447,
    "title": "Generative AI Design Patterns (paid)",
    "url": "https://www.oreilly.com/library/view/generative-ai-design/9798341622654/",
    "author": "",
@@ -7226,7 +8144,7 @@ window.READING_LIST = {
    "source": "O'Reilly"
   },
   {
-   "id": 394,
+   "id": 448,
    "title": "Evals for AI Engineers (paid)",
    "url": "https://www.oreilly.com/library/view/evals-for-ai/9798341660717/",
    "author": "",
@@ -7243,7 +8161,7 @@ window.READING_LIST = {
    "source": "O'Reilly"
   },
   {
-   "id": 395,
+   "id": 449,
    "title": "AI Engineering (paid)",
    "url": "https://www.oreilly.com/library/view/ai-engineering/9781098166298/",
    "author": "",
@@ -7260,7 +8178,7 @@ window.READING_LIST = {
    "source": "O'Reilly"
   },
   {
-   "id": 396,
+   "id": 450,
    "title": "AI Systems Performance Engineering (paid)",
    "url": "https://www.oreilly.com/library/view/ai-systems-performance/9798341627772/",
    "author": "",
@@ -7277,7 +8195,7 @@ window.READING_LIST = {
    "source": "O'Reilly"
   },
   {
-   "id": 397,
+   "id": 451,
    "title": "Vision Language Models (paid)",
    "url": "https://www.oreilly.com/library/view/vision-language-models/9798341624030/",
    "author": "",
@@ -7294,7 +8212,7 @@ window.READING_LIST = {
    "source": "O'Reilly"
   },
   {
-   "id": 398,
+   "id": 452,
    "title": "Large Language Models: The Hard Parts (paid)",
    "url": "https://www.oreilly.com/library/view/large-language-models/9798341622517/",
    "author": "",
@@ -7311,7 +8229,7 @@ window.READING_LIST = {
    "source": "O'Reilly"
   },
   {
-   "id": 399,
+   "id": 453,
    "title": "Hands-On Small Language Models (paid)",
    "url": "https://www.oreilly.com/library/view/hands-on-small-language/0642572259877/",
    "author": "",
@@ -7328,7 +8246,7 @@ window.READING_LIST = {
    "source": "O'Reilly"
   },
   {
-   "id": 400,
+   "id": 454,
    "title": "Designing Machine Learning Systems (paid)",
    "url": "https://www.oreilly.com/library/view/designing-machine-learning/9781098107956/",
    "author": "",
@@ -7345,7 +8263,7 @@ window.READING_LIST = {
    "source": "O'Reilly"
   },
   {
-   "id": 401,
+   "id": 455,
    "title": "Domain-Specific Small Language Models (paid)",
    "url": "https://www.manning.com/books/domain-specific-small-language-models",
    "author": "",
@@ -7368,7 +8286,7 @@ window.READING_LIST = {
    "source": "Manning"
   },
   {
-   "id": 402,
+   "id": 456,
    "title": "LLMs in Production (paid)",
    "url": "https://www.manning.com/books/llms-in-production",
    "author": "",
@@ -7391,7 +8309,7 @@ window.READING_LIST = {
    "source": "Manning"
   },
   {
-   "id": 403,
+   "id": 457,
    "title": "Build an AI Agent (From Scratch) (paid)",
    "url": "https://www.manning.com/books/build-an-ai-agent-from-scratch",
    "author": "",
@@ -7414,7 +8332,7 @@ window.READING_LIST = {
    "source": "Manning"
   },
   {
-   "id": 404,
+   "id": 458,
    "title": "Build a Reasoning Model (From Scratch) (paid)",
    "url": "https://www.manning.com/books/build-a-reasoning-model-from-scratch",
    "author": "",
@@ -7437,7 +8355,7 @@ window.READING_LIST = {
    "source": "Manning"
   },
   {
-   "id": 405,
+   "id": 459,
    "title": "Building Agentic AI Systems (paid)",
    "url": "https://www.packtpub.com/en-us/product/building-agentic-ai-systems-9781801079273",
    "author": "",
@@ -7460,7 +8378,7 @@ window.READING_LIST = {
    "source": "Packt"
   },
   {
-   "id": 406,
+   "id": 460,
    "title": "AI-Native Software Engineering (paid)",
    "url": "https://www.oreilly.com/library/view/ai-native-software-engineering/0642572352530/",
    "author": "",
@@ -7477,7 +8395,7 @@ window.READING_LIST = {
    "source": "O'Reilly"
   },
   {
-   "id": 407,
+   "id": 461,
    "title": "Distributed AI Systems (paid)",
    "url": "https://distaisys.com/",
    "author": "",
@@ -7494,7 +8412,7 @@ window.READING_LIST = {
    "source": null
   },
   {
-   "id": 408,
+   "id": 462,
    "title": "Building LLMs for Production (paid)",
    "url": "https://towardsai.com/academy/building-llms-for-production/",
    "author": "",
@@ -7511,7 +8429,7 @@ window.READING_LIST = {
    "source": null
   },
   {
-   "id": 409,
+   "id": 463,
    "title": "Build a DeepSeek Model (From Scratch) (paid)",
    "url": "https://www.manning.com/books/build-a-deepseek-model-from-scratch",
    "author": "",
@@ -7528,7 +8446,7 @@ window.READING_LIST = {
    "source": "Manning"
   },
   {
-   "id": 410,
+   "id": 464,
    "title": "Reinforcement Learning for Large Language Models: Making the hard math easy (paid)",
    "url": "https://www.amazon.com/dp/1807306798",
    "author": "",
@@ -7545,7 +8463,7 @@ window.READING_LIST = {
    "source": null
   },
   {
-   "id": 411,
+   "id": 465,
    "title": "lm-evaluation-harness",
    "url": "https://github.com/EleutherAI/lm-evaluation-harness",
    "author": "",
@@ -7562,7 +8480,7 @@ window.READING_LIST = {
    "source": "GitHub"
   },
   {
-   "id": 412,
+   "id": 466,
    "title": "Harbor",
    "url": "https://github.com/harbor-framework/harbor",
    "author": "",
@@ -7585,7 +8503,7 @@ window.READING_LIST = {
    "source": "GitHub"
   },
   {
-   "id": 413,
+   "id": 467,
    "title": "Terminal-Bench 1",
    "url": "https://github.com/harbor-framework/terminal-bench-1",
    "author": "",
@@ -7608,7 +8526,7 @@ window.READING_LIST = {
    "source": "GitHub"
   },
   {
-   "id": 414,
+   "id": 468,
    "title": "NVIDIA NeMo Skills",
    "url": "https://github.com/NVIDIA-NeMo/Skills",
    "author": "",
@@ -7631,7 +8549,7 @@ window.READING_LIST = {
    "source": "GitHub"
   },
   {
-   "id": 415,
+   "id": 469,
    "title": "NeMo Evaluator",
    "url": "https://github.com/NVIDIA-NeMo/Evaluator",
    "author": "",
@@ -7648,7 +8566,7 @@ window.READING_LIST = {
    "source": "GitHub"
   },
   {
-   "id": 416,
+   "id": 470,
    "title": "AutoFA: Towards Targeted AI Improvement",
    "url": "https://github.com/NVIDIA/AutoFA",
    "author": "",
@@ -7671,7 +8589,7 @@ window.READING_LIST = {
    "source": "GitHub"
   },
   {
-   "id": 417,
+   "id": 471,
    "title": "EvalScope",
    "url": "https://github.com/modelscope/evalscope",
    "author": "",
@@ -7694,7 +8612,7 @@ window.READING_LIST = {
    "source": "GitHub"
   },
   {
-   "id": 418,
+   "id": 472,
    "title": "DeepEval",
    "url": "https://github.com/confident-ai/deepeval",
    "author": "",
@@ -7711,7 +8629,7 @@ window.READING_LIST = {
    "source": "GitHub"
   },
   {
-   "id": 419,
+   "id": 473,
    "title": "eval-author",
    "url": "https://github.com/NVIDIA-NeMo/eval-author",
    "author": "",
@@ -7728,7 +8646,7 @@ window.READING_LIST = {
    "source": "GitHub"
   },
   {
-   "id": 420,
+   "id": 474,
    "title": "Profiling in PyTorch (Part 1): A Beginner's Guide to torch.profiler",
    "url": "https://huggingface.co/blog/torch-profiler",
    "author": "",
@@ -7745,7 +8663,7 @@ window.READING_LIST = {
    "source": "Hugging Face"
   },
   {
-   "id": 421,
+   "id": 475,
    "title": "Accelerate documentation",
    "url": "https://huggingface.co/docs/accelerate/en/index",
    "author": "",
@@ -7762,7 +8680,7 @@ window.READING_LIST = {
    "source": "Hugging Face"
   },
   {
-   "id": 422,
+   "id": 476,
    "title": "PyTorch Distributed Overview",
    "url": "https://docs.pytorch.org/tutorials/beginner/dist_overview.html",
    "author": "",
@@ -7779,7 +8697,7 @@ window.READING_LIST = {
    "source": "PyTorch"
   },
   {
-   "id": 423,
+   "id": 477,
    "title": "Megatron-LM",
    "url": "https://github.com/NVIDIA/Megatron-LM",
    "author": "",
@@ -7802,7 +8720,7 @@ window.READING_LIST = {
    "source": "GitHub"
   },
   {
-   "id": 424,
+   "id": 478,
    "title": "TransformerEngine",
    "url": "https://github.com/NVIDIA/TransformerEngine",
    "author": "",
@@ -7819,7 +8737,7 @@ window.READING_LIST = {
    "source": "GitHub"
   },
   {
-   "id": 425,
+   "id": 479,
    "title": "DeepEP",
    "url": "https://github.com/deepseek-ai/DeepEP",
    "author": "",
@@ -7836,7 +8754,7 @@ window.READING_LIST = {
    "source": "GitHub"
   },
   {
-   "id": 426,
+   "id": 480,
    "title": "verl",
    "url": "https://github.com/verl-project/verl",
    "author": "",
@@ -7853,7 +8771,7 @@ window.READING_LIST = {
    "source": "GitHub"
   },
   {
-   "id": 427,
+   "id": 481,
    "title": "NVIDIA Model Optimizer",
    "url": "https://github.com/NVIDIA/Model-Optimizer",
    "author": "",
@@ -7876,7 +8794,7 @@ window.READING_LIST = {
    "source": "GitHub"
   },
   {
-   "id": 428,
+   "id": 482,
    "title": "Megatron-Bridge",
    "url": "https://github.com/NVIDIA-NeMo/Megatron-Bridge",
    "author": "",
@@ -7893,7 +8811,7 @@ window.READING_LIST = {
    "source": "GitHub"
   },
   {
-   "id": 429,
+   "id": 483,
    "title": "Automodel",
    "url": "https://github.com/NVIDIA-NeMo/Automodel",
    "author": "",
@@ -7910,7 +8828,7 @@ window.READING_LIST = {
    "source": "GitHub"
   },
   {
-   "id": 430,
+   "id": 484,
    "title": "Datasets documentation",
    "url": "https://huggingface.co/docs/datasets/en/index",
    "author": "",
@@ -7927,7 +8845,7 @@ window.READING_LIST = {
    "source": "Hugging Face"
   },
   {
-   "id": 431,
+   "id": 485,
    "title": "Chat templates",
    "url": "https://huggingface.co/docs/transformers/en/chat_templating",
    "author": "",
@@ -7944,7 +8862,7 @@ window.READING_LIST = {
    "source": "Hugging Face"
   },
   {
-   "id": 432,
+   "id": 486,
    "title": "mesanu",
    "url": "https://www.youtube.com/@mesanu1/videos",
    "author": "",
@@ -7961,7 +8879,7 @@ window.READING_LIST = {
    "source": "YouTube"
   },
   {
-   "id": 433,
+   "id": 487,
    "title": "hu-po",
    "url": "https://www.youtube.com/@hu-po/streams",
    "author": "",
@@ -7978,7 +8896,7 @@ window.READING_LIST = {
    "source": "YouTube"
   },
   {
-   "id": 434,
+   "id": 488,
    "title": "Deep Learning with Yacine",
    "url": "https://www.youtube.com/@deeplearningexplained",
    "author": "",
@@ -7995,7 +8913,7 @@ window.READING_LIST = {
    "source": "YouTube"
   },
   {
-   "id": 435,
+   "id": 489,
    "title": "Interconnects AI",
    "url": "https://www.youtube.com/@interconnects",
    "author": "",
@@ -8012,7 +8930,7 @@ window.READING_LIST = {
    "source": "YouTube"
   },
   {
-   "id": 436,
+   "id": 490,
    "title": "Hamel Husain",
    "url": "https://www.youtube.com/@hamelhusain7140",
    "author": "",
@@ -8029,7 +8947,7 @@ window.READING_LIST = {
    "source": "YouTube"
   },
   {
-   "id": 437,
+   "id": 491,
    "title": "Department of Evals",
    "url": "https://departmentofevals.substack.com/about",
    "author": "",
@@ -8046,7 +8964,7 @@ window.READING_LIST = {
    "source": "Substack"
   },
   {
-   "id": 438,
+   "id": 492,
    "title": "Thinking Machines Lab research blog (Connectionism)",
    "url": "https://thinkingmachines.ai/blog/",
    "author": "",
@@ -8084,7 +9002,7 @@ window.READING_LIST = {
    "source": null
   },
   {
-   "id": 439,
+   "id": 493,
    "title": "Aleph Alpha blog",
    "url": "https://aleph-alpha.com/blog/",
    "author": "",
@@ -8122,7 +9040,7 @@ window.READING_LIST = {
    "source": null
   },
   {
-   "id": 440,
+   "id": 494,
    "title": "Sakana AI research publications",
    "url": "https://pub.sakana.ai/",
    "author": "",
@@ -8160,7 +9078,7 @@ window.READING_LIST = {
    "source": null
   },
   {
-   "id": 441,
+   "id": 495,
    "title": "Black Forest Labs research",
    "url": "https://bfl.ai/research",
    "author": "",
@@ -8198,7 +9116,7 @@ window.READING_LIST = {
    "source": null
   },
   {
-   "id": 442,
+   "id": 496,
    "title": "Poolside research",
    "url": "https://poolside.ai/research",
    "author": "",

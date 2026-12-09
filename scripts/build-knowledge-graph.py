@@ -116,6 +116,8 @@ ORGS = [
     ("bfl", "Black Forest Labs", "bfl", lambda h, p: h == "bfl.ai", r"black forest labs"),
     ("poolside", "Poolside", "poolside", lambda h, p: h == "poolside.ai", r"\bpoolside\b"),
     ("pytorch-org", "PyTorch Foundation", "pytorch.org", lambda h, p: h in ("pytorch.org", "docs.pytorch.org"), r"pytorch foundation"),
+    ("reflection", "Reflection AI", "reflection", lambda h, p: h == "reflection.ai" or (h == "github.com" and p.lower().startswith("/reflection-oss/"))
+     or (h == "huggingface.co" and p.lower().startswith("/collections/reflection/")), r"reflection ai|reflection['’]s"),
 ]
 
 GITHUB_REPO = "https://github.com/AliHashemi-ai/awesome-llm-engineering"

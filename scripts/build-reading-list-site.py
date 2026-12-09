@@ -192,7 +192,7 @@ def infer_type(url, title, section, subsection=None):
         return "course"
     if host == "www.kaggle.com" and path.startswith("/competitions/") and "course" in path:
         return "course"
-    if re.fullmatch(r"cs\d+[a-z]?\.(stanford\.edu|seas\.harvard\.edu)", host):
+    if re.fullmatch(r"(cs|cme)\d+[a-z]?\.(stanford\.edu|seas\.harvard\.edu)", host):
         return "course"
     return "other"
 
@@ -233,8 +233,10 @@ def type_label(url, title, section, entry_type, note, subsection=None):
     if host == "huggingface.co" and (path.startswith("/collections/") or (path.count("/") == 2 and not path.startswith(
             ("/spaces/", "/blog/", "/docs/", "/learn/", "/papers/", "/datasets/")))):
         return "Model"
+    if host == "reflection.ai" and "model-card" in path:
+        return "Model"
     if host.endswith(".github.io"):
-        return "Blog" if path.startswith("/posts/") or "/my-blog/" in path else "Project"
+        return "Blog" if path.startswith("/posts/") or "/my-blog/" in path or re.match(r"/20\d\d/", path) else "Project"
     if host == "fast.ai":
         return "Tutorial"
     if host == "the-information-bottleneck.com":
