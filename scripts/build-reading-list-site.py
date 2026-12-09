@@ -160,6 +160,8 @@ def infer_type(url, title, section, subsection=None):
         return "repository"
     if host in ("arxiv.org", "openreview.net", "aclanthology.org"):
         return "paper"
+    if host == "labs.scale.com" and path.startswith("/papers/"):
+        return "paper"
     if path.endswith(".pdf") and "paper" in path:
         return "paper"
     if section == "Books":
@@ -187,6 +189,8 @@ def infer_type(url, title, section, subsection=None):
     if host == "web.stanford.edu" and path.startswith("/class/"):
         return "course"
     if host.endswith("eecs.berkeley.edu") or (host == "nvlabs.github.io" and path.startswith("/rl-for-real")):
+        return "course"
+    if host == "www.kaggle.com" and path.startswith("/competitions/") and "course" in path:
         return "course"
     if re.fullmatch(r"cs\d+[a-z]?\.(stanford\.edu|seas\.harvard\.edu)", host):
         return "course"
