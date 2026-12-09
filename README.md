@@ -17,9 +17,9 @@
 
 ## Reading list
 
-**432 resources · 12 topics · 68 videos · 15 playlists**
+**442 resources · 12 topics · 68 videos · 15 playlists**
 
-<a href="https://alihashemi-ai.github.io/awesome-llm-engineering/graph.html"><img src="assets/reading-list/knowledge-graph.png" alt="Knowledge graph of the reading list: 12 topics and 432 resources, linked by shared methods, tools and labs" width="100%"></a>
+<a href="https://alihashemi-ai.github.io/awesome-llm-engineering/graph.html"><img src="assets/reading-list/knowledge-graph.png" alt="Knowledge graph of the reading list: 12 topics and 442 resources, linked by shared methods, tools and labs" width="100%"></a>
 
 **Knowledge graph:** how the topics connect through shared methods, tools and labs, built with [Graphify](https://github.com/Graphify-Labs/graphify). The image opens the [interactive graph](https://alihashemi-ai.github.io/awesome-llm-engineering/graph.html).
 
@@ -30,34 +30,34 @@
 ```mermaid
 flowchart TB
   T0["Courses and Lectures<br/>33 resources"]
-  T1["Foundations and Architecture<br/>7 resources"]
+  T1["Foundations and Architecture<br/>9 resources"]
   T2["Data and Synthetic Data<br/>57 resources"]
-  T3["Evaluation and Benchmarking<br/>86 resources"]
+  T3["Evaluation and Benchmarking<br/>88 resources"]
   T4["Training and Distributed Systems<br/>67 resources"]
-  T5["Post-training (SFT, RLHF, RL)<br/>56 resources"]
-  T6["Inference and Serving<br/>25 resources"]
+  T5["Post-training (SFT, RLHF, RL)<br/>58 resources"]
+  T6["Inference and Serving<br/>26 resources"]
   T7["Compression, Quantization and Distillation<br/>20 resources"]
-  T8["Agents<br/>21 resources"]
+  T8["Agents<br/>24 resources"]
   T9["Books<br/>28 resources"]
   T10["Tools and Libraries<br/>21 resources"]
   T11["Channels and Newsletters<br/>11 resources"]
   T0 ===|"RLHF · DPO"| T5
   T2 ===|"Fine-tuning · Reasoning"| T5
   T9 ===|"Agents · Fine-tuning"| T0
+  T6 ===|"Parallelism · SGLang"| T10
   T10 ===|"PyTorch · Megatron"| T4
   T0 ===|"Fine-tuning"| T2
   T5 ===|"GPUs · Small models"| T4
-  T6 ===|"Parallelism · SGLang"| T10
   T6 ===|"GPUs"| T4
+  T0 ===|"Inference serving"| T6
   T2 ===|"Pretraining"| T4
   T0 ===|"Agents · Evaluation"| T3
   T5 ===|"Agents · Evaluation"| T10
   T9 ===|"Agents · Fine-tuning"| T5
-  T0 ===|"Inference serving"| T6
   T0 ===|"Evaluation · Parallelism"| T10
   T8 ===|"Agents · RL"| T3
   T0 ===|"Pretraining"| T4
-  T7 ===|"Pruning · Distillation"| T0
+  T7 ===|"Pruning · Quantization"| T0
   T11 ===|"RL · LoRA"| T5
   T1 ===|"Pretraining"| T4
   classDef c0 fill:#d9483b,stroke:#d9483b,color:#ffffff,font-weight:600
@@ -87,13 +87,13 @@ flowchart TB
   linkStyle 0 stroke:#8a8172,stroke-width:5.0px
   linkStyle 1 stroke:#8a8172,stroke-width:3.0px
   linkStyle 2 stroke:#8a8172,stroke-width:2.8px
-  linkStyle 3 stroke:#8a8172,stroke-width:2.7px
+  linkStyle 3 stroke:#8a8172,stroke-width:2.8px
   linkStyle 4 stroke:#8a8172,stroke-width:2.7px
   linkStyle 5 stroke:#8a8172,stroke-width:2.7px
   linkStyle 6 stroke:#8a8172,stroke-width:2.7px
   linkStyle 7 stroke:#8a8172,stroke-width:2.6px
   linkStyle 8 stroke:#8a8172,stroke-width:2.6px
-  linkStyle 9 stroke:#8a8172,stroke-width:2.5px
+  linkStyle 9 stroke:#8a8172,stroke-width:2.6px
   linkStyle 10 stroke:#8a8172,stroke-width:2.5px
   linkStyle 11 stroke:#8a8172,stroke-width:2.5px
   linkStyle 12 stroke:#8a8172,stroke-width:2.5px
@@ -102,7 +102,7 @@ flowchart TB
   linkStyle 15 stroke:#8a8172,stroke-width:2.4px
   linkStyle 16 stroke:#8a8172,stroke-width:2.2px
   linkStyle 17 stroke:#8a8172,stroke-width:2.1px
-  linkStyle 18 stroke:#8a8172,stroke-width:2.0px
+  linkStyle 18 stroke:#8a8172,stroke-width:2.1px
 ```
 
 <!-- topic-map:end -->
@@ -114,18 +114,18 @@ Selected talks, papers, courses, books, documentation and tools, grouped by topi
 <table>
 <tr>
 <td width="33%"><a href="#courses-and-lectures"><strong>Courses and Lectures</strong></a><br><sub>33 resources</sub></td>
-<td width="33%"><a href="#foundations-and-architecture"><strong>Foundations and Architecture</strong></a><br><sub>7 resources</sub></td>
+<td width="33%"><a href="#foundations-and-architecture"><strong>Foundations and Architecture</strong></a><br><sub>9 resources</sub></td>
 <td width="33%"><a href="#data-and-synthetic-data"><strong>Data and Synthetic Data</strong></a><br><sub>57 resources</sub></td>
 </tr>
 <tr>
-<td width="33%"><a href="#evaluation-and-benchmarking"><strong>Evaluation and Benchmarking</strong></a><br><sub>86 resources</sub></td>
+<td width="33%"><a href="#evaluation-and-benchmarking"><strong>Evaluation and Benchmarking</strong></a><br><sub>88 resources</sub></td>
 <td width="33%"><a href="#training-and-distributed-systems"><strong>Training and Distributed Systems</strong></a><br><sub>67 resources</sub></td>
-<td width="33%"><a href="#post-training-sft-rlhf-rl"><strong>Post-training (SFT, RLHF, RL)</strong></a><br><sub>56 resources</sub></td>
+<td width="33%"><a href="#post-training-sft-rlhf-rl"><strong>Post-training (SFT, RLHF, RL)</strong></a><br><sub>58 resources</sub></td>
 </tr>
 <tr>
-<td width="33%"><a href="#inference-and-serving"><strong>Inference and Serving</strong></a><br><sub>25 resources</sub></td>
+<td width="33%"><a href="#inference-and-serving"><strong>Inference and Serving</strong></a><br><sub>26 resources</sub></td>
 <td width="33%"><a href="#compression-quantization-and-distillation"><strong>Compression, Quantization and Distillation</strong></a><br><sub>20 resources</sub></td>
-<td width="33%"><a href="#agents"><strong>Agents</strong></a><br><sub>21 resources</sub></td>
+<td width="33%"><a href="#agents"><strong>Agents</strong></a><br><sub>24 resources</sub></td>
 </tr>
 <tr>
 <td width="33%"><a href="#books"><strong>Books</strong></a><br><sub>28 resources</sub></td>
@@ -200,6 +200,8 @@ Selected talks, papers, courses, books, documentation and tools, grouped by topi
 | <a href="https://arxiv.org/abs/2610.40325"><img src="assets/reading-list/logos/arxiv.svg" alt="arXiv" title="arXiv" width="20" height="20"></a> | **[How to Loop Your Transformer: Loop Scaling, Specialization, and Parallel Inference](https://arxiv.org/abs/2610.40325)** | Paper | When looping Transformer layers helps, with loop-specific adapters and parallel decoding. |
 | <a href="https://arxiv.org/abs/2612.06276"><img src="assets/reading-list/logos/arxiv.svg" alt="arXiv" title="arXiv" width="20" height="20"></a> | **[Not Every Token Deserves Softmax](https://arxiv.org/abs/2612.06276)**<br>Also: [code](https://github.com/goombalab/ark). | Paper | Routes each token either to softmax attention with a KV cache or to a fixed-size linear recurrent state. |
 | <a href="https://developer.nvidia.com/blog/nvidia-nemo-accelerates-llm-innovation-with-hybrid-state-space-model-support/"><img src="assets/reading-list/logos/nvidia.svg" alt="NVIDIA" title="NVIDIA" width="20" height="20"></a> | **[NVIDIA NeMo Accelerates LLM Innovation with Hybrid State Space Model Support](https://developer.nvidia.com/blog/nvidia-nemo-accelerates-llm-innovation-with-hybrid-state-space-model-support/)** | Blog | Pretraining and fine-tuning hybrid state space models with NeMo and Megatron-Core. |
+| <a href="https://lilianweng.github.io/posts/2026-06-24-scaling-laws/"><img src="assets/reading-list/icons/article.svg" alt="Article" title="Article" width="20" height="20"></a> | **[Scaling Laws, Carefully](https://lilianweng.github.io/posts/2026-06-24-scaling-laws/)** | Blog | From Kaplan to Chinchilla compute-optimal pretraining, and how to fit scaling laws carefully. |
+| <a href="https://lilianweng.github.io/posts/2023-01-27-the-transformer-family-v2/"><img src="assets/reading-list/icons/article.svg" alt="Article" title="Article" width="20" height="20"></a> | **[The Transformer Family Version 2.0](https://lilianweng.github.io/posts/2023-01-27-the-transformer-family-v2/)** | Blog | A survey of Transformer variants: attention improvements, long context, efficiency and positional encodings. |
 | <a href="https://huggingface.co/Qwen/Qwen4-35B-A3B"><img src="assets/reading-list/logos/huggingface.svg" alt="Hugging Face" title="Hugging Face" width="20" height="20"></a> | **[Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B)** | Model | Model card for a 35B MoE vision-language model with 3B active parameters. |
 | <a href="https://huggingface.co/collections/nvidia/nemotron-4-340b-666b7ebaf1b3867caf2f1911"><img src="assets/reading-list/logos/huggingface.svg" alt="Hugging Face" title="Hugging Face" width="20" height="20"></a> | **[Nemotron 4 340B](https://huggingface.co/collections/nvidia/nemotron-4-340b-666b7ebaf1b3867caf2f1911)** | Model | Open Nemotron-4 340B base, instruct and response-scoring models for synthetic data generation. |
 
@@ -319,6 +321,8 @@ Selected talks, papers, courses, books, documentation and tools, grouped by topi
 | <a href="https://gradientscience.org/platinum-benchmarks/"><img src="assets/reading-list/icons/article.svg" alt="Article" title="Article" width="20" height="20"></a> | **[Do Large Language Model Benchmarks Test Reliability?](https://gradientscience.org/platinum-benchmarks/)** | Blog | Label noise in saturated benchmarks, cleaned up to measure true reliability. |
 | <a href="https://openai.com/index/why-language-models-hallucinate/"><img src="assets/reading-list/icons/article.svg" alt="Article" title="Article" width="20" height="20"></a> | **[Why language models hallucinate](https://openai.com/index/why-language-models-hallucinate/)** | Blog | Accuracy-only grading rewards guessing; a case for changing benchmark scoring. |
 | <a href="https://florianbrand.com/posts/"><img src="assets/reading-list/icons/article.svg" alt="Article" title="Article" width="20" height="20"></a> | **[Florian Brand: Posts](https://florianbrand.com/posts/)** | Blog | Posts on LLM benchmarks, open models and agents, including where benchmarks go next. |
+| <a href="https://lilianweng.github.io/posts/2024-07-07-hallucination/"><img src="assets/reading-list/icons/article.svg" alt="Article" title="Article" width="20" height="20"></a> | **[Extrinsic Hallucinations in LLMs](https://lilianweng.github.io/posts/2024-07-07-hallucination/)** | Blog | Why LLMs make up facts, and methods to detect, evaluate and reduce hallucinations. |
+| <a href="https://lilianweng.github.io/posts/2023-10-25-adv-attack-llm/"><img src="assets/reading-list/icons/article.svg" alt="Article" title="Article" width="20" height="20"></a> | **[Adversarial Attacks on LLMs](https://lilianweng.github.io/posts/2023-10-25-adv-attack-llm/)** | Blog | Jailbreaks and adversarial prompts against LLMs, and red teaming to evaluate robustness. |
 
 #### LLM-as-judge
 
@@ -566,6 +570,8 @@ Selected talks, papers, courses, books, documentation and tools, grouped by topi
 | <a href="https://magazine.sebastianraschka.com/p/the-state-of-llm-reasoning-model-training"><img src="assets/reading-list/icons/article.svg" alt="Article" title="Article" width="20" height="20"></a> | **[The State of Reinforcement Learning for LLM Reasoning](https://magazine.sebastianraschka.com/p/the-state-of-llm-reasoning-model-training)** | Blog | From PPO to GRPO, and the reasoning RL papers that followed R1. |
 | <a href="https://cameronrwolfe.substack.com/p/grpo"><img src="assets/reading-list/logos/substack.svg" alt="Substack" title="Substack" width="20" height="20"></a> | **[Group Relative Policy Optimization (GRPO)](https://cameronrwolfe.substack.com/p/grpo)** | Blog | Derivation-level explanation of GRPO and how it differs from PPO. |
 | <a href="https://lightning.ai/blog/lora-insights"><img src="assets/reading-list/logos/lightning.svg" alt="Lightning AI" title="Lightning AI" width="20" height="20"></a> | **[Finetuning LLMs with LoRA and QLoRA: Insights from Hundreds of Experiments](https://lightning.ai/blog/lora-insights)** | Blog | Ablations on target modules, rank and training settings for LoRA and QLoRA. |
+| <a href="https://lilianweng.github.io/posts/2025-05-01-thinking/"><img src="assets/reading-list/icons/article.svg" alt="Article" title="Article" width="20" height="20"></a> | **[Why We Think](https://lilianweng.github.io/posts/2025-05-01-thinking/)** | Blog | Test-time compute and chain-of-thought: how and why letting models think longer improves reasoning. |
+| <a href="https://lilianweng.github.io/posts/2018-04-08-policy-gradient/"><img src="assets/reading-list/icons/article.svg" alt="Article" title="Article" width="20" height="20"></a> | **[Policy Gradient Algorithms](https://lilianweng.github.io/posts/2018-04-08-policy-gradient/)** | Blog | Policy gradient methods for reinforcement learning, derived step by step from REINFORCE to PPO. |
 
 #### RL environments
 
@@ -614,6 +620,7 @@ Selected talks, papers, courses, books, documentation and tools, grouped by topi
 | <a href="https://developer.nvidia.com/blog/mastering-llm-techniques-inference-optimization/"><img src="assets/reading-list/logos/nvidia.svg" alt="NVIDIA" title="NVIDIA" width="20" height="20"></a> | **[Mastering LLM Techniques: Inference Optimization](https://developer.nvidia.com/blog/mastering-llm-techniques-inference-optimization/)** | Blog | Prefill and decode, KV cache, attention optimizations, batching, quantization and speculative decoding. |
 | <a href="https://handbook.modular.com/"><img src="assets/reading-list/icons/article.svg" alt="Article" title="Article" width="20" height="20"></a> | **[LLM Inference Handbook](https://handbook.modular.com/)** | Guide | Handbook on the main ideas in LLM inference and serving. |
 | <a href="https://developer.nvidia.com/blog/llm-benchmarking-fundamental-concepts/"><img src="assets/reading-list/logos/nvidia.svg" alt="NVIDIA" title="NVIDIA" width="20" height="20"></a> | **[LLM Inference Benchmarking: Fundamental Concepts](https://developer.nvidia.com/blog/llm-benchmarking-fundamental-concepts/)**<br>Also: [GenAI-Perf and NIM](https://developer.nvidia.com/blog/llm-performance-benchmarking-measuring-nvidia-nim-performance-with-genai-perf/), [Performance Tuning with TensorRT-LLM](https://developer.nvidia.com/blog/llm-inference-benchmarking-performance-tuning-with-tensorrt-llm/). | Blog | First of three posts on latency and throughput metrics for LLM inference. |
+| <a href="https://lilianweng.github.io/posts/2023-01-10-inference-optimization/"><img src="assets/reading-list/icons/article.svg" alt="Article" title="Article" width="20" height="20"></a> | **[Large Transformer Model Inference Optimization](https://lilianweng.github.io/posts/2023-01-10-inference-optimization/)** | Blog | Inference speedups for serving large transformers: KV cache, quantization, pruning, distillation and sparsity. |
 | <a href="https://docs.modelplane.ai/guides/inference-guide/"><img src="assets/reading-list/icons/documentation.svg" alt="Documentation" title="Documentation" width="20" height="20"></a> | **[An Open Field Guide to Inference Engineering](https://docs.modelplane.ai/guides/inference-guide/)** | Docs | Practical guide to designing and operating LLM inference systems. |
 
 #### vLLM and serving systems
@@ -686,6 +693,8 @@ Selected talks, papers, courses, books, documentation and tools, grouped by topi
 | <a href="https://arxiv.org/abs/2506.02153"><img src="assets/reading-list/logos/arxiv.svg" alt="arXiv" title="arXiv" width="20" height="20"></a> | **[Small Language Models are the Future of Agentic AI](https://arxiv.org/abs/2506.02153)** | Paper | Position paper: smaller specialized models often suit agent systems better. |
 | <a href="https://www.anthropic.com/research/building-effective-agents"><img src="assets/reading-list/logos/anthropic.svg" alt="Anthropic" title="Anthropic" width="20" height="20"></a> | **[Building effective agents](https://www.anthropic.com/research/building-effective-agents)** | Blog | Simple, composable agent patterns and when a workflow is enough. |
 | <a href="https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses"><img src="assets/reading-list/icons/article.svg" alt="Article" title="Article" width="20" height="20"></a> | **[A Visual Guide to Agent Harnesses](https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses)** | Guide | Illustrated guide to the tools, memory, context and orchestration around a model. |
+| <a href="https://lilianweng.github.io/posts/2023-06-23-agent/"><img src="assets/reading-list/icons/article.svg" alt="Article" title="Article" width="20" height="20"></a> | **[LLM Powered Autonomous Agents](https://lilianweng.github.io/posts/2023-06-23-agent/)** | Blog | An overview of agent design: planning, memory and tool use around an LLM core. |
+| <a href="https://lilianweng.github.io/posts/2023-03-15-prompt-engineering/"><img src="assets/reading-list/icons/article.svg" alt="Article" title="Article" width="20" height="20"></a> | **[Prompt Engineering](https://lilianweng.github.io/posts/2023-03-15-prompt-engineering/)** | Blog | Prompting methods that steer an LLM without changing weights, from few-shot examples to chain-of-thought. |
 
 #### Tool use and frameworks
 
@@ -703,6 +712,7 @@ Selected talks, papers, courses, books, documentation and tools, grouped by topi
 | <a href="https://www.youtube.com/watch?v=OU0iA4Xo3Xw"><img src="assets/reading-list/logos/youtube.svg" alt="YouTube" title="YouTube" width="20" height="20"></a> | **[Stop Prompting, Start Delegating](https://www.youtube.com/watch?v=OU0iA4Xo3Xw)** | Video | Why delegating whole tasks to coding agents beats prompting them step by step. |
 | <a href="https://arxiv.org/abs/2610.14224"><img src="assets/reading-list/logos/arxiv.svg" alt="arXiv" title="arXiv" width="20" height="20"></a> | **[Harness²: Recursive Agent Harnessing for an Open World](https://arxiv.org/abs/2610.14224)**<br>Also: [code](https://github.com/google-research/harness2), [site](https://harness2.github.io). | Paper | Improves an agent's prompts, tools, memory and skills with model weights fixed. |
 | <a href="https://arxiv.org/abs/2612.02442"><img src="assets/reading-list/logos/arxiv.svg" alt="arXiv" title="arXiv" width="20" height="20"></a> | **[Freehand: The Bitter Lesson Comes to Agent Harnesses](https://arxiv.org/abs/2612.02442)** | Paper | Hand-built agent harness decisions get outgrown; this hands them to the model instead. |
+| <a href="https://lilianweng.github.io/posts/2026-07-04-harness/"><img src="assets/reading-list/icons/article.svg" alt="Article" title="Article" width="20" height="20"></a> | **[Harness Engineering for Self-Improvement](https://lilianweng.github.io/posts/2026-07-04-harness/)** | Blog | Harness design patterns for self-improving agents: workflows, persistent memory, sub-agents and harness optimization. |
 
 #### Training agents
 
